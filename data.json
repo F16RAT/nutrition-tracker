@@ -8863,6 +8863,54 @@
       "notes": "Treadmill HIIT ~6 PM: 10 intervals 8.0/4.5 mph at 2%, 1.80 mi in 26:39, 234 active / 284 total kcal.",
       "active_kcal": 234,
       "day_type": "lifting"
+    },
+    "2026-11-29": {
+      "meals": [
+        {
+          "time": "11:10",
+          "name": "Breakfast",
+          "note": "Scrambled eggs; Fage bowl with blueberries and honey",
+          "items": [
+            {
+              "food": "Scrambled eggs, 3 large (a little butter)",
+              "kcal": 250,
+              "protein": 18,
+              "carbs": 1,
+              "fat": 19,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Fage Total 5% plain, ~3/4 cup",
+              "kcal": 170,
+              "protein": 16,
+              "carbs": 6,
+              "fat": 8,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Blueberries, ~1/2 cup",
+              "kcal": 42,
+              "protein": 0.5,
+              "carbs": 11,
+              "fat": 0.2,
+              "fiber": 1.8,
+              "nutrients": {}
+            },
+            {
+              "food": "Honey, ~1 Tbsp",
+              "kcal": 64,
+              "protein": 0,
+              "carbs": 17,
+              "fat": 0,
+              "fiber": 0,
+              "nutrients": {}
+            }
+          ]
+        }
+      ],
+      "day_type": "rest"
     }
   }
 }

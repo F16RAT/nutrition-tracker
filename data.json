@@ -8908,6 +8908,49 @@
               "nutrients": {}
             }
           ]
+        },
+        {
+          "time": "14:45",
+          "name": "Snack",
+          "note": "Berry protein shake (estimated: 1 scoop whey, 1 cup whole milk, ~1/2 cup Greek yogurt, ~1 cup mixed berries)",
+          "items": [
+            {
+              "food": "Whey protein, 1 scoop",
+              "kcal": 120,
+              "protein": 24,
+              "carbs": 3,
+              "fat": 1.5,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Whole milk, 1 cup",
+              "kcal": 150,
+              "protein": 8,
+              "carbs": 12,
+              "fat": 8,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Fage Total 5% plain, ~1/2 cup",
+              "kcal": 115,
+              "protein": 11,
+              "carbs": 4,
+              "fat": 5,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Mixed berries, ~1 cup frozen",
+              "kcal": 70,
+              "protein": 1,
+              "carbs": 17,
+              "fat": 0.5,
+              "fiber": 4,
+              "nutrients": {}
+            }
+          ]
         }
       ],
       "day_type": "rest"

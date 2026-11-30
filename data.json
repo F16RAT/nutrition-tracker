@@ -9150,6 +9150,63 @@
         }
       ],
       "day_type": "rest"
+    },
+    "2026-11-30": {
+      "meals": [
+        {
+          "time": "13:20",
+          "name": "Breakfast",
+          "note": "AA first class inflight breakfast (estimates): cheese omelet, sausage, potato cake, fruit cup, coffee with cream",
+          "items": [
+            {
+              "food": "Cheese omelet, inflight (~2-3 eggs)",
+              "kcal": 250,
+              "protein": 17,
+              "carbs": 2,
+              "fat": 19,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Pork sausage links, ~3",
+              "kcal": 210,
+              "protein": 10,
+              "carbs": 2,
+              "fat": 18,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Potato hash cake",
+              "kcal": 150,
+              "protein": 2,
+              "carbs": 18,
+              "fat": 8,
+              "fiber": 1.5,
+              "nutrients": {}
+            },
+            {
+              "food": "Fruit cup: melon, pineapple, strawberry, blueberries",
+              "kcal": 60,
+              "protein": 1,
+              "carbs": 15,
+              "fat": 0.3,
+              "fiber": 1.8,
+              "nutrients": {}
+            },
+            {
+              "food": "Coffee with cream, ~12 oz",
+              "kcal": 50,
+              "protein": 1,
+              "carbs": 1,
+              "fat": 4.5,
+              "fiber": 0,
+              "nutrients": {}
+            }
+          ]
+        }
+      ],
+      "day_type": "rest"
     }
   }
 }

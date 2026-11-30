@@ -9079,6 +9079,49 @@
               "nutrients": {}
             }
           ]
+        },
+        {
+          "time": "18:40",
+          "name": "Dinner",
+          "note": "Thai takeout split with Charlotte: Todd's ~half of tom kha with shrimp, red/panang curry with chicken and pumpkin, 1 spring roll, half the rice (estimates)",
+          "items": [
+            {
+              "food": "Tom kha soup with shrimp and mushrooms, ~1.5 cups",
+              "kcal": 340,
+              "protein": 16,
+              "carbs": 10,
+              "fat": 27,
+              "fiber": 1.5,
+              "nutrients": {}
+            },
+            {
+              "food": "Coconut curry with chicken and pumpkin, ~1.25 cups",
+              "kcal": 380,
+              "protein": 20,
+              "carbs": 14,
+              "fat": 27,
+              "fiber": 2,
+              "nutrients": {}
+            },
+            {
+              "food": "Fresh spring roll with peanut-free dipping sauce, 1",
+              "kcal": 130,
+              "protein": 5,
+              "carbs": 22,
+              "fat": 2,
+              "fiber": 1.5,
+              "nutrients": {}
+            },
+            {
+              "food": "Jasmine rice, ~1/2 cup",
+              "kcal": 105,
+              "protein": 2,
+              "carbs": 23,
+              "fat": 0.2,
+              "fiber": 0.3,
+              "nutrients": {}
+            }
+          ]
         }
       ],
       "day_type": "rest"

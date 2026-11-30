@@ -9204,6 +9204,40 @@
               "nutrients": {}
             }
           ]
+        },
+        {
+          "time": "14:55",
+          "name": "Lunch",
+          "note": "Fresko Des Moines: Roasted Beets & Goat Cheese salad + steak + shrimp (estimates)",
+          "items": [
+            {
+              "food": "Roasted beet salad with goat cheese, candied pecans, oranges, citrus vinaigrette",
+              "kcal": 420,
+              "protein": 9,
+              "carbs": 30,
+              "fat": 30,
+              "fiber": 6,
+              "nutrients": {}
+            },
+            {
+              "food": "Grilled steak add-on, ~5 oz",
+              "kcal": 300,
+              "protein": 38,
+              "carbs": 0,
+              "fat": 16,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Grilled shrimp add-on, ~4 oz",
+              "kcal": 130,
+              "protein": 24,
+              "carbs": 1,
+              "fat": 3,
+              "fiber": 0,
+              "nutrients": {}
+            }
+          ]
         }
       ],
       "day_type": "rest"

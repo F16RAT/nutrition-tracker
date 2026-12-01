@@ -9275,6 +9275,25 @@
             }
           ],
           "note": ""
+        },
+        {
+          "time": "20:45",
+          "name": "Dinner",
+          "note": "Park Street Kitchen, Hilton Des Moines",
+          "items": [
+            {
+              "food": "Homemade chili, bowl, with cheddar (no sour cream)",
+              "kcal": 450,
+              "protein": 32,
+              "carbs": 30,
+              "fat": 22,
+              "fiber": 8,
+              "nutrients": {
+                "sodium_mg": 1200,
+                "sat_fat_g": 10
+              }
+            }
+          ]
         }
       ],
       "day_type": "rest"

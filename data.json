@@ -9331,6 +9331,40 @@
               }
             }
           ]
+        },
+        {
+          "time": "14:45",
+          "name": "Lunch",
+          "note": "Times Square restaurant, split with Charlotte (half of each)",
+          "items": [
+            {
+              "food": "Philly cheesesteak, half",
+              "kcal": 400,
+              "protein": 24,
+              "carbs": 32,
+              "fat": 19,
+              "fiber": 1.5,
+              "nutrients": {
+                "sodium_mg": 900
+              }
+            },
+            {
+              "food": "Fries, half order",
+              "kcal": 200,
+              "protein": 2,
+              "carbs": 25,
+              "fat": 11,
+              "fiber": 2
+            },
+            {
+              "food": "Mediterranean chicken salad, half (with ~1 tbsp Italian dressing)",
+              "kcal": 300,
+              "protein": 22,
+              "carbs": 10,
+              "fat": 19,
+              "fiber": 3
+            }
+          ]
         }
       ]
     }

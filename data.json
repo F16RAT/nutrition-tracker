@@ -9365,6 +9365,25 @@
               "fiber": 3
             }
           ]
+        },
+        {
+          "time": "15:45",
+          "name": "Snack",
+          "note": "Thrifty's",
+          "items": [
+            {
+              "food": "Thrifty's mint chocolate chip ice cream, single scoop",
+              "kcal": 280,
+              "protein": 4,
+              "carbs": 32,
+              "fat": 15,
+              "fiber": 0.5,
+              "nutrients": {
+                "sugar_g": 28,
+                "sat_fat_g": 10
+              }
+            }
+          ]
         }
       ]
     }

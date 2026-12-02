@@ -9454,6 +9454,42 @@
           ]
         }
       ]
+    },
+    "2026-12-02": {
+      "meals": [
+        {
+          "time": "09:00",
+          "name": "Breakfast",
+          "note": "Snooze, Protein & Veggie Scramble made with whole eggs",
+          "items": [
+            {
+              "food": "Snooze Protein & Veggie Scramble with whole eggs (spinach, mushrooms, peppers, chicken sausage, avocado, Yellowbird salsa)",
+              "kcal": 530,
+              "protein": 42,
+              "carbs": 12,
+              "fat": 35,
+              "fiber": 5,
+              "nutrients": {
+                "choline_mg": 450,
+                "vitamin_d_iu": 200,
+                "sodium_mg": 1100
+              }
+            },
+            {
+              "food": "Cappuccino, whole milk (12 oz)",
+              "kcal": 110,
+              "protein": 6,
+              "carbs": 9,
+              "fat": 6,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 220
+              }
+            }
+          ]
+        }
+      ],
+      "day_type": "lifting"
     }
   }
 }

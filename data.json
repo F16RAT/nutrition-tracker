@@ -9485,6 +9485,17 @@
               "nutrients": {
                 "calcium_mg": 220
               }
+            },
+            {
+              "food": "Sugar packet (1 tsp) in cappuccino",
+              "kcal": 16,
+              "protein": 0,
+              "carbs": 4,
+              "fat": 0,
+              "fiber": 0,
+              "nutrients": {
+                "sugar_g": 4
+              }
             }
           ]
         }

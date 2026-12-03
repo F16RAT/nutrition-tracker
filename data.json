@@ -9593,22 +9593,6 @@
               "fiber": 5
             },
             {
-              "food": "Pita, 1",
-              "kcal": 170,
-              "protein": 6,
-              "carbs": 34,
-              "fat": 1,
-              "fiber": 1
-            },
-            {
-              "food": "Tzatziki, ~2 oz",
-              "kcal": 60,
-              "protein": 2,
-              "carbs": 3,
-              "fat": 5,
-              "fiber": 0
-            },
-            {
               "food": "Dolmades, 2",
               "kcal": 100,
               "protein": 2,

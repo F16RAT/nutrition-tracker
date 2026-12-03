@@ -9732,6 +9732,21 @@
               }
             }
           ]
+        },
+        {
+          "time": "15:15",
+          "name": "Snack",
+          "note": "Whey shake",
+          "items": [
+            {
+              "food": "Berry protein shake (whey, Fage, berries, splash milk)",
+              "kcal": 330,
+              "protein": 45,
+              "carbs": 25,
+              "fat": 5,
+              "fiber": 3
+            }
+          ]
         }
       ],
       "weight_lb": 192.0,

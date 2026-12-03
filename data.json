@@ -1,16 +1,17 @@
 {
   "last_updated": "2026-12-02T17:09:14-06:00",
   "targets": {
-    "kcal": 2200,
+    "kcal": 2250,
     "kcal_by_day_type": {
       "rest": 2100,
-      "lifting": 2300,
+      "lifting": 2350,
+      "golf": 2300,
       "hard": 2450
     },
-    "protein": 160,
+    "protein": 175,
     "protein_range": [
-      150,
-      170
+      165,
+      185
     ],
     "fiber": 35,
     "fat": 75,
@@ -195,7 +196,8 @@
         "unit": "mg",
         "target": 100
       }
-    }
+    },
+    "goal_note": "Recomp from Dec 3 2026: -20 lb fat (visceral), +10 lb muscle (legs/core). 192 lb start."
   },
   "days": {
     "2026-10-28": {

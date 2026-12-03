@@ -9739,12 +9739,13 @@
           "note": "Whey shake",
           "items": [
             {
-              "food": "Berry protein shake (whey, Fage, berries, splash milk)",
-              "kcal": 330,
-              "protein": 45,
-              "carbs": 25,
-              "fat": 5,
-              "fiber": 3
+              "food": "Whey protein shake (1 scoop, water)",
+              "kcal": 130,
+              "protein": 25,
+              "carbs": 3,
+              "fat": 2,
+              "fiber": 0,
+              "nutrients": {}
             }
           ]
         }

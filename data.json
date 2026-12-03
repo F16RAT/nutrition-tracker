@@ -9622,7 +9622,7 @@
         {
           "time": "09:45",
           "name": "Breakfast",
-          "note": "From photo; normal portions of fruit",
+          "note": "From photo; corrected portions",
           "items": [
             {
               "food": "3 whole eggs, poached/cup-cooked",
@@ -9634,11 +9634,11 @@
               "nutrients": {}
             },
             {
-              "food": "Bacon, 4 slices",
-              "kcal": 170,
-              "protein": 12,
+              "food": "Bacon, 3 slices",
+              "kcal": 130,
+              "protein": 9,
               "carbs": 0,
-              "fat": 13,
+              "fat": 10,
               "fiber": 0,
               "nutrients": {}
             },
@@ -9652,22 +9652,63 @@
               "nutrients": {}
             },
             {
-              "food": "Mixed berries (blackberries, raspberries), ~1 cup",
-              "kcal": 65,
-              "protein": 1.5,
-              "carbs": 15,
-              "fat": 0.7,
-              "fiber": 8,
+              "food": "Mixed berries, ~1/2 cup",
+              "kcal": 35,
+              "protein": 0.8,
+              "carbs": 8,
+              "fat": 0.4,
+              "fiber": 4,
               "nutrients": {}
             },
             {
-              "food": "Fruit cup (pineapple, strawberries, kiwi), ~1 cup",
-              "kcal": 85,
-              "protein": 1,
-              "carbs": 21,
-              "fat": 0.3,
-              "fiber": 2.5,
+              "food": "Fruit: 3 pineapple pieces, 1 kiwi slice, 1 strawberry",
+              "kcal": 35,
+              "protein": 0.4,
+              "carbs": 9,
+              "fat": 0.1,
+              "fiber": 1,
               "nutrients": {}
+            },
+            {
+              "food": "AG1 (1 level scoop, 13 g)",
+              "kcal": 40,
+              "protein": 2,
+              "carbs": 6,
+              "fat": 1,
+              "fiber": 2,
+              "nutrients": {
+                "vita_mcg": 550,
+                "vitC_mg": 500,
+                "vite_mg": 20,
+                "b12_mcg": 400,
+                "b6_mg": 5,
+                "folate_mcg": 680,
+                "choline_mg": 25,
+                "calcium_mg": 120,
+                "iron_mg": 1,
+                "magnesium_mg": 30,
+                "zinc_mg": 20,
+                "selenium_mcg": 22,
+                "manganese_mg": 0.4,
+                "sodium_mg": 40,
+                "potassium_mg": 250,
+                "vitk_mcg": 90,
+                "sugar_g": 0.5,
+                "b1_mg": 3,
+                "b2_mg": 2,
+                "niacin_mg_ne": 16,
+                "biotin_mcg": 330,
+                "pantothenic_mg": 4,
+                "phosphorus_mg": 130,
+                "copper_mg": 0.2,
+                "chromium_mcg": 25,
+                "molybdenum_mcg": 45,
+                "coq10_mg": 60,
+                "benfotiamine_mg": 25,
+                "myo_inositol_mg": 100,
+                "boron_mcg": 500,
+                "ala_mg": 100
+              }
             }
           ]
         }

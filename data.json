@@ -9615,6 +9615,63 @@
         }
       ],
       "day_type": "rest"
+    },
+    "2026-12-03": {
+      "day_type": "hard",
+      "meals": [
+        {
+          "time": "09:45",
+          "name": "Breakfast",
+          "note": "From photo; normal portions of fruit",
+          "items": [
+            {
+              "food": "3 whole eggs, poached/cup-cooked",
+              "kcal": 215,
+              "protein": 19,
+              "carbs": 1,
+              "fat": 15,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Bacon, 4 slices",
+              "kcal": 170,
+              "protein": 12,
+              "carbs": 0,
+              "fat": 13,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Toast, 1 slice",
+              "kcal": 100,
+              "protein": 4,
+              "carbs": 18,
+              "fat": 1,
+              "fiber": 1,
+              "nutrients": {}
+            },
+            {
+              "food": "Mixed berries (blackberries, raspberries), ~1 cup",
+              "kcal": 65,
+              "protein": 1.5,
+              "carbs": 15,
+              "fat": 0.7,
+              "fiber": 8,
+              "nutrients": {}
+            },
+            {
+              "food": "Fruit cup (pineapple, strawberries, kiwi), ~1 cup",
+              "kcal": 85,
+              "protein": 1,
+              "carbs": 21,
+              "fat": 0.3,
+              "fiber": 2.5,
+              "nutrients": {}
+            }
+          ]
+        }
+      ]
     }
   }
 }

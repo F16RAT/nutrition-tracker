@@ -9619,7 +9619,7 @@
       "day_type": "rest"
     },
     "2026-12-03": {
-      "day_type": "hard",
+      "day_type": "lifting",
       "meals": [
         {
           "time": "09:45",
@@ -9715,7 +9715,8 @@
           ]
         }
       ],
-      "weight_lb": 192.0
+      "weight_lb": 192.0,
+      "notes": "Pack hike replaced by Day 2 upper + deadlift lift (goal change)."
     }
   }
 }

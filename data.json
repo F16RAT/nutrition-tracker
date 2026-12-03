@@ -9713,6 +9713,25 @@
               }
             }
           ]
+        },
+        {
+          "time": "12:30",
+          "name": "Drink",
+          "note": "Starbucks tall peppermint mocha, half syrup (assumed 2% milk + whip). ~95 mg caffeine, ~25 g sugar.",
+          "items": [
+            {
+              "food": "Starbucks tall peppermint mocha, half syrup",
+              "kcal": 260,
+              "protein": 10,
+              "carbs": 33,
+              "fat": 10,
+              "fiber": 1,
+              "nutrients": {
+                "caffeine_mg": 95,
+                "sugar_g": 25
+              }
+            }
+          ]
         }
       ],
       "weight_lb": 192.0,

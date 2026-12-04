@@ -9785,35 +9785,16 @@
             }
           ],
           "note": ""
-        },
-        {
-          "time": "17:30",
-          "name": "Dinner",
-          "note": "Steak with broccoli; portions assumed (~8 oz cooked steak, ~1.5 cups broccoli)",
-          "items": [
-            {
-              "food": "Steak, ~8 oz cooked (sirloin-type)",
-              "kcal": 480,
-              "protein": 60,
-              "carbs": 0,
-              "fat": 26,
-              "fiber": 0,
-              "nutrients": {}
-            },
-            {
-              "food": "Broccoli, ~1.5 cups cooked",
-              "kcal": 80,
-              "protein": 5,
-              "carbs": 14,
-              "fat": 1,
-              "fiber": 7,
-              "nutrients": {}
-            }
-          ]
         }
       ],
       "weight_lb": 192.0,
-      "notes": "Pack hike replaced by Day 2 upper + deadlift lift (goal change)."
+      "notes": "Pack hike replaced by Day 2 upper + deadlift lift (goal change).",
+      "planned": [
+        {
+          "name": "Dinner (planned)",
+          "note": "Steak ~8 oz + broccoli ~1.5 cups, ~560 kcal, 65 g protein"
+        }
+      ]
     }
   }
 }

@@ -9900,6 +9900,27 @@
               }
             }
           ]
+        },
+        {
+          "time": "19:40",
+          "name": "Dessert",
+          "note": "Lindt Excellence 78%, 2 pieces (20 g), from label",
+          "items": [
+            {
+              "food": "Lindt Excellence 78% dark chocolate, 2 pieces (20 g)",
+              "kcal": 113,
+              "protein": 2,
+              "carbs": 7.3,
+              "fat": 9.3,
+              "fiber": 3.3,
+              "nutrients": {
+                "iron_mg": 0.7,
+                "calcium_mg": 18,
+                "potassium_mg": 204,
+                "sugar_g": 3.3
+              }
+            }
+          ]
         }
       ],
       "weight_lb": 192.0,

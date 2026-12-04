@@ -10162,6 +10162,28 @@
       }
      ],
      "note": ""
+    },
+    {
+     "time": "16:05",
+     "name": "Drink",
+     "note": "Homemade cappuccino, double shot with ~4 oz 2% milk (assumed) and 1 tsp sugar",
+     "items": [
+      {
+       "food": "Homemade cappuccino (double shot, ~4 oz 2% milk, 1 tsp sugar)",
+       "kcal": 80,
+       "protein": 4,
+       "carbs": 10,
+       "fat": 2.5,
+       "fiber": 0,
+       "nutrients": {
+        "sugar_g": 10,
+        "caffeine_mg": 125,
+        "calcium_mg": 150,
+        "sodium_mg": 55,
+        "potassium_mg": 300
+       }
+      }
+     ]
     }
    ],
    "day_type": "lifting",

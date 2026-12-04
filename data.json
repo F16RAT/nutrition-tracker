@@ -9926,6 +9926,11 @@
       "weight_lb": 192.0,
       "notes": "Day 2 upper + deadlift at EOS, ~4:50 PM finish, 61 min, 307 active kcal. (Pack hike replaced.)",
       "active_kcal": 307
+    },
+    "2026-12-04": {
+      "meals": [],
+      "day_type": "lifting",
+      "notes": "Day 1 legs at EOS planned (40-45 min, midday/afternoon); skippable if called on reserve."
     }
   }
 }

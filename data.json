@@ -9819,6 +9819,33 @@
               "nutrients": {}
             }
           ]
+        },
+        {
+          "time": "18:05",
+          "name": "Snack",
+          "note": "Chompie's Jewish rye (label) + butter ~1 tsp assumed",
+          "items": [
+            {
+              "food": "Chompie's Jewish rye bread, 1 slice (38 g)",
+              "kcal": 100,
+              "protein": 4,
+              "carbs": 19,
+              "fat": 1,
+              "fiber": 1,
+              "nutrients": {
+                "sodium_mg": 280
+              }
+            },
+            {
+              "food": "Butter, ~1 tsp",
+              "kcal": 35,
+              "protein": 0,
+              "carbs": 0,
+              "fat": 4,
+              "fiber": 0,
+              "nutrients": {}
+            }
+          ]
         }
       ],
       "weight_lb": 192.0,

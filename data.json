@@ -10034,6 +10034,42 @@
               }
             }
           ]
+        },
+        {
+          "time": "10:20",
+          "name": "Pre-lift snack",
+          "note": "Fage 2% 3/4 cup + 1/2 scoop whey + honey ~1 tsp",
+          "items": [
+            {
+              "food": "Fage 2% Greek yogurt, 3/4 cup",
+              "kcal": 130,
+              "protein": 17,
+              "carbs": 6,
+              "fat": 4,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 190
+              }
+            },
+            {
+              "food": "Whey protein, 1/2 scoop",
+              "kcal": 65,
+              "protein": 12,
+              "carbs": 1.5,
+              "fat": 1,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Honey, ~1 tsp",
+              "kcal": 21,
+              "protein": 0,
+              "carbs": 6,
+              "fat": 0,
+              "fiber": 0,
+              "nutrients": {}
+            }
+          ]
         }
       ],
       "day_type": "lifting",

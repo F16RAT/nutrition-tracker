@@ -10246,6 +10246,30 @@
        }
       }
      ]
+    },
+    {
+     "time": "18:45",
+     "name": "Dessert",
+     "note": "Lindt Excellence 78% cocoa, 1 piece (10 g), per label (3 pieces = 30 g = 170 kcal)",
+     "items": [
+      {
+       "food": "Lindt Excellence 78% dark chocolate, 1 piece (10 g)",
+       "kcal": 57,
+       "protein": 1,
+       "carbs": 3.7,
+       "fat": 4.7,
+       "fiber": 1.7,
+       "nutrients": {
+        "sat_fat_g": 3,
+        "sugar_g": 1.7,
+        "added_sugar_g": 1.7,
+        "calcium_mg": 9,
+        "iron_mg": 0.33,
+        "potassium_mg": 102,
+        "caffeine_mg": 8
+       }
+      }
+     ]
     }
    ],
    "day_type": "lifting",

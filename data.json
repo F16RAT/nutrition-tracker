@@ -10184,6 +10184,68 @@
        }
       }
      ]
+    },
+    {
+     "time": "18:35",
+     "name": "Dinner",
+     "note": "From photo: baked salmon ~6 oz cooked with lime, steamed broccoli ~1.5 cups, brown rice ~3/4 cup, butter pat ~1 tbsp (portions estimated)",
+     "items": [
+      {
+       "food": "Baked salmon, ~6 oz cooked, with lime",
+       "kcal": 350,
+       "protein": 37,
+       "carbs": 0,
+       "fat": 21,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 100,
+        "potassium_mg": 640,
+        "vitd_mcg": 15,
+        "b12_mcg": 5,
+        "selenium_mcg": 70,
+        "epa_mg": 700,
+        "dha_mg": 1200
+       }
+      },
+      {
+       "food": "Steamed broccoli, ~1.5 cups",
+       "kcal": 50,
+       "protein": 4,
+       "carbs": 10,
+       "fat": 0.5,
+       "fiber": 4.5,
+       "nutrients": {
+        "vitC_mg": 150,
+        "vitk_mcg": 200,
+        "potassium_mg": 440,
+        "folate_mcg": 150
+       }
+      },
+      {
+       "food": "Brown rice, ~3/4 cup cooked",
+       "kcal": 165,
+       "protein": 3.5,
+       "carbs": 34,
+       "fat": 1.3,
+       "fiber": 2.5,
+       "nutrients": {
+        "magnesium_mg": 60,
+        "manganese_mg": 1.6
+       }
+      },
+      {
+       "food": "Butter, ~1 tbsp",
+       "kcal": 100,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 11.5,
+       "fiber": 0,
+       "nutrients": {
+        "sat_fat_g": 7.3,
+        "sodium_mg": 90
+       }
+      }
+     ]
     }
    ],
    "day_type": "lifting",

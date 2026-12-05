@@ -10276,6 +10276,110 @@
    "notes": "Day 1 legs at EOS done ~12:38 PM, 73 min, 370 active kcal.",
    "weight_lb": 190.8,
    "active_kcal": 370
+  },
+  "2026-12-05": {
+   "meals": [
+    {
+     "time": "12:15",
+     "name": "Breakfast",
+     "note": "From photo: 3 scrambled eggs, 1 slice sourdough toast (light butter est.), Fage 2% ~1/2 cup with raspberries/blackberries/blueberries ~3/4 cup, AG1 confirmed",
+     "items": [
+      {
+       "food": "Scrambled eggs, 3 large (a little butter)",
+       "kcal": 250,
+       "protein": 18,
+       "carbs": 1,
+       "fat": 19,
+       "fiber": 0,
+       "nutrients": {
+        "choline_mg": 440,
+        "b12_mcg": 1.4,
+        "selenium_mcg": 46,
+        "vitd_mcg": 3,
+        "sodium_mg": 250
+       }
+      },
+      {
+       "food": "Sourdough toast, 1 slice, light butter (est.)",
+       "kcal": 155,
+       "protein": 4,
+       "carbs": 23,
+       "fat": 5,
+       "fiber": 1,
+       "nutrients": {
+        "sodium_mg": 260
+       }
+      },
+      {
+       "food": "Fage 2% Greek yogurt, ~1/2 cup",
+       "kcal": 85,
+       "protein": 11.5,
+       "carbs": 4,
+       "fat": 2.5,
+       "fiber": 0,
+       "nutrients": {
+        "calcium_mg": 125
+       }
+      },
+      {
+       "food": "Mixed berries (raspberry, blackberry, blueberry), ~3/4 cup",
+       "kcal": 50,
+       "protein": 1,
+       "carbs": 12,
+       "fat": 0.5,
+       "fiber": 5,
+       "nutrients": {
+        "vitC_mg": 20,
+        "vitk_mcg": 15,
+        "manganese_mg": 0.6
+       }
+      },
+      {
+       "food": "AG1 (1 level scoop, 13 g)",
+       "kcal": 40,
+       "protein": 2,
+       "carbs": 6,
+       "fat": 1,
+       "fiber": 2,
+       "nutrients": {
+        "vita_mcg": 550,
+        "vitC_mg": 500,
+        "vite_mg": 20,
+        "b12_mcg": 400,
+        "b6_mg": 5,
+        "folate_mcg": 680,
+        "choline_mg": 25,
+        "calcium_mg": 120,
+        "iron_mg": 1,
+        "magnesium_mg": 30,
+        "zinc_mg": 20,
+        "selenium_mcg": 22,
+        "manganese_mg": 0.4,
+        "sodium_mg": 40,
+        "potassium_mg": 250,
+        "vitk_mcg": 90,
+        "sugar_g": 0.5,
+        "b1_mg": 3,
+        "b2_mg": 2,
+        "niacin_mg_ne": 16,
+        "biotin_mcg": 330,
+        "pantothenic_mg": 4,
+        "phosphorus_mg": 130,
+        "copper_mg": 0.2,
+        "chromium_mcg": 25,
+        "molybdenum_mcg": 45,
+        "coq10_mg": 60,
+        "benfotiamine_mg": 25,
+        "myo_inositol_mg": 100,
+        "boron_mcg": 500,
+        "ala_mg": 100
+       }
+      }
+     ]
+    }
+   ],
+   "day_type": "lifting",
+   "notes": "Reserve day; Fitness Coach plan Day 3 legs (power) + golf speed at EOS, ~45-50 min, time TBD"
   }
  }
 }

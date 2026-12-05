@@ -10282,7 +10282,7 @@
     {
      "time": "12:15",
      "name": "Breakfast",
-     "note": "From photo: 3 scrambled eggs, 1 slice sourdough toast (light butter est.), Fage 2% ~1/2 cup with raspberries/blackberries/blueberries ~3/4 cup, AG1 confirmed",
+     "note": "From photo: 3 scrambled eggs, 1 slice sourdough toast (light butter est.), Fage 5% ~1/2 cup with raspberries/blackberries/blueberries ~3/4 cup, AG1 confirmed",
      "items": [
       {
        "food": "Scrambled eggs, 3 large (a little butter)",
@@ -10311,11 +10311,11 @@
        }
       },
       {
-       "food": "Fage 2% Greek yogurt, ~1/2 cup",
-       "kcal": 85,
-       "protein": 11.5,
+       "food": "Fage Total 5% Greek yogurt, ~1/2 cup",
+       "kcal": 115,
+       "protein": 11,
        "carbs": 4,
-       "fat": 2.5,
+       "fat": 5,
        "fiber": 0,
        "nutrients": {
         "calcium_mg": 125

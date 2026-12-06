@@ -10455,6 +10455,85 @@
             }
           ],
           "note": ""
+        },
+        {
+          "time": "18:45",
+          "name": "Dinner",
+          "note": "Photo estimate: 2 lamb puff-pastry squares, Greek salad with feta slab, olives, olive oil, 3 dolmas.",
+          "items": [
+            {
+              "food": "Lamb in puff pastry, 2 squares",
+              "kcal": 720,
+              "protein": 28,
+              "carbs": 52,
+              "fat": 44,
+              "fiber": 2,
+              "nutrients": {
+                "sodium_mg": 900,
+                "satfat_g": 18,
+                "iron_mg": 3,
+                "zinc_mg": 5
+              }
+            },
+            {
+              "food": "Feta, ~2 oz slab with oregano",
+              "kcal": 150,
+              "protein": 8,
+              "carbs": 2,
+              "fat": 12,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 630,
+                "calcium_mg": 280,
+                "satfat_g": 8
+              }
+            },
+            {
+              "food": "Cucumber, tomato, red onion",
+              "kcal": 40,
+              "protein": 1.5,
+              "carbs": 8,
+              "fat": 0.3,
+              "fiber": 2,
+              "nutrients": {
+                "potassium_mg": 400,
+                "vitC_mg": 20
+              }
+            },
+            {
+              "food": "Kalamata and green olives, ~8",
+              "kcal": 60,
+              "protein": 0.4,
+              "carbs": 2,
+              "fat": 6,
+              "fiber": 1,
+              "nutrients": {
+                "sodium_mg": 500
+              }
+            },
+            {
+              "food": "Olive oil dressing, ~1 tbsp",
+              "kcal": 120,
+              "protein": 0,
+              "carbs": 0,
+              "fat": 14,
+              "fiber": 0,
+              "nutrients": {
+                "vitE_mg": 2
+              }
+            },
+            {
+              "food": "Dolmas, 3",
+              "kcal": 150,
+              "protein": 2,
+              "carbs": 18,
+              "fat": 8,
+              "fiber": 2,
+              "nutrients": {
+                "sodium_mg": 450
+              }
+            }
+          ]
         }
       ],
       "day_type": "golf",

@@ -10462,17 +10462,17 @@
           "note": "Photo estimate: 2 lamb puff-pastry squares, Greek salad with feta slab, olives, olive oil, 3 dolmas.",
           "items": [
             {
-              "food": "Lamb in puff pastry, 2 squares",
-              "kcal": 720,
-              "protein": 28,
-              "carbs": 52,
-              "fat": 44,
-              "fiber": 2,
+              "food": "Lamb in puff pastry, 1 square",
+              "kcal": 360,
+              "protein": 14,
+              "carbs": 26,
+              "fat": 22,
+              "fiber": 1,
               "nutrients": {
-                "sodium_mg": 900,
-                "satfat_g": 18,
-                "iron_mg": 3,
-                "zinc_mg": 5
+                "sodium_mg": 450,
+                "satfat_g": 9,
+                "iron_mg": 1.5,
+                "zinc_mg": 2.5
               }
             },
             {

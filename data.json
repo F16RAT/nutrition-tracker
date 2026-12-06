@@ -10534,6 +10534,46 @@
               }
             }
           ]
+        },
+        {
+          "time": "18:55",
+          "name": "Dessert",
+          "note": "Fage 5% + 1 scoop CPB whey + berries, no honey.",
+          "items": [
+            {
+              "food": "Fage Total 5% Greek yogurt, ~1/2 cup",
+              "kcal": 115,
+              "protein": 11,
+              "carbs": 4,
+              "fat": 5,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 125
+              }
+            },
+            {
+              "food": "Whey protein (ON Gold Standard Chocolate Peanut Butter), 1 scoop",
+              "kcal": 130,
+              "protein": 24,
+              "carbs": 3,
+              "fat": 2,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Mixed berries, ~1/2 cup",
+              "kcal": 35,
+              "protein": 0.7,
+              "carbs": 8,
+              "fat": 0.3,
+              "fiber": 3.3,
+              "nutrients": {
+                "vitC_mg": 13,
+                "vitk_mcg": 10,
+                "manganese_mg": 0.4
+              }
+            }
+          ]
         }
       ],
       "day_type": "golf",

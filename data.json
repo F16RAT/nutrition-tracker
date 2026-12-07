@@ -10863,6 +10863,26 @@
               }
             }
           ]
+        },
+        {
+          "time": "19:25",
+          "name": "Dessert",
+          "note": "First Creami spin; contains peanut-flavored whey (no peanuts)",
+          "items": [
+            {
+              "food": "Chocolate PB protein frozen yogurt (Creami), ~1/6 tub, incl. re-spin milk",
+              "kcal": 140,
+              "protein": 14,
+              "carbs": 9,
+              "fat": 5.5,
+              "fiber": 0.5,
+              "nutrients": {
+                "calcium_mg": 180,
+                "sugar_g": 7,
+                "sodium_mg": 80
+              }
+            }
+          ]
         }
       ]
     }

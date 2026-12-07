@@ -10918,7 +10918,61 @@
     "2026-12-07": {
       "day_type": "rest",
       "notes": "CLT layover after PHX-CLT red-eye (SEQ 11525). Skipped hotel gym; 3-mile walk instead. Rest-level targets.",
-      "meals": []
+      "meals": [
+        {
+          "time": "11:30",
+          "name": "Breakfast (break fast)",
+          "note": "Starbucks CLT, ~1:30 PM ET. Broke red-eye fast.",
+          "items": [
+            {
+              "food": "Starbucks Bacon & Gruyere Egg Bites, 1 order (2)",
+              "kcal": 300,
+              "protein": 19,
+              "carbs": 9,
+              "fat": 20,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 680
+              }
+            },
+            {
+              "food": "Starbucks Egg White & Roasted Red Pepper Egg Bites, 1 order (2)",
+              "kcal": 170,
+              "protein": 12,
+              "carbs": 11,
+              "fat": 8,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 470
+              }
+            },
+            {
+              "food": "Starbucks tall flat white, whole milk",
+              "kcal": 170,
+              "protein": 9,
+              "carbs": 14,
+              "fat": 9,
+              "fiber": 0,
+              "nutrients": {
+                "caffeine_mg": 130,
+                "calcium_mg": 300,
+                "sodium_mg": 130
+              }
+            },
+            {
+              "food": "Sugar, 1 packet",
+              "kcal": 15,
+              "protein": 0,
+              "carbs": 4,
+              "fat": 0,
+              "fiber": 0,
+              "nutrients": {
+                "sugar_g": 4
+              }
+            }
+          ]
+        }
+      ]
     }
   }
 }

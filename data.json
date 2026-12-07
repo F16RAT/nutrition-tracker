@@ -10971,6 +10971,24 @@
               }
             }
           ]
+        },
+        {
+          "time": "12:30",
+          "name": "Drink",
+          "note": "Starbucks CLT ~2:30 PM ET",
+          "items": [
+            {
+              "food": "Starbucks Venti iced green tea, unsweetened",
+              "kcal": 0,
+              "protein": 0,
+              "carbs": 0,
+              "fat": 0,
+              "fiber": 0,
+              "nutrients": {
+                "caffeine_mg": 35
+              }
+            }
+          ]
         }
       ]
     }

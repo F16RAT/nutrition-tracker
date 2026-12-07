@@ -10813,6 +10813,56 @@
               }
             }
           ]
+        },
+        {
+          "time": "18:55",
+          "name": "Dinner",
+          "note": "Pre-red-eye dinner, estimated from photo",
+          "items": [
+            {
+              "food": "Top sirloin steak, grilled, ~8 oz cooked",
+              "kcal": 430,
+              "protein": 62,
+              "carbs": 0,
+              "fat": 18,
+              "fiber": 0,
+              "nutrients": {
+                "iron_mg": 4.5,
+                "zinc_mg": 10,
+                "vitamin_b12_mcg": 3.2,
+                "sodium_mg": 130,
+                "potassium_mg": 800
+              }
+            },
+            {
+              "food": "Cottage cheese 4%, ~3/4 cup",
+              "kcal": 165,
+              "protein": 19,
+              "carbs": 6,
+              "fat": 7,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 140,
+                "sodium_mg": 620
+              }
+            },
+            {
+              "food": "Sauteed spinach, ~3/4 cup cooked, ~1 tsp fat",
+              "kcal": 70,
+              "protein": 4,
+              "carbs": 5,
+              "fat": 5,
+              "fiber": 4,
+              "nutrients": {
+                "vitamin_k_mcg": 660,
+                "vitamin_a_mcg": 700,
+                "folate_mcg": 200,
+                "magnesium_mg": 120,
+                "iron_mg": 3,
+                "potassium_mg": 620
+              }
+            }
+          ]
         }
       ]
     }

@@ -10883,6 +10883,35 @@
               }
             }
           ]
+        },
+        {
+          "time": "22:25",
+          "name": "Red-eye hydration",
+          "note": "Sipped over the red-eye; does not break fast",
+          "items": [
+            {
+              "food": "DryWater Hydration Powder, Lemon Lime, 1 stick (11 g) in water",
+              "kcal": 10,
+              "protein": 0,
+              "carbs": 2,
+              "fat": 0,
+              "fiber": 1,
+              "nutrients": {
+                "sodium_mg": 380,
+                "potassium_mg": 1000,
+                "calcium_mg": 40,
+                "magnesium_mg": 40,
+                "zinc_mg": 1.5,
+                "chloride_mg": 150,
+                "vitamin_c_mg": 70,
+                "niacin_mg": 20,
+                "vitamin_b6_mg": 2.5,
+                "vitamin_b12_mcg": 10,
+                "pantothenic_acid_mg": 6,
+                "sugar_g": 1
+              }
+            }
+          ]
         }
       ]
     }

@@ -11026,6 +11026,104 @@
       }
      ],
      "note": ""
+    },
+    {
+     "time": "16:15",
+     "name": "Dinner",
+     "note": "Frozen lemon chicken box, on CLT-DFW",
+     "items": [
+      {
+       "food": "Lemon chicken breast, ~1 pack (~3 servings)",
+       "kcal": 300,
+       "protein": 60,
+       "carbs": 0,
+       "fat": 6,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 700
+       }
+      },
+      {
+       "food": "Lemon sauce, 2-3 tbsp",
+       "kcal": 60,
+       "protein": 0,
+       "carbs": 8,
+       "fat": 3,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 200
+       }
+      },
+      {
+       "food": "Canned green beans, ~1 cup, rinsed",
+       "kcal": 35,
+       "protein": 2,
+       "carbs": 7,
+       "fat": 0,
+       "fiber": 3,
+       "nutrients": {
+        "sodium_mg": 300,
+        "vitk_mcg": 40,
+        "vitC_mg": 5
+       }
+      },
+      {
+       "food": "Beer, regular, 12 oz (est.)",
+       "kcal": 150,
+       "protein": 1.6,
+       "carbs": 13,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "alcohol_g": 14,
+        "potassium_mg": 95
+       }
+      }
+     ]
+    },
+    {
+     "time": "18:30",
+     "name": "Snack",
+     "note": "Fage jar with whey and berries",
+     "items": [
+      {
+       "food": "Fage 5% Greek yogurt (~3/4 cup)",
+       "kcal": 160,
+       "protein": 16,
+       "carbs": 6,
+       "fat": 8,
+       "fiber": 0,
+       "nutrients": {
+        "calcium_mg": 180,
+        "satfat_g": 5
+       }
+      },
+      {
+       "food": "ON Gold Standard whey, chocolate PB, 1 scoop (assumed)",
+       "kcal": 120,
+       "protein": 24,
+       "carbs": 3,
+       "fat": 1.5,
+       "fiber": 1,
+       "nutrients": {
+        "calcium_mg": 130,
+        "sodium_mg": 130
+       }
+      },
+      {
+       "food": "Mixed berries, ~3/4 cup",
+       "kcal": 50,
+       "protein": 1,
+       "carbs": 12,
+       "fat": 0.5,
+       "fiber": 5,
+       "nutrients": {
+        "vitC_mg": 20,
+        "vitk_mcg": 15,
+        "manganese_mg": 0.6
+       }
+      }
+     ]
     }
    ]
   }

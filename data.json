@@ -11252,15 +11252,15 @@
      "note": "Cappuccino",
      "items": [
       {
-       "food": "Cappuccino, grande, whole milk (est.)",
-       "kcal": 140,
-       "protein": 8,
-       "carbs": 12,
-       "fat": 7,
+       "food": "Cappuccino, 12 oz, whole milk (est.)",
+       "kcal": 110,
+       "protein": 6,
+       "carbs": 9,
+       "fat": 6,
        "fiber": 0,
        "nutrients": {
-        "caffeine_mg": 150,
-        "calcium_mg": 280
+        "caffeine_mg": 75,
+        "calcium_mg": 210
        }
       },
       {

@@ -11100,15 +11100,15 @@
        }
       },
       {
-       "food": "ON Gold Standard whey, chocolate PB, 1 scoop (assumed)",
-       "kcal": 120,
-       "protein": 24,
-       "carbs": 3,
-       "fat": 1.5,
-       "fiber": 1,
+       "food": "ON Gold Standard whey, chocolate PB, 1/2 scoop",
+       "kcal": 60,
+       "protein": 12,
+       "carbs": 1.5,
+       "fat": 0.8,
+       "fiber": 0.5,
        "nutrients": {
-        "calcium_mg": 130,
-        "sodium_mg": 130
+        "calcium_mg": 65,
+        "sodium_mg": 65
        }
       },
       {

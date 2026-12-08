@@ -11144,6 +11144,27 @@
        }
       }
      ]
+    },
+    {
+     "time": "17:20",
+     "name": "Snack",
+     "note": "On CLT-DFW",
+     "items": [
+      {
+       "food": "Almonds, handful (~1 oz)",
+       "kcal": 165,
+       "protein": 6,
+       "carbs": 6,
+       "fat": 14,
+       "fiber": 3.5,
+       "nutrients": {
+        "vitE_mg": 7.3,
+        "magnesium_mg": 77,
+        "calcium_mg": 76,
+        "potassium_mg": 208
+       }
+      }
+     ]
     }
    ]
   }

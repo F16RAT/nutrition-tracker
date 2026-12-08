@@ -11275,6 +11275,24 @@
        }
       }
      ]
+    },
+    {
+     "time": "11:35",
+     "name": "Snack",
+     "note": "Post-lift, DFW hotel",
+     "items": [
+      {
+       "food": "Chomps beef stick, original (est.)",
+       "kcal": 100,
+       "protein": 10,
+       "carbs": 0,
+       "fat": 6,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 400
+       }
+      }
+     ]
     }
    ]
   }

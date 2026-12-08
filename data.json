@@ -11165,6 +11165,26 @@
        }
       }
      ]
+    },
+    {
+     "time": "21:00",
+     "name": "Drinks",
+     "note": "DFW hotel bar",
+     "items": [
+      {
+       "food": "IPA beer, 12 oz x2 (est.)",
+       "kcal": 400,
+       "protein": 4,
+       "carbs": 36,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "alcohol_g": 30,
+        "potassium_mg": 200,
+        "sodium_mg": 30
+       }
+      }
+     ]
     }
    ]
   }

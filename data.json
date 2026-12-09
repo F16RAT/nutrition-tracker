@@ -11416,6 +11416,25 @@
        }
       }
      ]
+    },
+    {
+     "time": "17:20",
+     "name": "Drink",
+     "note": "MIA airport",
+     "items": [
+      {
+       "food": "Cafe con leche, 12 oz, whole milk, unsweetened (est.)",
+       "kcal": 150,
+       "protein": 8,
+       "carbs": 12,
+       "fat": 8,
+       "fiber": 0,
+       "nutrients": {
+        "caffeine_mg": 130,
+        "calcium_mg": 280
+       }
+      }
+     ]
     }
    ]
   }

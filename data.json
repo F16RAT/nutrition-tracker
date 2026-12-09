@@ -11435,6 +11435,111 @@
        }
       }
      ]
+    },
+    {
+     "time": "17:45",
+     "name": "Dinner",
+     "note": "La Carreta Cuban Cafe, MIA (across from D39)",
+     "items": [
+      {
+       "food": "Beef and pepper skewers, 2 (~7 oz beef, est.)",
+       "kcal": 450,
+       "protein": 50,
+       "carbs": 8,
+       "fat": 24,
+       "fiber": 2,
+       "nutrients": {
+        "iron_mg": 5,
+        "zinc_mg": 10,
+        "b12_mcg": 4,
+        "vitC_mg": 60,
+        "sodium_mg": 600
+       }
+      },
+      {
+       "food": "Maduros (fried sweet plantains), 3 pieces",
+       "kcal": 225,
+       "protein": 1.5,
+       "carbs": 38,
+       "fat": 7,
+       "fiber": 2.5,
+       "nutrients": {
+        "potassium_mg": 420,
+        "vitA_mcg": 45,
+        "vitC_mg": 9,
+        "magnesium_mg": 28
+       }
+      },
+      {
+       "food": "Moros (rice and black beans), 1/2 cup",
+       "kcal": 135,
+       "protein": 4,
+       "carbs": 24,
+       "fat": 3,
+       "fiber": 3.5,
+       "nutrients": {
+        "potassium_mg": 160,
+        "folate_mcg": 60,
+        "iron_mg": 1.2,
+        "magnesium_mg": 25
+       }
+      }
+     ]
+    },
+    {
+     "time": "20:00",
+     "name": "Snack",
+     "note": "Fage jar on MIA-PHX flight (logged at Todd's request)",
+     "items": [
+      {
+       "food": "Fage 5% Greek yogurt (~3/4 cup)",
+       "kcal": 160,
+       "protein": 16,
+       "carbs": 6,
+       "fat": 8,
+       "fiber": 0,
+       "nutrients": {
+        "calcium_mg": 180,
+        "satfat_g": 5
+       }
+      },
+      {
+       "food": "ON Gold Standard whey, chocolate PB, 1/2 scoop",
+       "kcal": 60,
+       "protein": 12,
+       "carbs": 1.5,
+       "fat": 0.8,
+       "fiber": 0.5,
+       "nutrients": {
+        "calcium_mg": 65,
+        "sodium_mg": 65
+       }
+      },
+      {
+       "food": "Mixed berries, ~3/4 cup",
+       "kcal": 50,
+       "protein": 1,
+       "carbs": 12,
+       "fat": 0.5,
+       "fiber": 5,
+       "nutrients": {
+        "vitC_mg": 20,
+        "vitk_mcg": 15,
+        "manganese_mg": 0.6
+       }
+      },
+      {
+       "food": "Creatine monohydrate, 5 g",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "creatine_g": 5
+       }
+      }
+     ]
     }
    ]
   }

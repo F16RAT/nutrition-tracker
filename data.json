@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T19:38:00-07:00",
+  "last_updated": "2026-12-09T20:42:00-07:00",
   "targets": {
     "kcal": 2250,
     "kcal_by_day_type": {
@@ -11823,6 +11823,26 @@
               "fat": 0,
               "fiber": 1,
               "nutrients": {}
+            }
+          ]
+        },
+        {
+          "time": "20:40",
+          "name": "Dessert",
+          "note": "Homemade Creami vanilla gelato",
+          "items": [
+            {
+              "food": "Homemade vanilla gelato (Creami XL custard base), 1/4 tub",
+              "kcal": 395,
+              "protein": 8.5,
+              "carbs": 36.5,
+              "fat": 25,
+              "fiber": 0,
+              "nutrients": {
+                "sugar_g": 34,
+                "calcium_mg": 150,
+                "choline_mg": 110
+              }
             }
           ]
         }

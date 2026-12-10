@@ -11880,6 +11880,54 @@
               }
             }
           ]
+        },
+        {
+          "time": "13:55",
+          "name": "Post-lift yogurt bowl",
+          "note": "Same as Dec 9 bowl",
+          "items": [
+            {
+              "food": "Fage 5% Greek yogurt, about 3/4 cup (170 g)",
+              "kcal": 160,
+              "protein": 16,
+              "carbs": 6,
+              "fat": 8.5,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 200
+              }
+            },
+            {
+              "food": "ON Gold Standard whey, Vanilla Ice Cream, 1 scoop",
+              "kcal": 120,
+              "protein": 24,
+              "carbs": 4,
+              "fat": 1,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 130,
+                "sodium_mg": 100
+              }
+            },
+            {
+              "food": "Purely Elizabeth Dark Chocolate Blueberry Protein Granola, about 1/3 cup (30 g)",
+              "kcal": 135,
+              "protein": 5,
+              "carbs": 15,
+              "fat": 6,
+              "fiber": 2,
+              "nutrients": {}
+            },
+            {
+              "food": "Mixed berries (blueberry, raspberry), about 1/2 cup",
+              "kcal": 40,
+              "protein": 0.6,
+              "carbs": 10,
+              "fat": 0.3,
+              "fiber": 3,
+              "nutrients": {}
+            }
+          ]
         }
       ]
     }

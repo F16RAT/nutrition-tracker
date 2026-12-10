@@ -11928,6 +11928,33 @@
               "nutrients": {}
             }
           ]
+        },
+        {
+          "time": "15:32",
+          "name": "Affogato snack",
+          "note": "Estimated from photo; caffeine status TBD",
+          "items": [
+            {
+              "food": "Homemade vanilla gelato (Creami), ~1/8 tub",
+              "kcal": 198,
+              "protein": 4.3,
+              "carbs": 18.3,
+              "fat": 12.5,
+              "fiber": 0,
+              "nutrients": {}
+            },
+            {
+              "food": "Espresso, double shot",
+              "kcal": 5,
+              "protein": 0.3,
+              "carbs": 0,
+              "fat": 0,
+              "fiber": 0,
+              "nutrients": {
+                "caffeine_mg": 125
+              }
+            }
+          ]
         }
       ]
     }

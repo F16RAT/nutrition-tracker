@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T18:48:00-07:00",
+  "last_updated": "2026-12-09T19:38:00-07:00",
   "targets": {
     "kcal": 2250,
     "kcal_by_day_type": {
@@ -11751,6 +11751,77 @@
               "carbs": 10,
               "fat": 0.3,
               "fiber": 3,
+              "nutrients": {}
+            }
+          ]
+        },
+        {
+          "time": "19:30",
+          "name": "Dinner (Chipotle bowl)",
+          "note": "Double steak bowl",
+          "items": [
+            {
+              "food": "Chipotle steak, double (8 oz)",
+              "kcal": 300,
+              "protein": 42,
+              "carbs": 2,
+              "fat": 12,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 660
+              }
+            },
+            {
+              "food": "Chipotle brown rice",
+              "kcal": 210,
+              "protein": 4,
+              "carbs": 36,
+              "fat": 6,
+              "fiber": 2,
+              "nutrients": {
+                "sodium_mg": 190
+              }
+            },
+            {
+              "food": "Chipotle black beans",
+              "kcal": 130,
+              "protein": 8,
+              "carbs": 22,
+              "fat": 1.5,
+              "fiber": 7,
+              "nutrients": {
+                "sodium_mg": 210
+              }
+            },
+            {
+              "food": "Chipotle fajita veggies",
+              "kcal": 20,
+              "protein": 1,
+              "carbs": 5,
+              "fat": 0.5,
+              "fiber": 1,
+              "nutrients": {
+                "sodium_mg": 150
+              }
+            },
+            {
+              "food": "Chipotle fresh tomato salsa",
+              "kcal": 25,
+              "protein": 0,
+              "carbs": 4,
+              "fat": 0,
+              "fiber": 1,
+              "nutrients": {
+                "sodium_mg": 550
+              }
+            },
+            {
+              "food": "Romaine lettuce",
+              "kcal": 5,
+              "protein": 0,
+              "carbs": 1,
+              "fat": 0,
+              "fiber": 1,
               "nutrients": {}
             }
           ]

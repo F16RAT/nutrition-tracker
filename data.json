@@ -11847,6 +11847,41 @@
           ]
         }
       ]
+    },
+    "2026-12-10": {
+      "day_type": "lift",
+      "notes": "Day 2 (upper + deadlift) planned this afternoon at EOS; may golf instead. Lift-day targets tentatively.",
+      "meals": [
+        {
+          "time": "10:45",
+          "name": "Starbucks breakfast",
+          "note": "Coffee drink TBD",
+          "items": [
+            {
+              "food": "Starbucks Spinach Feta Egg White Wrap",
+              "kcal": 290,
+              "protein": 20,
+              "carbs": 34,
+              "fat": 8,
+              "fiber": 3,
+              "nutrients": {
+                "sodium_mg": 840
+              }
+            },
+            {
+              "food": "Starbucks Bacon & Gruy\u00e8re Egg Bites (2)",
+              "kcal": 300,
+              "protein": 19,
+              "carbs": 9,
+              "fat": 20,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 680
+              }
+            }
+          ]
+        }
+      ]
     }
   }
 }

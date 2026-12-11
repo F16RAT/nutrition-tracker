@@ -12105,7 +12105,7 @@
     },
     "2026-12-11": {
       "day_type": "lift",
-      "notes": "Day type TBD (Day 2 lift or golf likely).",
+      "notes": "Day 2 (upper + hinge) at EOS: 1:12:46, 391 active / 527 total kcal (pull-ups 2x8, DL 2x6@215, DB bench 65s, pulldown 130, row 145, 2 rounds core). Lift-day targets.",
       "meals": [
         {
           "time": "10:36",
@@ -12201,6 +12201,56 @@
                 "boron_mcg": 500,
                 "ala_mg": 100
               }
+            }
+          ]
+        },
+        {
+          "time": "13:52",
+          "name": "Post-lift protein shake",
+          "note": "Estimated from photo (~1/2 cup Fage 5%, ~1 cup Horizon whole milk, 1 scoop ON Vanilla whey, ~3/4 cup frozen berry blend)",
+          "items": [
+            {
+              "food": "Fage 5% Greek yogurt, ~1/2 cup (115 g)",
+              "kcal": 108,
+              "protein": 10.8,
+              "carbs": 3.4,
+              "fat": 5.8,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 130
+              }
+            },
+            {
+              "food": "Horizon Organic whole milk, ~1 cup (240 ml)",
+              "kcal": 150,
+              "protein": 8,
+              "carbs": 12,
+              "fat": 8,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 300,
+                "sodium_mg": 130
+              }
+            },
+            {
+              "food": "ON Gold Standard whey, Vanilla Ice Cream, 1 scoop",
+              "kcal": 120,
+              "protein": 24,
+              "carbs": 3,
+              "fat": 1.5,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 130
+              }
+            },
+            {
+              "food": "Organic frozen berry blend, ~3/4 cup",
+              "kcal": 55,
+              "protein": 1,
+              "carbs": 13,
+              "fat": 0.3,
+              "fiber": 4,
+              "nutrients": {}
             }
           ]
         }

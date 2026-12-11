@@ -12282,6 +12282,25 @@
               }
             }
           ]
+        },
+        {
+          "time": "15:00",
+          "name": "Starbucks coffee",
+          "note": "Assumed Grande (16 oz); right at 3 PM caffeine cutoff",
+          "items": [
+            {
+              "food": "Starbucks Vanilla Sweet Cream Cold Brew (Grande, 16 oz)",
+              "kcal": 110,
+              "protein": 1,
+              "carbs": 14,
+              "fat": 5,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 25,
+                "caffeine_mg": 185
+              }
+            }
+          ]
         }
       ]
     }

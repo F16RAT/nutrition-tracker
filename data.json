@@ -12041,6 +12041,65 @@
               "nutrients": {}
             }
           ]
+        },
+        {
+          "time": "18:40",
+          "name": "Dinner, part 2",
+          "note": "Salami sandwich, estimated from photo (assumed 1 slice provolone)",
+          "items": [
+            {
+              "food": "Sandwich roll",
+              "kcal": 200,
+              "protein": 7,
+              "carbs": 38,
+              "fat": 3,
+              "fiber": 2,
+              "nutrients": {
+                "sodium_mg": 380
+              }
+            },
+            {
+              "food": "Salami, 4 slices (~40 g)",
+              "kcal": 160,
+              "protein": 9,
+              "carbs": 1,
+              "fat": 13,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 720
+              }
+            },
+            {
+              "food": "Provolone, 1 slice",
+              "kcal": 80,
+              "protein": 6,
+              "carbs": 0,
+              "fat": 6,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 200,
+                "calcium_mg": 200
+              }
+            },
+            {
+              "food": "Lettuce and tomato",
+              "kcal": 10,
+              "protein": 0.5,
+              "carbs": 2,
+              "fat": 0,
+              "fiber": 0.7,
+              "nutrients": {}
+            },
+            {
+              "food": "Waterloo sparkling water",
+              "kcal": 0,
+              "protein": 0,
+              "carbs": 0,
+              "fat": 0,
+              "fiber": 0,
+              "nutrients": {}
+            }
+          ]
         }
       ]
     }

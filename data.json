@@ -12102,6 +12102,68 @@
           ]
         }
       ]
+    },
+    "2026-12-11": {
+      "day_type": "lift",
+      "notes": "Day type TBD (Day 2 lift or golf likely).",
+      "meals": [
+        {
+          "time": "10:36",
+          "name": "Breakfast",
+          "note": "Estimated from photo; green drink (likely AG1) pending confirmation",
+          "items": [
+            {
+              "food": "3 scrambled eggs (cooked with a little butter)",
+              "kcal": 250,
+              "protein": 19,
+              "carbs": 1.5,
+              "fat": 18.5,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 240
+              }
+            },
+            {
+              "food": "Khorasan sourdough toast, 1 slice with butter",
+              "kcal": 195,
+              "protein": 6,
+              "carbs": 30,
+              "fat": 5,
+              "fiber": 3,
+              "nutrients": {
+                "sodium_mg": 320
+              }
+            },
+            {
+              "food": "Fresh pineapple, ~1/2 cup",
+              "kcal": 40,
+              "protein": 0.4,
+              "carbs": 10.5,
+              "fat": 0.1,
+              "fiber": 1.1,
+              "nutrients": {}
+            },
+            {
+              "food": "Fresh mango, 3 slices (~1/2 cup)",
+              "kcal": 50,
+              "protein": 0.7,
+              "carbs": 12.5,
+              "fat": 0.3,
+              "fiber": 1.3,
+              "nutrients": {}
+            },
+            {
+              "food": "Blueberries, ~1/4 cup",
+              "kcal": 22,
+              "protein": 0.3,
+              "carbs": 5.5,
+              "fat": 0.1,
+              "fiber": 0.9,
+              "nutrients": {}
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -11849,8 +11849,8 @@
       ]
     },
     "2026-12-10": {
-      "day_type": "lift",
-      "notes": "Day 2 (upper + deadlift) planned this afternoon at EOS; may golf instead. Lift-day targets tentatively.",
+      "day_type": "rest",
+      "notes": "Errands day; no gym (Day 2 skipped). Rest-day targets.",
       "meals": [
         {
           "time": "08:00",
@@ -11999,14 +11999,14 @@
           "note": "Estimated from photo",
           "items": [
             {
-              "food": "Breaded fried chicken wings, 5 pieces",
-              "kcal": 500,
-              "protein": 40,
-              "carbs": 20,
-              "fat": 32,
-              "fiber": 0.5,
+              "food": "Breaded fried chicken wings, 4 pieces",
+              "kcal": 400,
+              "protein": 32,
+              "carbs": 16,
+              "fat": 25.6,
+              "fiber": 0.4,
               "nutrients": {
-                "sodium_mg": 1100
+                "sodium_mg": 880
               }
             },
             {

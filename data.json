@@ -12207,17 +12207,17 @@
         {
           "time": "13:52",
           "name": "Post-lift protein shake",
-          "note": "Estimated from photo (~1/2 cup Fage 5%, ~1 cup Horizon whole milk, 1 scoop ON Vanilla whey, ~3/4 cup frozen berry blend)",
+          "note": "Estimated from photo (1/4 cup Fage 5%, ~1 cup Horizon whole milk, 1 scoop ON Vanilla whey, ~3/4 cup frozen berry blend)",
           "items": [
             {
-              "food": "Fage 5% Greek yogurt, ~1/2 cup (115 g)",
-              "kcal": 108,
-              "protein": 10.8,
-              "carbs": 3.4,
-              "fat": 5.8,
+              "food": "Fage 5% Greek yogurt, 1/4 cup (57 g)",
+              "kcal": 54,
+              "protein": 5.4,
+              "carbs": 1.7,
+              "fat": 2.9,
               "fiber": 0,
               "nutrients": {
-                "calcium_mg": 130
+                "calcium_mg": 65
               }
             },
             {

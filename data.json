@@ -12342,7 +12342,7 @@
         {
           "time": "17:43",
           "name": "Dinner at PT Noodles",
-          "note": "2 pork & veggie egg rolls + 5b PT Noodles Pho (chicken, steak, shrimp)",
+          "note": "2 pork & veggie egg rolls + 5b PT Noodles Pho (ate all meat, left ~60% of noodles and half the broth per photo)",
           "items": [
             {
               "food": "PT Noodles Pork & Vegetable Egg Rolls (3a), 2 rolls with lettuce/herbs/fish sauce",
@@ -12356,14 +12356,14 @@
               }
             },
             {
-              "food": "PT Noodles Pho (5b - chicken, rare steak, shrimp, rice noodles, bean sprouts)",
-              "kcal": 600,
-              "protein": 52,
-              "carbs": 68,
-              "fat": 12,
-              "fiber": 3,
+              "food": "PT Noodles Pho (5b - chicken, rare steak, shrimp, bean sprouts; ~40% of rice noodles eaten)",
+              "kcal": 420,
+              "protein": 49,
+              "carbs": 28,
+              "fat": 10,
+              "fiber": 2,
               "nutrients": {
-                "sodium_mg": 1900
+                "sodium_mg": 1300
               }
             }
           ]

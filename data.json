@@ -12367,6 +12367,25 @@
               }
             }
           ]
+        },
+        {
+          "time": "19:30",
+          "name": "Evening drinks",
+          "note": "2 cans Four Peaks Bad Birdie Juicy Golden Ale (12 oz, 5.0% ABV)",
+          "items": [
+            {
+              "food": "Four Peaks Bad Birdie Juicy Golden Ale, 2 cans (24 oz, 5.0% ABV)",
+              "kcal": 320,
+              "protein": 3.6,
+              "carbs": 28,
+              "fat": 0,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 12,
+                "alcohol_g": 28.0
+              }
+            }
+          ]
         }
       ]
     }

@@ -12415,6 +12415,57 @@
           ]
         }
       ]
+    },
+    "2026-12-12": {
+      "day_type": "lift",
+      "notes": "Day 3 (power & golf speed) at EOS or golf planned. Lift-day targets tentatively.",
+      "meals": [
+        {
+          "time": "10:18",
+          "name": "Breakfast",
+          "note": "Estimated from photo; green drink (likely AG1) pending confirmation",
+          "items": [
+            {
+              "food": "2 scrambled eggs (cooked with a little butter)",
+              "kcal": 170,
+              "protein": 12.6,
+              "carbs": 1,
+              "fat": 12.5,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 160
+              }
+            },
+            {
+              "food": "Fresh pineapple, 4 chunks (~2/3 cup)",
+              "kcal": 55,
+              "protein": 0.6,
+              "carbs": 14.5,
+              "fat": 0.1,
+              "fiber": 1.5,
+              "nutrients": {}
+            },
+            {
+              "food": "Fresh mango, 3 slices (~1/2 cup)",
+              "kcal": 50,
+              "protein": 0.7,
+              "carbs": 12.5,
+              "fat": 0.3,
+              "fiber": 1.4,
+              "nutrients": {}
+            },
+            {
+              "food": "Blueberries, ~15 berries",
+              "kcal": 12,
+              "protein": 0.1,
+              "carbs": 3,
+              "fat": 0,
+              "fiber": 0.5,
+              "nutrients": {}
+            }
+          ]
+        }
+      ]
     }
   }
 }

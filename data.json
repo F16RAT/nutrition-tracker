@@ -12464,6 +12464,53 @@
               "nutrients": {}
             }
           ]
+        },
+        {
+          "time": "11:44",
+          "name": "Lunch",
+          "note": "Estimated from photo (fried chicken drumstick + thigh, kiwi, watermelon)",
+          "items": [
+            {
+              "food": "Fried chicken drumstick, breaded (1 piece)",
+              "kcal": 195,
+              "protein": 16,
+              "carbs": 6,
+              "fat": 11.5,
+              "fiber": 0.2,
+              "nutrients": {
+                "sodium_mg": 360
+              }
+            },
+            {
+              "food": "Fried chicken thigh, breaded (1 piece)",
+              "kcal": 265,
+              "protein": 19,
+              "carbs": 9,
+              "fat": 17,
+              "fiber": 0.3,
+              "nutrients": {
+                "sodium_mg": 460
+              }
+            },
+            {
+              "food": "Fresh kiwi, 3 slices (~1/2 kiwi)",
+              "kcal": 21,
+              "protein": 0.4,
+              "carbs": 5,
+              "fat": 0.2,
+              "fiber": 1,
+              "nutrients": {}
+            },
+            {
+              "food": "Fresh watermelon, 1 cube",
+              "kcal": 11,
+              "protein": 0.2,
+              "carbs": 2.7,
+              "fat": 0,
+              "fiber": 0.1,
+              "nutrients": {}
+            }
+          ]
         }
       ]
     }

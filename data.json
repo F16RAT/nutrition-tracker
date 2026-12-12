@@ -12386,6 +12386,33 @@
               }
             }
           ]
+        },
+        {
+          "time": "22:25",
+          "name": "Late snack",
+          "note": "Estimated ~3 cups lightly buttered popcorn + ~10 milk chocolate M&Ms",
+          "items": [
+            {
+              "food": "Popcorn, ~3 cups popped (lightly buttered)",
+              "kcal": 180,
+              "protein": 3,
+              "carbs": 18,
+              "fat": 11,
+              "fiber": 3,
+              "nutrients": {
+                "sodium_mg": 250
+              }
+            },
+            {
+              "food": "Milk chocolate M&Ms, ~10 pieces",
+              "kcal": 45,
+              "protein": 0.4,
+              "carbs": 6.5,
+              "fat": 2,
+              "fiber": 0.2,
+              "nutrients": {}
+            }
+          ]
         }
       ]
     }

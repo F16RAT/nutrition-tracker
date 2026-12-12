@@ -12552,6 +12552,26 @@
               "nutrients": {}
             }
           ]
+        },
+        {
+          "time": "13:06",
+          "name": "Afternoon protein shake",
+          "note": "1 scoop ON Gold Standard whey in water",
+          "items": [
+            {
+              "food": "ON Gold Standard whey, 1 scoop in water",
+              "kcal": 120,
+              "protein": 24,
+              "carbs": 3,
+              "fat": 1.5,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 130,
+                "calcium_mg": 130,
+                "potassium_mg": 150
+              }
+            }
+          ]
         }
       ]
     }

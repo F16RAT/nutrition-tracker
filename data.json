@@ -12613,7 +12613,7 @@
         {
           "time": "19:08",
           "name": "Dinner at Papa Paul's",
-          "note": "1/2 Pear & Walnut salad, Chicken Piccata (assumed zoodles; pending confirmation), few bites Bruschetta Trio, 1 slice toast; salad/bruschetta contain tree nuts",
+          "note": "1/2 Pear & Walnut salad, Chicken Piccata with zoodles (confirmed), few bites Bruschetta Trio, 1 slice toast, 1 glass Sauvignon Blanc; salad/bruschetta contain tree nuts",
           "items": [
             {
               "food": "Papa Paul's Pear & Walnut Salad (1/2 portion)",
@@ -12627,7 +12627,7 @@
               }
             },
             {
-              "food": "Papa Paul's Chicken Piccata (assumed with zoodles)",
+              "food": "Papa Paul's Chicken Piccata with zoodles",
               "kcal": 560,
               "protein": 48,
               "carbs": 12,
@@ -12657,6 +12657,18 @@
               "fiber": 1,
               "nutrients": {
                 "sodium_mg": 220
+              }
+            },
+            {
+              "food": "Sauvignon Blanc, 1 glass (~6 oz, 12.5% ABV)",
+              "kcal": 145,
+              "protein": 0.1,
+              "carbs": 4,
+              "fat": 0,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 7,
+                "alcohol_g": 17.5
               }
             }
           ]

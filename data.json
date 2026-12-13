@@ -12744,15 +12744,15 @@
               }
             },
             {
-              "food": "Horizon Organic whole milk, ~1 cup (240 ml)",
-              "kcal": 150,
+              "food": "2% milk, ~1 cup (240 ml)",
+              "kcal": 122,
               "protein": 8,
               "carbs": 12,
-              "fat": 8,
+              "fat": 4.8,
               "fiber": 0,
               "nutrients": {
                 "calcium_mg": 300,
-                "sodium_mg": 130
+                "sodium_mg": 115
               }
             },
             {

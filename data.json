@@ -12726,6 +12726,56 @@
               }
             }
           ]
+        },
+        {
+          "time": "14:24",
+          "name": "Protein shake",
+          "note": "Normal recipe (same as Dec 11): 1/4 cup Fage 5%, 1 cup whole milk, 1 scoop vanilla whey, 3/4 cup frozen berries and kale",
+          "items": [
+            {
+              "food": "Fage 5% Greek yogurt, 1/4 cup (57 g)",
+              "kcal": 54,
+              "protein": 5.4,
+              "carbs": 1.7,
+              "fat": 2.9,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 65
+              }
+            },
+            {
+              "food": "Horizon Organic whole milk, ~1 cup (240 ml)",
+              "kcal": 150,
+              "protein": 8,
+              "carbs": 12,
+              "fat": 8,
+              "fiber": 0,
+              "nutrients": {
+                "calcium_mg": 300,
+                "sodium_mg": 130
+              }
+            },
+            {
+              "food": "ON Gold Standard whey, Vanilla Ice Cream, 1 scoop",
+              "kcal": 120,
+              "protein": 24,
+              "carbs": 3,
+              "fat": 1.5,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 130
+              }
+            },
+            {
+              "food": "Organic frozen berries and kale blend, ~3/4 cup",
+              "kcal": 55,
+              "protein": 1.5,
+              "carbs": 12,
+              "fat": 0.3,
+              "fiber": 4,
+              "nutrients": {}
+            }
+          ]
         }
       ]
     }

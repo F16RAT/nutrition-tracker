@@ -12672,6 +12672,25 @@
               }
             }
           ]
+        },
+        {
+          "time": "20:51",
+          "name": "Dessert",
+          "note": "Homemade Ninja Creami XL Mint Chocolate Chip ice cream with Lindt 78% dark chocolate (1/2 tub)",
+          "items": [
+            {
+              "food": "Homemade Mint Chocolate Chip Ice Cream (Ninja Creami XL, 1/2 tub)",
+              "kcal": 890,
+              "protein": 11.8,
+              "carbs": 61.8,
+              "fat": 67.3,
+              "fiber": 3.5,
+              "nutrients": {
+                "sodium_mg": 173,
+                "calcium_mg": 275
+              }
+            }
+          ]
         }
       ]
     }

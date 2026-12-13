@@ -12823,6 +12823,24 @@
               }
             }
           ]
+        },
+        {
+          "time": "14:45",
+          "name": "Bean soup",
+          "note": "Small bowl, estimated ~1 cup; type unknown",
+          "items": [
+            {
+              "food": "Bean soup, small bowl (~1 cup, estimated)",
+              "kcal": 200,
+              "protein": 10,
+              "carbs": 30,
+              "fat": 4,
+              "fiber": 8,
+              "nutrients": {
+                "sodium_mg": 800
+              }
+            }
+          ]
         }
       ]
     }

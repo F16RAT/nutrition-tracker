@@ -12827,17 +12827,28 @@
         {
           "time": "14:45",
           "name": "Bean soup",
-          "note": "Small bowl, estimated ~1 cup; type unknown",
+          "note": "From photo: ~1 cup 15-bean style soup with ham, plus 4 tortilla chips",
           "items": [
             {
-              "food": "Bean soup, small bowl (~1 cup, estimated)",
-              "kcal": 200,
-              "protein": 10,
+              "food": "Bean soup with ham, ~1 cup (from photo)",
+              "kcal": 220,
+              "protein": 12,
               "carbs": 30,
-              "fat": 4,
+              "fat": 5,
               "fiber": 8,
               "nutrients": {
-                "sodium_mg": 800
+                "sodium_mg": 900
+              }
+            },
+            {
+              "food": "Tortilla chips, 4 chips (~10 g)",
+              "kcal": 50,
+              "protein": 0.7,
+              "carbs": 6.5,
+              "fat": 2.5,
+              "fiber": 0.5,
+              "nutrients": {
+                "sodium_mg": 40
               }
             }
           ]

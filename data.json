@@ -13098,6 +13098,59 @@
               }
             }
           ]
+        },
+        {
+          "time": "14:23",
+          "name": "Lunch at Flower Child",
+          "note": "Mother Earth bowl + chicken (Flower Child nutrition sheet 10/22/26); ~4 chips with green chile queso (estimated)",
+          "items": [
+            {
+              "food": "Flower Child Mother Earth bowl",
+              "kcal": 560,
+              "protein": 12,
+              "carbs": 68,
+              "fat": 28,
+              "fiber": 14,
+              "sat_fat": 3.5,
+              "nutrients": {
+                "sodium_mg": 1520
+              }
+            },
+            {
+              "food": "Flower Child chicken (add-on)",
+              "kcal": 140,
+              "protein": 26,
+              "carbs": 0,
+              "fat": 4,
+              "fiber": 0,
+              "sat_fat": 1,
+              "nutrients": {
+                "sodium_mg": 270
+              }
+            },
+            {
+              "food": "Tortilla chips, ~4 (estimated)",
+              "kcal": 50,
+              "protein": 0.7,
+              "carbs": 6.5,
+              "fat": 2.5,
+              "fiber": 0.5,
+              "nutrients": {
+                "sodium_mg": 40
+              }
+            },
+            {
+              "food": "Green chile queso, ~2 tbsp (estimated)",
+              "kcal": 60,
+              "protein": 2,
+              "carbs": 2,
+              "fat": 5,
+              "fiber": 0,
+              "nutrients": {
+                "sodium_mg": 250
+              }
+            }
+          ]
         }
       ]
     }

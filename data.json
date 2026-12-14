@@ -12935,7 +12935,7 @@
         {
           "time": "18:44",
           "name": "Chicken adobo dinner",
-          "note": "From photo: ~4 pieces boneless thigh adobo (~7 oz cooked), ~2/3 cup couscous, ~1 cup green beans",
+          "note": "From photo: ~4 pieces boneless thigh adobo (~7 oz cooked), ~2/3 cup brown rice, ~1 cup green beans",
           "items": [
             {
               "food": "Chicken adobo, boneless thigh ~7 oz cooked (estimated)",
@@ -12949,12 +12949,12 @@
               }
             },
             {
-              "food": "Couscous, ~2/3 cup cooked",
-              "kcal": 117,
-              "protein": 4,
-              "carbs": 24,
-              "fat": 0.2,
-              "fiber": 1.5
+              "food": "Brown rice, ~2/3 cup cooked",
+              "kcal": 145,
+              "protein": 3.4,
+              "carbs": 30,
+              "fat": 1.2,
+              "fiber": 2.3
             },
             {
               "food": "Green beans, ~1 cup",

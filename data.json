@@ -13151,6 +13151,45 @@
               }
             }
           ]
+        },
+        {
+          "time": "15:10",
+          "name": "Starbucks snack",
+          "note": "Tall flat white (whole milk) + 1 Sugar in the Raw; ~1/4 Starbucks pumpkin loaf slice (whole slice 410 kcal)",
+          "items": [
+            {
+              "food": "Starbucks tall flat white, whole milk",
+              "kcal": 170,
+              "protein": 9,
+              "carbs": 14,
+              "fat": 9,
+              "fiber": 0,
+              "caffeine_mg": 130,
+              "nutrients": {
+                "calcium_mg": 300,
+                "sodium_mg": 125
+              }
+            },
+            {
+              "food": "Sugar in the Raw, 1 packet",
+              "kcal": 20,
+              "protein": 0,
+              "carbs": 5,
+              "fat": 0,
+              "fiber": 0
+            },
+            {
+              "food": "Starbucks pumpkin loaf, ~1/4 slice",
+              "kcal": 103,
+              "protein": 1.5,
+              "carbs": 16,
+              "fat": 3.8,
+              "fiber": 0.3,
+              "nutrients": {
+                "sodium_mg": 90
+              }
+            }
+          ]
         }
       ]
     }

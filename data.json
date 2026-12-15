@@ -13315,6 +13315,53 @@
      ]
     }
    ]
+  },
+  "2026-12-15": {
+   "day_type": "rest",
+   "notes": "Tue reserve; incline walk 30 min + 20 min mobility planned. Lighter day, ~2,100-2,200 kcal.",
+   "meals": [
+    {
+     "time": "11:35",
+     "name": "Breakfast at Haymaker",
+     "note": "Veggie omelette with whole eggs, turkey sausage, fruit instead of potatoes; toast not eaten. Estimated; no published nutrition. Turkey sausage assumed as on Nov 17.",
+     "items": [
+      {
+       "food": "Haymaker veggie omelette, 3 whole eggs, spinach, bell pepper, mushroom, tomato, feta",
+       "kcal": 390,
+       "protein": 25,
+       "carbs": 8,
+       "fat": 29,
+       "fiber": 2,
+       "nutrients": {
+        "sodium_mg": 650,
+        "sugar_g": 4
+       }
+      },
+      {
+       "food": "Turkey sausage, side (~3 oz)",
+       "kcal": 150,
+       "protein": 15,
+       "carbs": 2,
+       "fat": 9,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 500
+       }
+      },
+      {
+       "food": "Fresh fruit cup (in place of potatoes)",
+       "kcal": 80,
+       "protein": 1,
+       "carbs": 20,
+       "fat": 0,
+       "fiber": 2,
+       "nutrients": {
+        "sugar_g": 16
+       }
+      }
+     ]
+    }
+   ]
   }
  }
 }

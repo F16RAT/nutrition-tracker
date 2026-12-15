@@ -13231,17 +13231,17 @@
     {
      "time": "19:14",
      "name": "Dinner: sausage, potato & spinach soup",
-     "note": "From photo: ~1.5 cup bowl; Italian sausage crumbles (~3 oz), potato cubes, spinach, a few beans, broth. Estimated.",
+     "note": "From photo: ~1.5 cup bowl; Italian sausage crumbles (~5 oz, per Todd's second photo), potato cubes, spinach, a few beans, broth. Estimated.",
      "items": [
       {
-       "food": "Italian sausage, cooked crumbles ~3 oz",
-       "kcal": 250,
-       "protein": 14,
-       "carbs": 2,
-       "fat": 20,
+       "food": "Italian sausage, cooked crumbles ~5 oz",
+       "kcal": 415,
+       "protein": 23,
+       "carbs": 3,
+       "fat": 33,
        "fiber": 0,
        "nutrients": {
-        "sodium_mg": 650
+        "sodium_mg": 1080
        }
       },
       {

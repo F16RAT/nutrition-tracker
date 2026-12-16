@@ -13606,6 +13606,71 @@
        "fiber": 0
       }
      ]
+    },
+    {
+     "time": "12:33",
+     "name": "Lunch",
+     "note": "Logged at Todd's request via voice call (described as his lunch plan). Estimated portions.",
+     "items": [
+      {
+       "food": "Scrambled eggs, 4 large",
+       "kcal": 286,
+       "protein": 25.2,
+       "carbs": 1.5,
+       "fat": 19,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 284,
+        "cholesterol_mg": 744
+       }
+      },
+      {
+       "food": "Butter for cooking, ~1 tsp",
+       "kcal": 34,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 3.8,
+       "fiber": 0
+      },
+      {
+       "food": "Jewish rye toast, 1 slice",
+       "kcal": 83,
+       "protein": 2.7,
+       "carbs": 15.5,
+       "fat": 1.1,
+       "fiber": 1.9,
+       "nutrients": {
+        "sodium_mg": 211
+       }
+      },
+      {
+       "food": "Avocado, 1/2",
+       "kcal": 120,
+       "protein": 1.5,
+       "carbs": 6.4,
+       "fat": 11,
+       "fiber": 5,
+       "nutrients": {
+        "potassium_mg": 485
+       }
+      },
+      {
+       "food": "Spinach/peppers wilted in, handful",
+       "kcal": 10,
+       "protein": 1,
+       "carbs": 1.5,
+       "fat": 0.1,
+       "fiber": 0.8
+      },
+      {
+       "food": "Mixed berries, 1/2 cup",
+       "kcal": 35,
+       "protein": 0.5,
+       "carbs": 8.5,
+       "fat": 0.3,
+       "fiber": 2.5
+      }
+     ]
     }
    ]
   }

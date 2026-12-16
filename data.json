@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-15T16:06:43-07:00",
+ "last_updated": "2026-12-15T19:37:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -13434,6 +13434,70 @@
       }
      ],
      "note": ""
+    },
+    {
+     "time": "19:37",
+     "name": "Dinner: griddle swordfish, sweet potato, broccoli",
+     "note": "From photo. Estimated one swordfish steak ~7 oz raw, ~1/2 tbsp olive oil on the fish, baked sweet potato ~150 g with a small pat of butter (~1 tsp), broccoli ~1 cup with ~1 tsp oil. Side plate with a few lettuce leaves not included.",
+     "items": [
+      {
+       "food": "Swordfish steak, griddled, ~7 oz raw (estimated)",
+       "kcal": 286,
+       "protein": 39.1,
+       "carbs": 0,
+       "fat": 13.2,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 161
+       }
+      },
+      {
+       "food": "Olive oil on swordfish, ~1/2 tbsp (estimated)",
+       "kcal": 60,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 6.8,
+       "fiber": 0
+      },
+      {
+       "food": "Baked sweet potato, ~150 g",
+       "kcal": 135,
+       "protein": 3.0,
+       "carbs": 31.1,
+       "fat": 0.2,
+       "fiber": 5.0,
+       "nutrients": {
+        "sodium_mg": 54
+       }
+      },
+      {
+       "food": "Butter on sweet potato, ~1 tsp",
+       "kcal": 34,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 3.8,
+       "fiber": 0
+      },
+      {
+       "food": "Broccoli, cooked, ~1 cup",
+       "kcal": 42,
+       "protein": 2.9,
+       "carbs": 8.6,
+       "fat": 0.5,
+       "fiber": 4.0,
+       "nutrients": {
+        "sodium_mg": 49
+       }
+      },
+      {
+       "food": "Oil on broccoli, ~1 tsp (estimated)",
+       "kcal": 40,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 4.5,
+       "fiber": 0
+      }
+     ]
     }
    ]
   }

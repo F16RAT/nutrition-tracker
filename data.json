@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-16T09:36:00-07:00",
+ "last_updated": "2026-12-16T16:03:41-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -13549,6 +13549,24 @@
    "notes": "Wed reserve; Fitness Coach plan: Day 2 upper + hinge at EOS, ~60-75 min if not called out. Lifting target ~2,350 kcal.",
    "meals": [
     {
+     "time": "08:00",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100
+       }
+      }
+     ],
+     "note": ""
+    },
+    {
      "time": "09:34",
      "name": "Pre-workout breakfast",
      "note": "From photo. Estimated Greek yogurt ~3/4 cup (assumed Fage 5%), mixed berries ~3/4 cup (raspberries, blueberries, strawberry slices), Purely Elizabeth Dark Chocolate Blueberry protein granola ~1/4 cup, honey drizzle ~1 tsp. Todd confirmed a full scoop of vanilla whey was mixed in. Granola contains cashews and almonds.",
@@ -13750,6 +13768,25 @@
        }
       }
      ]
+    },
+    {
+     "time": "16:00",
+     "name": "Supplements",
+     "items": [
+      {
+       "food": "Sports Research D3 + K2 (1 softgel; 125 mcg/5,000 IU D3, 100 mcg K2 as MK-7)",
+       "kcal": 5,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0.5,
+       "fiber": 0,
+       "nutrients": {
+        "vitD_mcg": 125,
+        "vitk_mcg": 100
+       }
+      }
+     ],
+     "note": ""
     }
    ]
   }

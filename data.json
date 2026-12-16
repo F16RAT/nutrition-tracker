@@ -13729,6 +13729,27 @@
        }
       }
      ]
+    },
+    {
+     "time": "14:26",
+     "name": "Starbucks cold brew",
+     "note": "Logged via voice call. Starbucks published values for grande Vanilla Sweet Cream Cold Brew. Before 3 PM caffeine cutoff.",
+     "items": [
+      {
+       "food": "Starbucks Vanilla Sweet Cream Cold Brew, grande",
+       "kcal": 110,
+       "protein": 1,
+       "carbs": 14,
+       "fat": 5,
+       "fiber": 0,
+       "nutrients": {
+        "caffeine_mg": 185,
+        "sodium_mg": 25,
+        "sugar_g": 14,
+        "saturated_fat_g": 3.5
+       }
+      }
+     ]
     }
    ]
   }

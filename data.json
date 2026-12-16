@@ -13709,6 +13709,26 @@
        }
       }
      ]
+    },
+    {
+     "time": "14:26",
+     "name": "Whey shake",
+     "note": "Logged via voice call: 1 scoop vanilla whey in water only.",
+     "items": [
+      {
+       "food": "ON Gold Standard whey, Vanilla Ice Cream, 1 scoop (in water)",
+       "kcal": 120,
+       "protein": 24,
+       "carbs": 4,
+       "fat": 1.5,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 130,
+        "calcium_mg": 130,
+        "potassium_mg": 150
+       }
+      }
+     ]
     }
    ]
   }

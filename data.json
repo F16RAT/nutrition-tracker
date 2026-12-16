@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-16T09:34:00-07:00",
+ "last_updated": "2026-12-16T09:36:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -13551,7 +13551,7 @@
     {
      "time": "09:34",
      "name": "Pre-workout breakfast",
-     "note": "From photo. Estimated Greek yogurt ~3/4 cup (assumed Fage 5%), mixed berries ~3/4 cup (raspberries, blueberries, strawberry slices), Purely Elizabeth Dark Chocolate Blueberry protein granola ~1/4 cup, honey drizzle ~1 tsp. Whey tub, granola box, and honey were on the counter; whey not visible in the bowl, so not included unless Todd confirms. Granola contains cashews and almonds.",
+     "note": "From photo. Estimated Greek yogurt ~3/4 cup (assumed Fage 5%), mixed berries ~3/4 cup (raspberries, blueberries, strawberry slices), Purely Elizabeth Dark Chocolate Blueberry protein granola ~1/4 cup, honey drizzle ~1 tsp. Todd confirmed a full scoop of vanilla whey was mixed in. Granola contains cashews and almonds.",
      "items": [
       {
        "food": "Fage Total 5% Greek yogurt, ~3/4 cup (estimated)",
@@ -13562,6 +13562,19 @@
        "fiber": 0,
        "nutrients": {
         "calcium_mg": 200
+       }
+      },
+      {
+       "food": "ON Gold Standard whey, Vanilla Ice Cream, 1 scoop",
+       "kcal": 120,
+       "protein": 24,
+       "carbs": 4,
+       "fat": 1.5,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 130,
+        "calcium_mg": 130,
+        "potassium_mg": 150
        }
       },
       {

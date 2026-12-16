@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-15T19:37:00-07:00",
+ "last_updated": "2026-12-15T20:19:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -13495,6 +13495,34 @@
        "protein": 0,
        "carbs": 0,
        "fat": 4.5,
+       "fiber": 0
+      }
+     ]
+    },
+    {
+     "time": "unknown",
+     "name": "Starbucks flat white",
+     "note": "Todd reported at 8:19 PM that he had a flat white with a sugar today; it was not logged earlier. Time of day not given. Assumed his usual tall, whole milk, and 1 Sugar in the Raw packet, same as Dec 14.",
+     "items": [
+      {
+       "food": "Starbucks tall flat white, whole milk",
+       "kcal": 170,
+       "protein": 9,
+       "carbs": 14,
+       "fat": 9,
+       "fiber": 0,
+       "caffeine_mg": 130,
+       "nutrients": {
+        "calcium_mg": 300,
+        "sodium_mg": 125
+       }
+      },
+      {
+       "food": "Sugar in the Raw, 1 packet",
+       "kcal": 20,
+       "protein": 0,
+       "carbs": 5,
+       "fat": 0,
        "fiber": 0
       }
      ]

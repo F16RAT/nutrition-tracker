@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-15T20:46:00-07:00",
+ "last_updated": "2026-12-16T09:34:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -13539,6 +13539,58 @@
        "carbs": 28.1,
        "fat": 11.3,
        "fiber": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-16": {
+   "day_type": "lifting",
+   "notes": "Wed reserve; Fitness Coach plan: Day 2 upper + hinge at EOS, ~60-75 min if not called out. Lifting target ~2,350 kcal.",
+   "meals": [
+    {
+     "time": "09:34",
+     "name": "Pre-workout breakfast",
+     "note": "From photo. Estimated Greek yogurt ~3/4 cup (assumed Fage 5%), mixed berries ~3/4 cup (raspberries, blueberries, strawberry slices), Purely Elizabeth Dark Chocolate Blueberry protein granola ~1/4 cup, honey drizzle ~1 tsp. Whey tub, granola box, and honey were on the counter; whey not visible in the bowl, so not included unless Todd confirms. Granola contains cashews and almonds.",
+     "items": [
+      {
+       "food": "Fage Total 5% Greek yogurt, ~3/4 cup (estimated)",
+       "kcal": 160,
+       "protein": 16,
+       "carbs": 6,
+       "fat": 8.5,
+       "fiber": 0,
+       "nutrients": {
+        "calcium_mg": 200
+       }
+      },
+      {
+       "food": "Mixed berries (raspberries, blueberries, strawberries), ~3/4 cup (estimated)",
+       "kcal": 50,
+       "protein": 1,
+       "carbs": 12,
+       "fat": 0.5,
+       "fiber": 5
+      },
+      {
+       "food": "Purely Elizabeth Dark Chocolate Blueberry protein granola, ~1/4 cup (estimated)",
+       "kcal": 110,
+       "protein": 4,
+       "carbs": 12,
+       "fat": 5,
+       "fiber": 2,
+       "nutrients": {
+        "sodium_mg": 60,
+        "sugar_g": 5
+       }
+      },
+      {
+       "food": "Honey drizzle, ~1 tsp (estimated)",
+       "kcal": 21,
+       "protein": 0,
+       "carbs": 6,
+       "fat": 0,
+       "fiber": 0
       }
      ]
     }

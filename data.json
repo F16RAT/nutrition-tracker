@@ -13787,6 +13787,84 @@
       }
      ],
      "note": ""
+    },
+    {
+     "time": "18:42",
+     "label": "Dinner",
+     "items": [
+      {
+       "food": "Grilled boneless, skinless chicken thighs (~3 pieces, ~8.5 oz cooked)",
+       "kcal": 450,
+       "protein": 62.0,
+       "carbs": 0.0,
+       "fat": 21.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "sodium_mg": 380,
+        "potassium_mg": 580,
+        "iron_mg": 2.5,
+        "zinc_mg": 5.0,
+        "selenium_mcg": 55,
+        "vitB6_mg": 0.9,
+        "niacin_mg": 14.0
+       }
+      },
+      {
+       "food": "Cooked brown rice (~0.85 cup)",
+       "kcal": 185,
+       "protein": 4.2,
+       "carbs": 39.0,
+       "fat": 1.5,
+       "fiber": 3.0,
+       "nutrients": {
+        "magnesium_mg": 70,
+        "potassium_mg": 130,
+        "iron_mg": 0.8,
+        "zinc_mg": 1.1
+       }
+      },
+      {
+       "food": "Butter on brown rice (~1 tsp)",
+       "kcal": 36,
+       "protein": 0.0,
+       "carbs": 0.0,
+       "fat": 4.1,
+       "fiber": 0.0,
+       "nutrients": {
+        "sodium_mg": 30,
+        "vitA_mcg": 34
+       }
+      },
+      {
+       "food": "Roasted broccoli (~1 cup, lightly oiled)",
+       "kcal": 65,
+       "protein": 3.5,
+       "carbs": 8.0,
+       "fat": 2.7,
+       "fiber": 3.5,
+       "nutrients": {
+        "vitC_mg": 80,
+        "vitk_mcg": 110,
+        "folate_mcg": 65,
+        "potassium_mg": 320,
+        "calcium_mg": 45,
+        "sodium_mg": 120
+       }
+      },
+      {
+       "food": "Red wine (~5 oz glass)",
+       "kcal": 125,
+       "protein": 0.1,
+       "carbs": 3.8,
+       "fat": 0.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "alcohol_g": 15.6,
+        "potassium_mg": 185,
+        "sodium_mg": 6
+       }
+      }
+     ]
     }
    ]
   }

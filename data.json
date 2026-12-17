@@ -14052,6 +14052,26 @@
        }
       }
      ]
+    },
+    {
+     "time": "15:03",
+     "label": "Afternoon tea",
+     "items": [
+      {
+       "food": "Black tea (8 oz) with splash of milk (~1 tbsp) and 1/2 tsp sugar",
+       "kcal": 19,
+       "protein": 0.5,
+       "carbs": 2.8,
+       "fat": 0.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "caffeine_mg": 47,
+        "potassium_mg": 110,
+        "calcium_mg": 18,
+        "sodium_mg": 10
+       }
+      }
+     ]
     }
    ]
   }

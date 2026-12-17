@@ -14033,6 +14033,25 @@
        }
       }
      ]
+    },
+    {
+     "time": "14:37",
+     "label": "Snack",
+     "items": [
+      {
+       "food": "Homemade chocolate chip cookie (1 medium-large, ~40 g)",
+       "kcal": 190,
+       "protein": 2.2,
+       "carbs": 25.0,
+       "fat": 9.5,
+       "fiber": 0.8,
+       "nutrients": {
+        "sodium_mg": 115,
+        "iron_mg": 0.9,
+        "potassium_mg": 55
+       }
+      }
+     ]
     }
    ]
   }

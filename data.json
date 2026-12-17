@@ -13958,6 +13958,81 @@
        }
       }
      ]
+    },
+    {
+     "time": "12:25",
+     "label": "Breakfast",
+     "items": [
+      {
+       "food": "3 large fried eggs (cooked in bacon pan)",
+       "kcal": 255,
+       "protein": 18.9,
+       "carbs": 1.1,
+       "fat": 19.4,
+       "fiber": 0.0,
+       "nutrients": {
+        "sodium_mg": 215,
+        "potassium_mg": 207,
+        "iron_mg": 2.6,
+        "selenium_mcg": 46,
+        "vitD_mcg": 3.0,
+        "vitB12_mcg": 1.3,
+        "choline_mg": 440
+       }
+      },
+      {
+       "food": "Bacon (2 thick slices, cooked)",
+       "kcal": 110,
+       "protein": 7.5,
+       "carbs": 0.3,
+       "fat": 8.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "sodium_mg": 340,
+        "potassium_mg": 110
+       }
+      },
+      {
+       "food": "Rye toast (1 slice, buttered ~1 tsp)",
+       "kcal": 119,
+       "protein": 2.7,
+       "carbs": 15.5,
+       "fat": 5.2,
+       "fiber": 1.9,
+       "nutrients": {
+        "sodium_mg": 225,
+        "iron_mg": 0.9,
+        "folate_mcg": 35
+       }
+      },
+      {
+       "food": "Avocado (~1/4 medium, ~38 g)",
+       "kcal": 61,
+       "protein": 0.8,
+       "carbs": 3.2,
+       "fat": 5.6,
+       "fiber": 2.5,
+       "nutrients": {
+        "potassium_mg": 184,
+        "folate_mcg": 31,
+        "vitE_mg": 0.8,
+        "vitk_mcg": 8
+       }
+      },
+      {
+       "food": "Mixed berries (~1/2 cup; blueberries, raspberries, strawberries \u2014 half of strainer)",
+       "kcal": 35,
+       "protein": 0.6,
+       "carbs": 8.5,
+       "fat": 0.2,
+       "fiber": 2.8,
+       "nutrients": {
+        "vitC_mg": 25,
+        "potassium_mg": 95,
+        "folate_mcg": 12
+       }
+      }
+     ]
     }
    ]
   }

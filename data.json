@@ -13865,6 +13865,27 @@
        }
       }
      ]
+    },
+    {
+     "time": "19:09",
+     "label": "Dessert",
+     "items": [
+      {
+       "food": "Ninja Creami XL fresh strawberry gelato (1/4 tub; homemade no-cook, strained, whole milk + heavy cream)",
+       "kcal": 243,
+       "protein": 4.0,
+       "carbs": 27.5,
+       "fat": 13.7,
+       "fiber": 0.4,
+       "nutrients": {
+        "calcium_mg": 111,
+        "potassium_mg": 208,
+        "vitC_mg": 42,
+        "vitA_mcg": 160,
+        "sodium_mg": 80
+       }
+      }
+     ]
     }
    ]
   }

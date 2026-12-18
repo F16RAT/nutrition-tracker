@@ -14319,16 +14319,16 @@
      "name": "Peet's Black Tie (medium)",
      "items": [
       {
-       "food": "Peet's The Black Tie, medium iced (cold brew, sweetened condensed milk, half & half)",
-       "kcal": 190,
-       "protein": 3,
-       "carbs": 36,
-       "fat": 4,
+       "food": "Peet's The Black Tie, medium iced (cold brew, sweetened condensed milk, half & half) - left most condensed milk at bottom (est.)",
+       "kcal": 120,
+       "protein": 2,
+       "carbs": 18,
+       "fat": 3,
        "fiber": 0,
        "nutrients": {
         "sodium_mg": 40,
-        "sugar_g": 36,
-        "sat_fat_g": 2.5,
+        "sugar_g": 18,
+        "sat_fat_g": 2,
         "cholesterol_mg": 15,
         "caffeine_mg": 200
        }

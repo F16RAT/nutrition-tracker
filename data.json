@@ -13790,7 +13790,6 @@
     },
     {
      "time": "18:42",
-     "label": "Dinner",
      "items": [
       {
        "food": "Grilled boneless, skinless chicken thighs (~3 pieces, ~8.5 oz cooked)",
@@ -13864,11 +13863,11 @@
         "sodium_mg": 6
        }
       }
-     ]
+     ],
+     "name": "Dinner"
     },
     {
      "time": "19:09",
-     "label": "Dessert",
      "items": [
       {
        "food": "Ninja Creami XL fresh strawberry gelato (1/4 tub; homemade no-cook, strained, whole milk + heavy cream)",
@@ -13885,7 +13884,8 @@
         "sodium_mg": 80
        }
       }
-     ]
+     ],
+     "name": "Dessert"
     }
    ]
   },
@@ -13895,7 +13895,6 @@
    "meals": [
     {
      "time": "12:08",
-     "label": "AG1",
      "items": [
       {
        "food": "AG1 (1 level scoop, 13 g)",
@@ -13938,11 +13937,11 @@
         "ala_mg": 100
        }
       }
-     ]
+     ],
+     "name": "AG1"
     },
     {
      "time": "12:11",
-     "label": "Fiber supplement",
      "items": [
       {
        "food": "NOW Foods Psyllium Husk Powder (1 level tbsp, 9 g; 6 g soluble / 1 g insoluble fiber)",
@@ -13957,11 +13956,11 @@
         "potassium_mg": 90
        }
       }
-     ]
+     ],
+     "name": "Fiber supplement"
     },
     {
      "time": "12:25",
-     "label": "Breakfast",
      "items": [
       {
        "food": "3 large fried eggs (cooked in bacon pan)",
@@ -14032,11 +14031,11 @@
         "folate_mcg": 12
        }
       }
-     ]
+     ],
+     "name": "Breakfast"
     },
     {
      "time": "14:37",
-     "label": "Snack",
      "items": [
       {
        "food": "Homemade chocolate chip cookie (1 medium-large, ~40 g)",
@@ -14051,11 +14050,11 @@
         "potassium_mg": 55
        }
       }
-     ]
+     ],
+     "name": "Snack"
     },
     {
      "time": "15:03",
-     "label": "Afternoon tea",
      "items": [
       {
        "food": "Black tea (8 oz) with splash of milk (~1 tbsp) and 1/2 tsp sugar",
@@ -14071,11 +14070,11 @@
         "sodium_mg": 10
        }
       }
-     ]
+     ],
+     "name": "Afternoon tea"
     },
     {
      "time": "15:36",
-     "label": "Whey shake",
      "items": [
       {
        "food": "ON Gold Standard 100% Whey, Vanilla Ice Cream (1 scoop in water)",
@@ -14088,6 +14087,91 @@
         "sodium_mg": 130,
         "calcium_mg": 130,
         "potassium_mg": 150
+       }
+      }
+     ],
+     "name": "Whey shake"
+    },
+    {
+     "time": "16:00",
+     "name": "Supplements",
+     "items": [
+      {
+       "food": "Sports Research D3 + K2 (1 softgel; 125 mcg/5,000 IU D3, 100 mcg K2 as MK-7)",
+       "kcal": 5,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0.5,
+       "fiber": 0,
+       "nutrients": {
+        "vitD_mcg": 125,
+        "vitk_mcg": 100
+       }
+      }
+     ],
+     "note": ""
+    },
+    {
+     "time": "18:58",
+     "name": "Dinner",
+     "items": [
+      {
+       "food": "Seared NY strip steak, trimmed (~9 oz cooked, medium-rare \u2014 estimated from shared platter)",
+       "kcal": 530,
+       "protein": 74.0,
+       "carbs": 0.0,
+       "fat": 24.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "sodium_mg": 320,
+        "potassium_mg": 840,
+        "iron_mg": 4.6,
+        "zinc_mg": 11.0,
+        "selenium_mcg": 65,
+        "vitB12_mcg": 4.2,
+        "niacin_mg": 16.0
+       }
+      },
+      {
+       "food": "Baked sweet potato (~1 small / half large, ~130 g)",
+       "kcal": 115,
+       "protein": 2.5,
+       "carbs": 26.5,
+       "fat": 0.2,
+       "fiber": 4.2,
+       "nutrients": {
+        "vitA_mcg": 1250,
+        "vitC_mg": 25,
+        "potassium_mg": 600,
+        "sodium_mg": 45
+       }
+      },
+      {
+       "food": "Butter on sweet potato (~1 tsp)",
+       "kcal": 36,
+       "protein": 0.0,
+       "carbs": 0.0,
+       "fat": 4.1,
+       "fiber": 0.0,
+       "nutrients": {
+        "sodium_mg": 30,
+        "vitA_mcg": 34
+       }
+      },
+      {
+       "food": "Roasted broccoli (~0.85 cup, lightly oiled)",
+       "kcal": 55,
+       "protein": 3.0,
+       "carbs": 6.8,
+       "fat": 2.2,
+       "fiber": 3.0,
+       "nutrients": {
+        "vitC_mg": 70,
+        "vitk_mcg": 95,
+        "folate_mcg": 55,
+        "potassium_mg": 275,
+        "calcium_mg": 40,
+        "sodium_mg": 100
        }
       }
      ]

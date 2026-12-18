@@ -14177,6 +14177,33 @@
      ]
     }
    ]
+  },
+  "2026-12-18": {
+   "day_type": "rest",
+   "notes": "Day type pending Fitness Coach check",
+   "meals": [
+    {
+     "time": "07:24",
+     "name": "Breakfast (PHX cafe)",
+     "items": [
+      {
+       "food": "Breakfast Club sandwich: brioche bun, 1 egg, 2 slices bacon, avocado, American cheese, mayo (estimated)",
+       "kcal": 605,
+       "protein": 22.6,
+       "carbs": 40.0,
+       "fat": 39.5,
+       "fiber": 4.0,
+       "nutrients": {
+        "sodium_mg": 1150,
+        "potassium_mg": 380,
+        "calcium_mg": 190,
+        "iron_mg": 2.6,
+        "choline_mg": 160
+       }
+      }
+     ]
+    }
+   ]
   }
  }
 }

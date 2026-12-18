@@ -14279,37 +14279,37 @@
        }
       },
       {
-       "food": "Crumbled cheese (queso fresco/cotija, ~1.5 oz) + crema drizzle on tacos and salad",
-       "kcal": 205,
-       "protein": 9.5,
-       "carbs": 2,
-       "fat": 17.5,
+       "food": "Crumbled cheese (queso fresco/cotija, ~1 oz eaten; some left) + crema drizzle",
+       "kcal": 140,
+       "protein": 6.5,
+       "carbs": 1.5,
+       "fat": 12,
        "fiber": 0,
        "nutrients": {
-        "sodium_mg": 450,
-        "calcium_mg": 250
+        "sodium_mg": 320,
+        "calcium_mg": 170
        }
       },
       {
-       "food": "Side salad (mixed greens, tomato) with ~half cup balsamic vinaigrette (est.)",
-       "kcal": 70,
+       "food": "Side salad (mixed greens, tomato) with a little balsamic vinaigrette (most of cup left)",
+       "kcal": 40,
        "protein": 1,
-       "carbs": 6,
-       "fat": 4.5,
+       "carbs": 4.5,
+       "fat": 1.5,
        "fiber": 2,
        "nutrients": {
-        "sodium_mg": 150
+        "sodium_mg": 80
        }
       },
       {
-       "food": "Salsa, small cup",
-       "kcal": 20,
-       "protein": 1,
-       "carbs": 4,
+       "food": "Salsa, ~1/3 small cup (rest left)",
+       "kcal": 7,
+       "protein": 0.3,
+       "carbs": 1.3,
        "fat": 0,
-       "fiber": 1,
+       "fiber": 0.3,
        "nutrients": {
-        "sodium_mg": 300
+        "sodium_mg": 100
        }
       }
      ]

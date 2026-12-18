@@ -14262,6 +14262,57 @@
        }
       }
      ]
+    },
+    {
+     "time": "12:50",
+     "name": "Lunch (Barrio Cafe, PHX D gates)",
+     "items": [
+      {
+       "food": "Barrio Cafe chicken tacos (3 corn tortillas, ~5 oz grilled chicken w/ poblano)",
+       "kcal": 410,
+       "protein": 47,
+       "carbs": 30,
+       "fat": 11,
+       "fiber": 4,
+       "nutrients": {
+        "sodium_mg": 800
+       }
+      },
+      {
+       "food": "Crumbled cheese (queso fresco/cotija, ~1.5 oz) + crema drizzle on tacos and salad",
+       "kcal": 205,
+       "protein": 9.5,
+       "carbs": 2,
+       "fat": 17.5,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 450,
+        "calcium_mg": 250
+       }
+      },
+      {
+       "food": "Side salad (mixed greens, tomato) with ~half cup balsamic vinaigrette (est.)",
+       "kcal": 70,
+       "protein": 1,
+       "carbs": 6,
+       "fat": 4.5,
+       "fiber": 2,
+       "nutrients": {
+        "sodium_mg": 150
+       }
+      },
+      {
+       "food": "Salsa, small cup",
+       "kcal": 20,
+       "protein": 1,
+       "carbs": 4,
+       "fat": 0,
+       "fiber": 1,
+       "nutrients": {
+        "sodium_mg": 300
+       }
+      }
+     ]
     }
    ]
   }

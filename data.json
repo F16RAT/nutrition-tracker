@@ -14189,7 +14189,7 @@
       {
        "food": "Bottled protein shake, 1 bottle (355 mL; label 180 kcal, 4 g fat, 240 mg sodium; protein estimated)",
        "kcal": 180,
-       "protein": 28.0,
+       "protein": 30,
        "carbs": 9.0,
        "fat": 4.0,
        "fiber": 1.0,
@@ -14240,6 +14240,25 @@
         "selenium_mcg": 31,
         "vitD_mcg": 2.2,
         "vitB12_mcg": 1.1
+       }
+      }
+     ]
+    },
+    {
+     "time": "10:20",
+     "name": "Coffee",
+     "items": [
+      {
+       "food": "Grande Americano with 1 sugar packet and a splash of half-and-half (~2 tbsp)",
+       "kcal": 60,
+       "protein": 1,
+       "carbs": 5,
+       "fat": 3.5,
+       "fiber": 0,
+       "nutrients": {
+        "caffeine_mg": 225,
+        "sodium_mg": 20,
+        "calcium_mg": 30
        }
       }
      ]

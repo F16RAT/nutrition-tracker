@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T13:03:00-07:00",
+ "last_updated": "2026-12-19T13:18:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14643,6 +14643,25 @@
        "nutrients": {
         "sodium_mg": 2,
         "sugar_g": 2.2
+       }
+      }
+     ]
+    },
+    {
+     "time": "13:18",
+     "name": "Hydration",
+     "items": [
+      {
+       "food": "Liquid I.V. Hydration Multiplier Sugar-Free, 1 packet",
+       "kcal": 20,
+       "protein": 0,
+       "carbs": 5,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 530,
+        "potassium_mg": 380,
+        "vitamin_c_mg": 72
        }
       }
      ]

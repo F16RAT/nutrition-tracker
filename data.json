@@ -14454,6 +14454,24 @@
        }
       }
      ]
+    },
+    {
+     "time": "20:10",
+     "name": "Dessert",
+     "items": [
+      {
+       "food": "Lindt dark chocolate, 1 square (10 g, est.)",
+       "kcal": 60,
+       "protein": 1,
+       "carbs": 3.5,
+       "fat": 4.5,
+       "fiber": 1,
+       "nutrients": {
+        "sodium_mg": 3,
+        "sugar_g": 2.5
+       }
+      }
+     ]
     }
    ]
   }

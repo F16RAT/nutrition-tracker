@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T15:20:00-07:00",
+ "last_updated": "2026-12-19T15:37:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14690,6 +14690,35 @@
        "fiber": 7,
        "nutrients": {
         "sodium_mg": 650
+       }
+      }
+     ]
+    },
+    {
+     "time": "15:37",
+     "name": "Starbucks tall flat white (after 3 PM caffeine cutoff; working late)",
+     "items": [
+      {
+       "food": "Starbucks tall flat white (whole milk)",
+       "kcal": 170,
+       "protein": 9,
+       "carbs": 14,
+       "fat": 9,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 115,
+        "caffeine_mg": 130
+       }
+      },
+      {
+       "food": "Sugar, 1 packet/teaspoon",
+       "kcal": 16,
+       "protein": 0,
+       "carbs": 4,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "sugar_g": 4
        }
       }
      ]

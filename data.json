@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T08:27:00-07:00",
+ "last_updated": "2026-12-19T13:03:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14601,6 +14601,48 @@
         "myo_inositol_mg": 100,
         "boron_mcg": 500,
         "ala_mg": 100
+       }
+      }
+     ]
+    },
+    {
+     "time": "13:03",
+     "name": "Snack",
+     "items": [
+      {
+       "food": "Beef jerky (~1 oz, est.)",
+       "kcal": 80,
+       "protein": 13,
+       "carbs": 6,
+       "fat": 1,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 500,
+        "sugar_g": 5
+       }
+      },
+      {
+       "food": "Almonds, small handful (~0.5 oz, ~11 almonds) [tree nut]",
+       "kcal": 82,
+       "protein": 3,
+       "carbs": 3,
+       "fat": 7,
+       "fiber": 1.8,
+       "nutrients": {
+        "sodium_mg": 0,
+        "magnesium_mg": 38
+       }
+      },
+      {
+       "food": "Ghirardelli mini square (1 piece, ~5 g)",
+       "kcal": 25,
+       "protein": 0.3,
+       "carbs": 2.7,
+       "fat": 1.6,
+       "fiber": 0.3,
+       "nutrients": {
+        "sodium_mg": 2,
+        "sugar_g": 2.2
        }
       }
      ]

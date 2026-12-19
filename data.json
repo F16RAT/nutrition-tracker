@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-18T16:03:42-07:00",
+ "last_updated": "2026-12-19T07:58:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14493,6 +14493,11 @@
      ]
     }
    ]
+  },
+  "2026-12-19": {
+   "day_type": "rest",
+   "notes": "Sat Dec 19 travel/flying day (no lifting; Day 3 moved to Mon Dec 21). Target 2,100 kcal. Tanita BC-533 weigh-in (~7:54 AM MST): 188.8 lb (down from 190.2 on Dec 16), BF 29.0%, water 48.7%, visceral 14, muscle 127.4 lb, bone 6.6 lb, Tanita DCI 3,169.",
+   "meals": []
   }
  }
 }

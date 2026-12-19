@@ -14472,6 +14472,25 @@
        }
       }
      ]
+    },
+    {
+     "time": "20:13",
+     "name": "Fiber supplement",
+     "items": [
+      {
+       "food": "NOW Psyllium Husk Powder, 1 level tbsp (9 g)",
+       "kcal": 30,
+       "protein": 0,
+       "carbs": 8,
+       "fat": 0,
+       "fiber": 7,
+       "nutrients": {
+        "sodium_mg": 10,
+        "iron_mg": 1.5,
+        "potassium_mg": 90
+       }
+      }
+     ]
     }
    ]
   }

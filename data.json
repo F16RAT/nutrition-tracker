@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T07:58:00-07:00",
+ "last_updated": "2026-12-19T08:27:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14497,7 +14497,115 @@
   "2026-12-19": {
    "day_type": "rest",
    "notes": "Sat Dec 19 travel/flying day (no lifting; Day 3 moved to Mon Dec 21). Target 2,100 kcal. Tanita BC-533 weigh-in (~7:54 AM MST): 188.8 lb (down from 190.2 on Dec 16), BF 29.0%, water 48.7%, visceral 14, muscle 127.4 lb, bone 6.6 lb, Tanita DCI 3,169.",
-   "meals": []
+   "meals": [
+    {
+     "time": "08:27",
+     "name": "Breakfast + AG1",
+     "items": [
+      {
+       "food": "Scrambled eggs, 2 large (lightly cooked in oil/butter, est.)",
+       "kcal": 175,
+       "protein": 12.6,
+       "carbs": 1.2,
+       "fat": 13,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 160,
+        "cholesterol_mg": 372
+       }
+      },
+      {
+       "food": "Sourdough toast, small/half slice (~35 g) with ~1 tsp butter",
+       "kcal": 124,
+       "protein": 3.5,
+       "carbs": 18,
+       "fat": 4.3,
+       "fiber": 1,
+       "nutrients": {
+        "sodium_mg": 200
+       }
+      },
+      {
+       "food": "Plain nonfat Greek yogurt (~3/4 cup / 170 g, est.)",
+       "kcal": 100,
+       "protein": 17,
+       "carbs": 6,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 65,
+        "calcium_mg": 187
+       }
+      },
+      {
+       "food": "Fresh strawberries, sliced (~3/4 cup / 100 g)",
+       "kcal": 32,
+       "protein": 0.7,
+       "carbs": 7.7,
+       "fat": 0.3,
+       "fiber": 2,
+       "nutrients": {
+        "sodium_mg": 1,
+        "potassium_mg": 153,
+        "vitamin_c_mg": 59
+       }
+      },
+      {
+       "food": "Honey drizzle (~1.5 tsp)",
+       "kcal": 32,
+       "protein": 0,
+       "carbs": 8.5,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 0,
+        "sugar_g": 8.5
+       }
+      },
+      {
+       "food": "AG1 (1 level scoop, 13 g)",
+       "kcal": 40,
+       "protein": 2,
+       "carbs": 6,
+       "fat": 1,
+       "fiber": 2,
+       "nutrients": {
+        "vita_mcg": 550,
+        "vitC_mg": 500,
+        "vite_mg": 20,
+        "b12_mcg": 400,
+        "b6_mg": 5,
+        "folate_mcg": 680,
+        "choline_mg": 25,
+        "calcium_mg": 120,
+        "iron_mg": 1,
+        "magnesium_mg": 30,
+        "zinc_mg": 20,
+        "selenium_mcg": 22,
+        "manganese_mg": 0.4,
+        "sodium_mg": 40,
+        "potassium_mg": 250,
+        "vitk_mcg": 90,
+        "sugar_g": 0.5,
+        "b1_mg": 3,
+        "b2_mg": 2,
+        "niacin_mg_ne": 16,
+        "biotin_mcg": 330,
+        "pantothenic_mg": 4,
+        "phosphorus_mg": 130,
+        "copper_mg": 0.2,
+        "chromium_mcg": 25,
+        "molybdenum_mcg": 45,
+        "coq10_mg": 60,
+        "benfotiamine_mg": 25,
+        "myo_inositol_mg": 100,
+        "boron_mcg": 500,
+        "ala_mg": 100
+       }
+      }
+     ]
+    }
+   ]
   }
  }
 }

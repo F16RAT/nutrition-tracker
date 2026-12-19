@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T13:18:00-07:00",
+ "last_updated": "2026-12-19T15:20:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14662,6 +14662,34 @@
         "sodium_mg": 530,
         "potassium_mg": 380,
         "vitamin_c_mg": 72
+       }
+      }
+     ]
+    },
+    {
+     "time": "15:20",
+     "name": "Lunch (chicken tacos and charro beans)",
+     "items": [
+      {
+       "food": "Chicken tacos, 3 on corn tortillas with typical toppings (est.)",
+       "kcal": 450,
+       "protein": 42,
+       "carbs": 36,
+       "fat": 15,
+       "fiber": 4,
+       "nutrients": {
+        "sodium_mg": 900
+       }
+      },
+      {
+       "food": "Charro beans, side (~3/4 cup, est.)",
+       "kcal": 180,
+       "protein": 8,
+       "carbs": 25,
+       "fat": 5,
+       "fiber": 7,
+       "nutrients": {
+        "sodium_mg": 650
        }
       }
      ]

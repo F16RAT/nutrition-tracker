@@ -14414,6 +14414,46 @@
        }
       }
      ]
+    },
+    {
+     "time": "19:53",
+     "name": "Dinner (leftovers)",
+     "items": [
+      {
+       "food": "Grilled spiced boneless skinless chicken thigh (~4 oz cooked, est.)",
+       "kcal": 215,
+       "protein": 28,
+       "carbs": 1,
+       "fat": 10.5,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 320
+       }
+      },
+      {
+       "food": "Leftover grilled steak pieces (~3.5 oz cooked, trimmed, est.)",
+       "kcal": 210,
+       "protein": 28,
+       "carbs": 0,
+       "fat": 10,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 220
+       }
+      },
+      {
+       "food": "Rainbow carrots, 4 small (~100 g)",
+       "kcal": 40,
+       "protein": 0.9,
+       "carbs": 9.6,
+       "fat": 0.2,
+       "fiber": 2.8,
+       "nutrients": {
+        "sodium_mg": 70,
+        "potassium_mg": 320
+       }
+      }
+     ]
     }
    ]
   }

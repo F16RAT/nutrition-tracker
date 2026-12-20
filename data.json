@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-20T10:25:00-07:00",
+ "last_updated": "2026-12-20T11:05:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -7542,7 +7542,7 @@
        "fat": 11.5,
        "fiber": 0,
        "nutrients": {
-        "sat_fat_g": 7.3
+        "satfat_g": 7.3
        }
       }
      ]
@@ -8060,11 +8060,11 @@
        "nutrients": {
         "sodium_mg": 142,
         "cholesterol_mg": 372,
-        "sat_fat_g": 3.1,
         "choline_mg": 294,
         "vitamin_d_iu": 82,
         "selenium_mcg": 30,
-        "vitamin_b12_mcg": 0.9
+        "vitamin_b12_mcg": 0.9,
+        "satfat_g": 3.1
        }
       },
       {
@@ -8075,7 +8075,7 @@
        "fat": 4.5,
        "fiber": 0,
        "nutrients": {
-        "sat_fat_g": 0.6
+        "satfat_g": 0.6
        }
       },
       {
@@ -8104,7 +8104,7 @@
         "folate_mcg": 81,
         "vitamin_k_mcg": 21,
         "vitamin_e_mg": 2.1,
-        "sat_fat_g": 2.1
+        "satfat_g": 2.1
        }
       }
      ]
@@ -8190,8 +8190,8 @@
        "fiber": 2.1,
        "nutrients": {
         "sodium_mg": 980.0,
-        "sat_fat_g": 9.1,
-        "iron_mg": 2.8
+        "iron_mg": 2.8,
+        "satfat_g": 9.1
        }
       },
       {
@@ -8225,10 +8225,10 @@
        "fiber": 4.5,
        "nutrients": {
         "sodium_mg": 390.0,
-        "sat_fat_g": 1.7,
         "iron_mg": 1.5,
         "folate_mcg": 45.0,
-        "magnesium_mg": 26.2
+        "magnesium_mg": 26.2,
+        "satfat_g": 1.7
        }
       },
       {
@@ -8241,7 +8241,7 @@
        "nutrients": {
         "iron_mg": 0.9,
         "sodium_mg": 120,
-        "sat_fat_g": 2
+        "satfat_g": 2
        }
       }
      ]
@@ -8279,10 +8279,10 @@
        "fiber": 2,
        "nutrients": {
         "sugar_g": 35,
-        "sat_fat_g": 8,
         "caffeine_mg": 175,
         "sodium_mg": 150,
-        "calcium_mg": 400
+        "calcium_mg": 400,
+        "satfat_g": 8
        }
       }
      ]
@@ -8322,8 +8322,8 @@
        "fiber": 2.5,
        "nutrients": {
         "sodium_mg": 950,
-        "sat_fat_g": 7.5,
-        "calcium_mg": 250
+        "calcium_mg": 250,
+        "satfat_g": 7.5
        }
       },
       {
@@ -8335,7 +8335,7 @@
        "fiber": 0,
        "nutrients": {
         "sodium_mg": 700,
-        "sat_fat_g": 7
+        "satfat_g": 7
        }
       }
      ]
@@ -8354,7 +8354,7 @@
        "fiber": 0,
        "nutrients": {
         "calcium_mg": 180,
-        "sat_fat_g": 6
+        "satfat_g": 6
        }
       },
       {
@@ -8468,8 +8468,8 @@
        "fiber": 1,
        "nutrients": {
         "sugar_g": 28,
-        "sat_fat_g": 8,
-        "sodium_mg": 520
+        "sodium_mg": 520,
+        "satfat_g": 8
        }
       }
      ]
@@ -8528,7 +8528,7 @@
        "nutrients": {
         "calcium_mg": 200,
         "caffeine_mg": 150,
-        "sat_fat_g": 3
+        "satfat_g": 3
        }
       },
       {
@@ -8577,7 +8577,7 @@
        "fiber": 0,
        "nutrients": {
         "sodium_mg": 525,
-        "sat_fat_g": 5.3
+        "satfat_g": 5.3
        }
       }
      ]
@@ -8596,7 +8596,7 @@
        "fiber": 0,
        "nutrients": {
         "calcium_mg": 180,
-        "sat_fat_g": 6
+        "satfat_g": 6
        }
       },
       {
@@ -9292,7 +9292,7 @@
        "fiber": 8,
        "nutrients": {
         "sodium_mg": 1200,
-        "sat_fat_g": 10
+        "satfat_g": 10
        }
       }
      ]
@@ -9317,8 +9317,8 @@
        "nutrients": {
         "sodium_mg": 680,
         "cholesterol_mg": 215,
-        "sat_fat_g": 12,
-        "sugar_g": 2
+        "sugar_g": 2,
+        "satfat_g": 12
        }
       },
       {
@@ -9400,7 +9400,7 @@
        "fiber": 0.5,
        "nutrients": {
         "sugar_g": 28,
-        "sat_fat_g": 10
+        "satfat_g": 10
        }
       }
      ]
@@ -10118,7 +10118,6 @@
        "fat": 18,
        "fiber": 0,
        "nutrients": {
-        "sat_fat_g": 4,
         "cholesterol_mg": 80,
         "sodium_mg": 620,
         "calcium_mg": 390,
@@ -10128,7 +10127,8 @@
         "epa_mg": 540,
         "dha_mg": 980,
         "ala_mg": 320,
-        "sugar_g": 0
+        "sugar_g": 0,
+        "satfat_g": 4
        }
       },
       {
@@ -10241,8 +10241,8 @@
        "fat": 11.5,
        "fiber": 0,
        "nutrients": {
-        "sat_fat_g": 7.3,
-        "sodium_mg": 90
+        "sodium_mg": 90,
+        "satfat_g": 7.3
        }
       }
      ]
@@ -10260,13 +10260,13 @@
        "fat": 4.7,
        "fiber": 1.7,
        "nutrients": {
-        "sat_fat_g": 3,
         "sugar_g": 1.7,
         "added_sugar_g": 1.7,
         "calcium_mg": 9,
         "iron_mg": 0.33,
         "potassium_mg": 102,
-        "caffeine_mg": 8
+        "caffeine_mg": 8,
+        "satfat_g": 3
        }
       }
      ]
@@ -13395,8 +13395,8 @@
         "sodium_mg": 980,
         "sugar_g": 6,
         "added_sugar_g": 6,
-        "saturated_fat_g": 3,
-        "cholesterol_mg": 40
+        "cholesterol_mg": 40,
+        "satfat_g": 3
        }
       },
       {
@@ -13764,7 +13764,7 @@
         "caffeine_mg": 185,
         "sodium_mg": 25,
         "sugar_g": 14,
-        "saturated_fat_g": 3.5
+        "satfat_g": 3.5
        }
       }
      ]
@@ -14213,9 +14213,9 @@
        "fiber": 1.0,
        "nutrients": {
         "sodium_mg": 240,
-        "saturated_fat_g": 2.5,
         "calcium_mg": 400,
-        "potassium_mg": 400
+        "potassium_mg": 400,
+        "satfat_g": 2.5
        }
       },
       {
@@ -14346,9 +14346,9 @@
        "nutrients": {
         "sodium_mg": 40,
         "sugar_g": 18,
-        "sat_fat_g": 2,
         "cholesterol_mg": 15,
-        "caffeine_mg": 200
+        "caffeine_mg": 200,
+        "satfat_g": 2
        }
       }
      ]
@@ -14773,7 +14773,6 @@
        "fiber": 2,
        "nutrients": {
         "sodium_mg": 310,
-        "sat_fat_g": 1.5,
         "cholesterol_mg": 40,
         "sugar_g": 4,
         "added_sugar_g": 0,
@@ -14781,7 +14780,8 @@
         "calcium_mg": 1230,
         "iron_mg": 0,
         "potassium_mg": 530,
-        "vitamin_a_mcg": 270
+        "vitamin_a_mcg": 270,
+        "satfat_g": 1.5
        }
       }
      ]
@@ -14892,7 +14892,8 @@
        "fiber": 0,
        "nutrients": {
         "sodium_mg": 213,
-        "cholesterol_mg": 558
+        "cholesterol_mg": 558,
+        "satfat_g": 4.7
        }
       },
       {
@@ -14903,7 +14904,8 @@
        "fat": 1.4,
        "fiber": 1.8,
        "nutrients": {
-        "sodium_mg": 430
+        "sodium_mg": 430,
+        "satfat_g": 0.3
        }
       },
       {
@@ -14914,7 +14916,8 @@
        "fat": 6.7,
        "fiber": 0,
        "nutrients": {
-        "sodium_mg": 370
+        "sodium_mg": 370,
+        "satfat_g": 2.2
        }
       },
       {
@@ -14927,7 +14930,8 @@
        "nutrients": {
         "sodium_mg": 1,
         "potassium_mg": 320,
-        "sugar_g": 17
+        "sugar_g": 17,
+        "satfat_g": 0.1
        }
       },
       {
@@ -14968,7 +14972,8 @@
         "benfotiamine_mg": 25,
         "myo_inositol_mg": 100,
         "boron_mcg": 500,
-        "ala_mg": 100
+        "ala_mg": 100,
+        "satfat_g": 0
        }
       }
      ]

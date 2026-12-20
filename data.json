@@ -15486,6 +15486,85 @@
        }
       }
      ]
+    },
+    {
+     "time": "14:39",
+     "name": "Protein shake",
+     "items": [
+      {
+       "food": "ON Gold Standard 100% Whey, Vanilla Ice Cream (1 scoop, 31 g)",
+       "kcal": 120,
+       "protein": 24.0,
+       "carbs": 3.0,
+       "fat": 1.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 1.0,
+        "sodium_mg": 130,
+        "calcium_mg": 130,
+        "potassium_mg": 150,
+        "cholesterol_mg": 55
+       }
+      },
+      {
+       "food": "a2 2% Reduced Fat Milk (~1 cup, 240 mL, est.)",
+       "kcal": 120,
+       "protein": 8.0,
+       "carbs": 12.0,
+       "fat": 5.0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 3.0,
+        "sodium_mg": 120,
+        "calcium_mg": 300,
+        "potassium_mg": 360,
+        "vitD_mcg": 2.5
+       }
+      },
+      {
+       "food": "Fage Total 5% Greek Yogurt (~1/3 cup, ~85 g, est.)",
+       "kcal": 80,
+       "protein": 7.7,
+       "carbs": 2.6,
+       "fat": 4.3,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 2.6,
+        "sodium_mg": 30,
+        "calcium_mg": 95,
+        "potassium_mg": 120
+       }
+      },
+      {
+       "food": "Fresh-O-Start Organic Smoothie Blend frozen berries (~1 pouch / 1 cup, est.)",
+       "kcal": 70,
+       "protein": 1.0,
+       "carbs": 17.0,
+       "fat": 0.5,
+       "fiber": 5.0,
+       "nutrients": {
+        "satfat_g": 0,
+        "sodium_mg": 0,
+        "potassium_mg": 200,
+        "vitC_mg": 25
+       }
+      },
+      {
+       "food": "Banana, 1 small-medium (~100 g, est.)",
+       "kcal": 90,
+       "protein": 1.1,
+       "carbs": 23.0,
+       "fat": 0.3,
+       "fiber": 2.6,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sodium_mg": 1,
+        "potassium_mg": 360,
+        "magnesium_mg": 27,
+        "vitC_mg": 9
+       }
+      }
+     ]
     }
    ]
   }

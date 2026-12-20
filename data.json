@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T21:20:00-07:00",
+ "last_updated": "2026-12-19T21:27:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14833,6 +14833,25 @@
        "nutrients": {
         "sodium_mg": 1.0,
         "potassium_mg": 85.0
+       }
+      }
+     ]
+    },
+    {
+     "time": "21:27",
+     "name": "Fiber supplement",
+     "items": [
+      {
+       "food": "NOW Psyllium Husk Powder, 1 level tbsp (9 g)",
+       "kcal": 30,
+       "protein": 0,
+       "carbs": 8,
+       "fat": 0,
+       "fiber": 7,
+       "nutrients": {
+        "sodium_mg": 10,
+        "iron_mg": 1.5,
+        "potassium_mg": 90
        }
       }
      ]

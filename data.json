@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T18:16:00-07:00",
+ "last_updated": "2026-12-19T21:19:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14782,6 +14782,57 @@
         "iron_mg": 0,
         "potassium_mg": 530,
         "vitamin_a_mcg": 270
+       }
+      }
+     ]
+    },
+    {
+     "time": "21:19",
+     "name": "Dinner (cheeseburger on toast with avocado)",
+     "items": [
+      {
+       "food": "Beef burger patty, grilled (~4.5 oz cooked, est.)",
+       "kcal": 320,
+       "protein": 30,
+       "carbs": 0,
+       "fat": 22,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 350
+       }
+      },
+      {
+       "food": "Cheddar cheese, 1 slice (~3/4 oz)",
+       "kcal": 85,
+       "protein": 5,
+       "carbs": 0.5,
+       "fat": 7,
+       "fiber": 0,
+       "nutrients": {
+        "sodium_mg": 180
+       }
+      },
+      {
+       "food": "Whole-grain toast, 2 slices, lightly buttered (est.)",
+       "kcal": 220,
+       "protein": 8,
+       "carbs": 34,
+       "fat": 6,
+       "fiber": 4,
+       "nutrients": {
+        "sodium_mg": 340
+       }
+      },
+      {
+       "food": "Avocado, 3 slices (~1/4 avocado, ~35 g)",
+       "kcal": 56,
+       "protein": 0.7,
+       "carbs": 3,
+       "fat": 5,
+       "fiber": 2.4,
+       "nutrients": {
+        "sodium_mg": 2,
+        "potassium_mg": 170
        }
       }
      ]

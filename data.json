@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T21:27:00-07:00",
+ "last_updated": "2026-12-19T21:28:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14852,6 +14852,23 @@
         "sodium_mg": 10,
         "iron_mg": 1.5,
         "potassium_mg": 90
+       }
+      }
+     ]
+    },
+    {
+     "time": "21:28",
+     "name": "Snack",
+     "items": [
+      {
+       "food": "Popcorn, about 3 cups popped (est., lightly salted/buttered)",
+       "kcal": 110,
+       "protein": 2.5,
+       "carbs": 15,
+       "fat": 5,
+       "fiber": 3,
+       "nutrients": {
+        "sodium_mg": 200
        }
       }
      ]

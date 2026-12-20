@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T21:28:00-07:00",
+ "last_updated": "2026-12-20T10:03:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14874,6 +14874,11 @@
      ]
     }
    ]
+  },
+  "2026-12-20": {
+   "day_type": "rest",
+   "notes": "Sun Dec 20 rest day. Target 2,100 kcal. Tanita BC-533 weigh-in (~10:01 AM MST): 188.2 lb (188.8 on Dec 19), BF 27.0%, water 49.7%, visceral 13, muscle 130.6 lb, bone 6.8 lb, Tanita DCI 3,234. Caveat from Health Coach: Guest button was pressed and display showed age 50 (Todd is 57), so body composition estimates may be off; weight itself is usable.",
+   "meals": []
   }
  }
 }

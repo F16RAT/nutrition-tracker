@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-20T11:11:00-07:00",
+ "last_updated": "2026-12-20T11:15:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -15313,8 +15313,60 @@
   },
   "2026-12-20": {
    "day_type": "rest",
-   "notes": "Sun Dec 20 rest day. Target 2,100 kcal. Tanita BC-533 weigh-in (~10:01 AM MST): 188.2 lb (188.8 on Dec 19), BF 27.0%, water 49.7%, visceral 13, muscle 130.6 lb, bone 6.8 lb, Tanita DCI 3,234. Todd confirmed afterward that the scale settings were correct for his age and profile, so the body composition numbers stand as recorded.",
+   "notes": "Sun Dec 20 rest day. Target 2,100 kcal. Tanita BC-533 weigh-in (~10:01 AM MST): 188.2 lb (188.8 on Dec 19), BF 27.0%, water 49.7%, visceral 13, muscle 130.6 lb, bone 6.8 lb, Tanita DCI 3,234. Todd confirmed afterward that the scale settings were correct for his age and profile, so the body composition numbers stand as recorded. Medication/supplement check reported by Todd: mometasone nasal spray taken; budesonide via neti pot not taken; rosuvastatin 20 mg and D3 + K2 not yet taken today. Rosuvastatin 20 mg not taken on the night of Dec 19.",
    "meals": [
+    {
+     "time": "08:00",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (2 capsules; 500 mg nicotinamide riboside, 500 mg trans-resveratrol, 100 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Creatine monohydrate, 5 g",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "creatine_g": 5,
+        "satfat_g": 0
+       }
+      }
+     ]
+    },
     {
      "time": "10:15",
      "name": "Breakfast + AG1",

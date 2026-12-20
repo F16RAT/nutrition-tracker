@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-20T11:23:00-07:00",
+ "last_updated": "2026-12-20T12:22:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -15462,6 +15462,27 @@
         "boron_mcg": 500,
         "ala_mg": 100,
         "satfat_g": 0
+       }
+      }
+     ]
+    },
+    {
+     "time": "12:22",
+     "name": "Snack",
+     "items": [
+      {
+       "food": "Homemade chocolate chip cookie (1 medium-large, ~40 g; logged as whole cookie, matching Dec 17 entry)",
+       "kcal": 190,
+       "protein": 2.2,
+       "carbs": 25.0,
+       "fat": 9.5,
+       "fiber": 0.8,
+       "nutrients": {
+        "sodium_mg": 115,
+        "iron_mg": 0.9,
+        "potassium_mg": 55,
+        "satfat_g": 5.5,
+        "sugar_g": 15
        }
       }
      ]

@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T16:00:45-07:00",
+ "last_updated": "2026-12-19T18:14:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -14759,6 +14759,32 @@
       }
      ],
      "note": ""
+    },
+    {
+     "time": "18:14",
+     "name": "Protein shake (Muscle Milk Pro 42g)",
+     "items": [
+      {
+       "food": "Muscle Milk Pro 42g High Protein Shake, 1 bottle (414 mL)",
+       "kcal": 250,
+       "protein": 42,
+       "carbs": 15,
+       "fat": 2.5,
+       "fiber": 2,
+       "nutrients": {
+        "sodium_mg": 310,
+        "sat_fat_g": 1.5,
+        "cholesterol_mg": 40,
+        "sugar_g": 4,
+        "added_sugar_g": 0,
+        "vitamin_d_mcg": 9,
+        "calcium_mg": 1230,
+        "iron_mg": 0,
+        "potassium_mg": 530,
+        "vitamin_a_mcg": 270
+       }
+      }
+     ]
     }
    ]
   }

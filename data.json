@@ -14861,14 +14861,14 @@
      "name": "Snack",
      "items": [
       {
-       "food": "Popcorn, about 3 cups popped (est., lightly salted/buttered)",
-       "kcal": 110,
-       "protein": 2.5,
-       "carbs": 15,
-       "fat": 5,
-       "fiber": 3,
+       "food": "Popcorn, ~3 cups popped (estimated, light oil/butter, matching Dec 14 entry)",
+       "kcal": 165,
+       "protein": 3,
+       "carbs": 19,
+       "fat": 9,
+       "fiber": 3.5,
        "nutrients": {
-        "sodium_mg": 200
+        "sodium_mg": 250
        }
       }
      ]

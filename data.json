@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-20T21:45:00-07:00",
+ "last_updated": "2026-12-21T10:16:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -15313,7 +15313,7 @@
   },
   "2026-12-20": {
    "day_type": "lifting",
-   "notes": "Sun Dec 20 lifting day (switched from rest; EOS squat-focused lower-body session, 52:15, 297 active / 394 total kcal). Target 2,350 kcal. Tanita BC-533 weigh-in (~10:01 AM MST): 188.2 lb (188.8 on Dec 19), BF 27.0%, water 49.7%, visceral 13, muscle 130.6 lb, bone 6.8 lb, Tanita DCI 3,234. Todd confirmed afterward that the scale settings were correct for his age and profile, so the body composition numbers stand as recorded. Medication/supplement check reported by Todd: mometasone nasal spray taken; evening check update: budesonide 0.5 mg/2 mL via neti pot taken, Sports Research D3 + K2 (1 softgel) taken, and second 5 g creatine taken (10 g total today); tonight\u2019s rosuvastatin 20 mg to be confirmed in tomorrow\u2019s morning check. Rosuvastatin 20 mg not taken on the night of Dec 19. Also completed a 1+ mile walk (~100 active kcal; target stays 2,350 kcal, active calories not eaten back).",
+   "notes": "Sun Dec 20 lifting day (switched from rest; EOS squat-focused lower-body session, 52:15, 297 active / 394 total kcal). Target 2,350 kcal. Tanita BC-533 weigh-in (~10:01 AM MST): 188.2 lb (188.8 on Dec 19), BF 27.0%, water 49.7%, visceral 13, muscle 130.6 lb, bone 6.8 lb, Tanita DCI 3,234. Todd confirmed afterward that the scale settings were correct for his age and profile, so the body composition numbers stand as recorded. Medication/supplement check reported by Todd: mometasone nasal spray taken; evening check update: budesonide 0.5 mg/2 mL via neti pot taken, Sports Research D3 + K2 (1 softgel) taken, and second 5 g creatine taken (10 g total today); rosuvastatin 20 mg taken night of Dec 20 (confirmed Dec 21 morning check). Rosuvastatin 20 mg not taken on the night of Dec 19. Also completed a 1+ mile walk (~100 active kcal; target stays 2,350 kcal, active calories not eaten back).",
    "meals": [
     {
      "time": "08:00",
@@ -16038,6 +16038,52 @@
        "fiber": 0,
        "nutrients": {
         "creatine_g": 5,
+        "satfat_g": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-21": {
+   "day_type": "lifting",
+   "notes": "Mon Dec 21 off day; planned workout: bike HIIT A (~20 min) + 20-min mobility + 15-25 min Zone 2 (target 2,350 kcal if worked out; adjust to 2,100 if skipped). Fasting lab draw at 9:30 AM MST. Tanita BC-533 weigh-in: 189.0 lb (188.2 on Dec 20), BF 27.6%, water 49.4%, visceral 13, muscle 130.2 lb, bone 6.8 lb, Tanita DCI 3,228. Morning med/supplement check (8:38 AM MST): rosuvastatin 20 mg taken night of Dec 20; mometasone 50 mcg nasal spray taken; AG1, budesonide neti pot, and creatine not yet taken as of 8:38 AM.",
+   "meals": [
+    {
+     "time": "08:38",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
         "satfat_g": 0
        }
       }

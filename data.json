@@ -15599,6 +15599,29 @@
        }
       }
      ]
+    },
+    {
+     "time": "18:15",
+     "name": "Dinner (at Stacy\u2019s)",
+     "items": [
+      {
+       "food": "Korean seaweed soup (miyeok-guk), ~1 cup small bowl",
+       "kcal": 60,
+       "protein": 3.5,
+       "carbs": 4.0,
+       "fat": 3.0,
+       "fiber": 1.5,
+       "nutrients": {
+        "satfat_g": 0.5,
+        "sodium_mg": 550,
+        "calcium_mg": 60,
+        "iron_mg": 0.8,
+        "magnesium_mg": 40,
+        "potassium_mg": 150,
+        "folate_mcg": 45
+       }
+      }
+     ]
     }
    ]
   }

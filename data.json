@@ -15578,6 +15578,27 @@
        }
       }
      ]
+    },
+    {
+     "time": "17:31",
+     "name": "Pre-dinner whey shake",
+     "items": [
+      {
+       "food": "ON Gold Standard 100% Whey, Vanilla Ice Cream (1 scoop in water)",
+       "kcal": 120,
+       "protein": 24.0,
+       "carbs": 3.0,
+       "fat": 1.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 1.0,
+        "sodium_mg": 130,
+        "calcium_mg": 130,
+        "potassium_mg": 150,
+        "cholesterol_mg": 55
+       }
+      }
+     ]
     }
    ]
   }

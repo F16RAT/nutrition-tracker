@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-21T12:50:00-07:00",
+ "last_updated": "2026-12-21T13:44:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -16415,6 +16415,119 @@
         "magnesium_mg": 1,
         "calcium_mg": 1,
         "potassium_mg": 1
+       }
+      }
+     ]
+    },
+    {
+     "time": "13:44",
+     "name": "Afternoon Snack Bowl",
+     "items": [
+      {
+       "food": "Seasoned lean ground turkey/beef (~3 oz cooked, est.)",
+       "kcal": 175,
+       "protein": 23.0,
+       "carbs": 0.5,
+       "fat": 8.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 2.3,
+        "sodium_mg": 220,
+        "cholesterol_mg": 70,
+        "iron_mg": 1.6,
+        "calcium_mg": 18,
+        "magnesium_mg": 22,
+        "potassium_mg": 240,
+        "zinc_mg": 2.8,
+        "phosphorus_mg": 185,
+        "selenium_mcg": 26.0,
+        "copper_mg": 0.08,
+        "b12_mcg": 1.1,
+        "b1_mg": 0.05,
+        "b2_mg": 0.17,
+        "niacin_mg_ne": 5.5,
+        "b6_mg": 0.42,
+        "folate_mcg": 7,
+        "pantothenic_mg": 0.8,
+        "choline_mg": 65
+       }
+      },
+      {
+       "food": "Black beans, ~1/3 cup cooked (~57 g)",
+       "kcal": 76,
+       "protein": 5.1,
+       "carbs": 13.6,
+       "fat": 0.3,
+       "fiber": 5.0,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sodium_mg": 130,
+        "sugar_g": 0.2,
+        "iron_mg": 1.2,
+        "calcium_mg": 15,
+        "magnesium_mg": 40,
+        "potassium_mg": 204,
+        "zinc_mg": 0.65,
+        "phosphorus_mg": 80,
+        "selenium_mcg": 0.7,
+        "copper_mg": 0.12,
+        "manganese_mg": 0.25,
+        "b1_mg": 0.14,
+        "b2_mg": 0.03,
+        "niacin_mg_ne": 0.3,
+        "b6_mg": 0.04,
+        "folate_mcg": 85,
+        "pantothenic_mg": 0.14,
+        "choline_mg": 19
+       }
+      },
+      {
+       "food": "Brown rice, ~1/3 cup cooked (~65 g)",
+       "kcal": 72,
+       "protein": 1.7,
+       "carbs": 15.0,
+       "fat": 0.6,
+       "fiber": 1.2,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sodium_mg": 3,
+        "sugar_g": 0.2,
+        "iron_mg": 0.3,
+        "calcium_mg": 6,
+        "magnesium_mg": 28,
+        "potassium_mg": 51,
+        "zinc_mg": 0.4,
+        "phosphorus_mg": 54,
+        "selenium_mcg": 6.4,
+        "copper_mg": 0.07,
+        "manganese_mg": 0.59,
+        "b1_mg": 0.06,
+        "b2_mg": 0.01,
+        "niacin_mg_ne": 1.0,
+        "b6_mg": 0.1,
+        "folate_mcg": 3,
+        "pantothenic_mg": 0.2,
+        "choline_mg": 6
+       }
+      },
+      {
+       "food": "Tortilla chips, 4 chips (~12 g)",
+       "kcal": 60,
+       "protein": 0.8,
+       "carbs": 8.0,
+       "fat": 2.8,
+       "fiber": 0.6,
+       "nutrients": {
+        "satfat_g": 0.3,
+        "sodium_mg": 45,
+        "sugar_g": 0.1,
+        "iron_mg": 0.2,
+        "calcium_mg": 18,
+        "magnesium_mg": 11,
+        "potassium_mg": 24,
+        "zinc_mg": 0.15,
+        "phosphorus_mg": 25,
+        "vite_mg": 0.4
        }
       }
      ]

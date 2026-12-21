@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-21T12:47:00-07:00",
+ "last_updated": "2026-12-21T12:50:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -16384,6 +16384,37 @@
         "boron_mcg": 500,
         "ala_mg": 100,
         "satfat_g": 0
+       }
+      },
+      {
+       "food": "Butter, ~1 tsp (on Jewish rye toast)",
+       "kcal": 34,
+       "protein": 0.0,
+       "carbs": 0.0,
+       "fat": 3.8,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 2.4,
+        "sodium_mg": 30,
+        "cholesterol_mg": 10,
+        "vita_mcg": 32,
+        "vite_mg": 0.1,
+        "vitk_mcg": 0.3
+       }
+      },
+      {
+       "food": "Celtic sea salt (~1/8 tsp) and black pepper (on eggs)",
+       "kcal": 0,
+       "protein": 0.0,
+       "carbs": 0.0,
+       "fat": 0.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sodium_mg": 240,
+        "magnesium_mg": 1,
+        "calcium_mg": 1,
+        "potassium_mg": 1
        }
       }
      ]

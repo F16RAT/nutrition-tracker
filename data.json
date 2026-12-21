@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-20T12:22:00-07:00",
+ "last_updated": "2026-12-20T21:45:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -15379,9 +15379,33 @@
        "fat": 14.3,
        "fiber": 0,
        "nutrients": {
+        "satfat_g": 4.7,
         "sodium_mg": 213,
         "cholesterol_mg": 558,
-        "satfat_g": 4.7
+        "sugar_g": 0.6,
+        "omega3_g": 0.11,
+        "iron_mg": 2.6,
+        "calcium_mg": 84,
+        "magnesium_mg": 18,
+        "potassium_mg": 207,
+        "zinc_mg": 1.9,
+        "phosphorus_mg": 297,
+        "selenium_mcg": 46.0,
+        "copper_mg": 0.11,
+        "manganese_mg": 0.04,
+        "vitD_mcg": 3.0,
+        "b12_mcg": 1.3,
+        "vita_mcg": 240,
+        "vite_mg": 1.6,
+        "vitk_mcg": 0.5,
+        "b1_mg": 0.06,
+        "b2_mg": 0.69,
+        "niacin_mg_ne": 0.1,
+        "b6_mg": 0.25,
+        "folate_mcg": 71,
+        "biotin_mcg": 30,
+        "pantothenic_mg": 2.3,
+        "choline_mg": 441
        }
       },
       {
@@ -15392,8 +15416,27 @@
        "fat": 1.4,
        "fiber": 1.8,
        "nutrients": {
+        "satfat_g": 0.3,
         "sodium_mg": 430,
-        "satfat_g": 0.3
+        "sugar_g": 3.0,
+        "iron_mg": 3.1,
+        "calcium_mg": 42,
+        "magnesium_mg": 26,
+        "potassium_mg": 94,
+        "zinc_mg": 0.8,
+        "phosphorus_mg": 84,
+        "selenium_mcg": 25.0,
+        "copper_mg": 0.12,
+        "manganese_mg": 0.45,
+        "vite_mg": 0.2,
+        "vitk_mcg": 0.2,
+        "b1_mg": 0.35,
+        "b2_mg": 0.22,
+        "niacin_mg_ne": 3.5,
+        "b6_mg": 0.04,
+        "folate_mcg": 112,
+        "pantothenic_mg": 0.3,
+        "choline_mg": 12
        }
       },
       {
@@ -15404,8 +15447,24 @@
        "fat": 6.7,
        "fiber": 0,
        "nutrients": {
+        "satfat_g": 2.2,
         "sodium_mg": 370,
-        "satfat_g": 2.2
+        "iron_mg": 0.2,
+        "calcium_mg": 2,
+        "magnesium_mg": 5,
+        "potassium_mg": 90,
+        "zinc_mg": 0.6,
+        "phosphorus_mg": 85,
+        "selenium_mcg": 10.0,
+        "copper_mg": 0.02,
+        "vitD_mcg": 0.2,
+        "b12_mcg": 0.2,
+        "b1_mg": 0.11,
+        "b2_mg": 0.04,
+        "niacin_mg_ne": 1.8,
+        "b6_mg": 0.06,
+        "pantothenic_mg": 0.2,
+        "choline_mg": 20
        }
       },
       {
@@ -15416,10 +15475,30 @@
        "fat": 0.6,
        "fiber": 5.8,
        "nutrients": {
+        "satfat_g": 0.1,
         "sodium_mg": 1,
-        "potassium_mg": 320,
         "sugar_g": 17,
-        "satfat_g": 0.1
+        "omega3_g": 0.12,
+        "iron_mg": 0.7,
+        "calcium_mg": 22,
+        "magnesium_mg": 33,
+        "potassium_mg": 320,
+        "zinc_mg": 0.4,
+        "phosphorus_mg": 37,
+        "selenium_mcg": 0.8,
+        "copper_mg": 0.13,
+        "manganese_mg": 0.75,
+        "vitC_mg": 26.0,
+        "vita_mcg": 4,
+        "vite_mg": 0.9,
+        "vitk_mcg": 14.8,
+        "b1_mg": 0.06,
+        "b2_mg": 0.09,
+        "niacin_mg_ne": 1.0,
+        "b6_mg": 0.28,
+        "folate_mcg": 28,
+        "pantothenic_mg": 0.4,
+        "choline_mg": 16
        }
       },
       {
@@ -15478,11 +15557,27 @@
        "fat": 9.5,
        "fiber": 0.8,
        "nutrients": {
-        "sodium_mg": 115,
-        "iron_mg": 0.9,
-        "potassium_mg": 55,
         "satfat_g": 5.5,
-        "sugar_g": 15
+        "sodium_mg": 115,
+        "sugar_g": 15,
+        "iron_mg": 0.9,
+        "calcium_mg": 16,
+        "magnesium_mg": 14,
+        "potassium_mg": 55,
+        "zinc_mg": 0.3,
+        "phosphorus_mg": 38,
+        "selenium_mcg": 5.0,
+        "copper_mg": 0.08,
+        "manganese_mg": 0.18,
+        "vita_mcg": 35,
+        "vite_mg": 0.5,
+        "vitk_mcg": 1.5,
+        "b1_mg": 0.08,
+        "b2_mg": 0.07,
+        "niacin_mg_ne": 0.8,
+        "b6_mg": 0.02,
+        "folate_mcg": 28,
+        "choline_mg": 14
        }
       }
      ]
@@ -15501,9 +15596,18 @@
        "nutrients": {
         "satfat_g": 1.0,
         "sodium_mg": 130,
+        "cholesterol_mg": 55,
+        "sugar_g": 1.0,
         "calcium_mg": 130,
         "potassium_mg": 150,
-        "cholesterol_mg": 55
+        "magnesium_mg": 20,
+        "phosphorus_mg": 110,
+        "zinc_mg": 0.3,
+        "iron_mg": 0.2,
+        "b2_mg": 0.2,
+        "b12_mcg": 0.4,
+        "pantothenic_mg": 0.6,
+        "choline_mg": 25
        }
       },
       {
@@ -15516,9 +15620,24 @@
        "nutrients": {
         "satfat_g": 3.0,
         "sodium_mg": 120,
+        "sugar_g": 12.0,
         "calcium_mg": 300,
         "potassium_mg": 360,
-        "vitD_mcg": 2.5
+        "magnesium_mg": 27,
+        "phosphorus_mg": 224,
+        "zinc_mg": 1.0,
+        "selenium_mcg": 6.0,
+        "copper_mg": 0.03,
+        "vitD_mcg": 2.5,
+        "vita_mcg": 134,
+        "b12_mcg": 1.3,
+        "b1_mg": 0.1,
+        "b2_mg": 0.45,
+        "niacin_mg_ne": 0.2,
+        "b6_mg": 0.09,
+        "folate_mcg": 12,
+        "pantothenic_mg": 0.9,
+        "choline_mg": 40
        }
       },
       {
@@ -15531,8 +15650,20 @@
        "nutrients": {
         "satfat_g": 1.7,
         "sodium_mg": 20,
+        "sugar_g": 1.7,
         "calcium_mg": 65,
-        "potassium_mg": 80
+        "potassium_mg": 80,
+        "magnesium_mg": 6,
+        "phosphorus_mg": 77,
+        "zinc_mg": 0.3,
+        "selenium_mcg": 5.5,
+        "vita_mcg": 28,
+        "b12_mcg": 0.4,
+        "b2_mg": 0.13,
+        "b6_mg": 0.03,
+        "folate_mcg": 4,
+        "pantothenic_mg": 0.2,
+        "choline_mg": 9
        }
       },
       {
@@ -15545,8 +15676,22 @@
        "nutrients": {
         "satfat_g": 0,
         "sodium_mg": 0,
+        "sugar_g": 5.5,
+        "iron_mg": 0.4,
+        "calcium_mg": 14,
+        "magnesium_mg": 10,
         "potassium_mg": 100,
-        "vitC_mg": 12.5
+        "zinc_mg": 0.15,
+        "phosphorus_mg": 16,
+        "copper_mg": 0.06,
+        "manganese_mg": 0.45,
+        "vitC_mg": 12.5,
+        "vita_mcg": 3,
+        "vite_mg": 0.6,
+        "vitk_mcg": 9.0,
+        "b6_mg": 0.04,
+        "folate_mcg": 10,
+        "choline_mg": 6
        }
       },
       {
@@ -15559,9 +15704,27 @@
        "nutrients": {
         "satfat_g": 0.1,
         "sodium_mg": 1,
-        "potassium_mg": 360,
+        "sugar_g": 12.2,
+        "iron_mg": 0.3,
+        "calcium_mg": 5,
         "magnesium_mg": 27,
-        "vitC_mg": 9
+        "potassium_mg": 360,
+        "zinc_mg": 0.15,
+        "phosphorus_mg": 22,
+        "selenium_mcg": 1.0,
+        "copper_mg": 0.08,
+        "manganese_mg": 0.27,
+        "vitC_mg": 9.0,
+        "vita_mcg": 3,
+        "vite_mg": 0.1,
+        "vitk_mcg": 0.5,
+        "b1_mg": 0.03,
+        "b2_mg": 0.07,
+        "niacin_mg_ne": 0.7,
+        "b6_mg": 0.37,
+        "folate_mcg": 20,
+        "pantothenic_mg": 0.33,
+        "choline_mg": 10
        }
       },
       {
@@ -15574,7 +15737,11 @@
        "nutrients": {
         "satfat_g": 0,
         "sodium_mg": 4,
-        "caffeine_mg": 63
+        "caffeine_mg": 63,
+        "magnesium_mg": 24,
+        "potassium_mg": 35,
+        "niacin_mg_ne": 1.6,
+        "b2_mg": 0.05
        }
       }
      ]
@@ -15593,9 +15760,18 @@
        "nutrients": {
         "satfat_g": 1.0,
         "sodium_mg": 130,
+        "cholesterol_mg": 55,
+        "sugar_g": 1.0,
         "calcium_mg": 130,
         "potassium_mg": 150,
-        "cholesterol_mg": 55
+        "magnesium_mg": 20,
+        "phosphorus_mg": 110,
+        "zinc_mg": 0.3,
+        "iron_mg": 0.2,
+        "b2_mg": 0.2,
+        "b12_mcg": 0.4,
+        "pantothenic_mg": 0.6,
+        "choline_mg": 25
        }
       }
      ]
@@ -15614,11 +15790,21 @@
        "nutrients": {
         "satfat_g": 0.5,
         "sodium_mg": 550,
+        "omega3_g": 0.1,
         "calcium_mg": 60,
         "iron_mg": 0.8,
         "magnesium_mg": 40,
         "potassium_mg": 150,
-        "folate_mcg": 45
+        "zinc_mg": 0.4,
+        "phosphorus_mg": 40,
+        "copper_mg": 0.08,
+        "manganese_mg": 0.35,
+        "selenium_mcg": 2.0,
+        "vita_mcg": 18,
+        "vitk_mcg": 15,
+        "folate_mcg": 45,
+        "b2_mg": 0.08,
+        "b12_mcg": 0.3
        }
       },
       {
@@ -15631,12 +15817,26 @@
        "nutrients": {
         "satfat_g": 6.0,
         "sodium_mg": 850,
+        "sugar_g": 8.0,
         "iron_mg": 3.6,
-        "zinc_mg": 7.0,
-        "vit_b12_mcg": 3.2,
+        "calcium_mg": 22,
+        "magnesium_mg": 34,
         "potassium_mg": 480,
+        "zinc_mg": 7.0,
         "phosphorus_mg": 300,
-        "selenium_mcg": 35
+        "selenium_mcg": 35.0,
+        "copper_mg": 0.14,
+        "manganese_mg": 0.08,
+        "b12_mcg": 3.2,
+        "b1_mg": 0.11,
+        "b2_mg": 0.28,
+        "niacin_mg_ne": 8.2,
+        "b6_mg": 0.65,
+        "folate_mcg": 12,
+        "pantothenic_mg": 0.9,
+        "choline_mg": 125,
+        "vite_mg": 0.4,
+        "vitk_mcg": 2.0
        }
       },
       {
@@ -15649,8 +15849,22 @@
        "nutrients": {
         "satfat_g": 0.1,
         "sodium_mg": 2,
+        "iron_mg": 0.9,
+        "calcium_mg": 8,
+        "magnesium_mg": 10,
+        "potassium_mg": 28,
+        "zinc_mg": 0.4,
+        "phosphorus_mg": 34,
+        "selenium_mcg": 6.0,
+        "copper_mg": 0.05,
+        "manganese_mg": 0.38,
+        "b1_mg": 0.13,
+        "b2_mg": 0.01,
+        "niacin_mg_ne": 1.2,
+        "b6_mg": 0.07,
         "folate_mcg": 46,
-        "iron_mg": 0.9
+        "pantothenic_mg": 0.3,
+        "choline_mg": 2
        }
       },
       {
@@ -15663,9 +15877,23 @@
        "nutrients": {
         "satfat_g": 0.0,
         "sodium_mg": 5,
-        "folate_mcg": 80,
-        "vit_k_mcg": 60,
-        "potassium_mg": 150
+        "iron_mg": 0.6,
+        "calcium_mg": 20,
+        "magnesium_mg": 8,
+        "potassium_mg": 150,
+        "zinc_mg": 0.14,
+        "phosphorus_mg": 18,
+        "copper_mg": 0.03,
+        "manganese_mg": 0.09,
+        "vita_mcg": 260,
+        "vitC_mg": 4.0,
+        "vitk_mcg": 61.0,
+        "vite_mg": 0.1,
+        "folate_mcg": 82,
+        "b1_mg": 0.04,
+        "b2_mg": 0.04,
+        "b6_mg": 0.04,
+        "choline_mg": 6
        }
       },
       {
@@ -15678,9 +15906,27 @@
        "nutrients": {
         "satfat_g": 0.2,
         "sodium_mg": 700,
-        "vit_c_mg": 35,
+        "sugar_g": 7.0,
+        "iron_mg": 1.4,
+        "calcium_mg": 65,
+        "magnesium_mg": 28,
         "potassium_mg": 360,
-        "folate_mcg": 45
+        "zinc_mg": 0.35,
+        "phosphorus_mg": 60,
+        "copper_mg": 0.1,
+        "manganese_mg": 0.32,
+        "selenium_mcg": 1.5,
+        "vita_mcg": 190,
+        "vitC_mg": 38.0,
+        "vitk_mcg": 35.0,
+        "vite_mg": 0.5,
+        "b1_mg": 0.1,
+        "b2_mg": 0.12,
+        "niacin_mg_ne": 0.9,
+        "b6_mg": 0.2,
+        "folate_mcg": 50,
+        "pantothenic_mg": 0.4,
+        "choline_mg": 18
        }
       },
       {
@@ -15693,12 +15939,26 @@
        "nutrients": {
         "satfat_g": 4.4,
         "sodium_mg": 620,
+        "sugar_g": 5.8,
         "iron_mg": 2.6,
-        "zinc_mg": 5.1,
-        "vit_b12_mcg": 2.3,
+        "calcium_mg": 16,
+        "magnesium_mg": 25,
         "potassium_mg": 350,
+        "zinc_mg": 5.1,
         "phosphorus_mg": 220,
-        "selenium_mcg": 25
+        "selenium_mcg": 25.0,
+        "copper_mg": 0.1,
+        "manganese_mg": 0.06,
+        "b12_mcg": 2.3,
+        "b1_mg": 0.08,
+        "b2_mg": 0.2,
+        "niacin_mg_ne": 6.0,
+        "b6_mg": 0.47,
+        "folate_mcg": 9,
+        "pantothenic_mg": 0.65,
+        "choline_mg": 91,
+        "vite_mg": 0.3,
+        "vitk_mcg": 1.5
        }
       },
       {
@@ -15711,8 +15971,22 @@
        "nutrients": {
         "satfat_g": 0.1,
         "sodium_mg": 2,
+        "iron_mg": 0.9,
+        "calcium_mg": 8,
+        "magnesium_mg": 10,
+        "potassium_mg": 28,
+        "zinc_mg": 0.4,
+        "phosphorus_mg": 34,
+        "selenium_mcg": 6.0,
+        "copper_mg": 0.05,
+        "manganese_mg": 0.38,
+        "b1_mg": 0.13,
+        "b2_mg": 0.01,
+        "niacin_mg_ne": 1.2,
+        "b6_mg": 0.07,
         "folate_mcg": 46,
-        "iron_mg": 0.9
+        "pantothenic_mg": 0.3,
+        "choline_mg": 2
        }
       }
      ]

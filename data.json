@@ -15620,6 +15620,68 @@
         "potassium_mg": 150,
         "folate_mcg": 45
        }
+      },
+      {
+       "food": "Beef bulgogi, ~5.5 oz cooked (in 3 lettuce wraps)",
+       "kcal": 360,
+       "protein": 38.0,
+       "carbs": 12.0,
+       "fat": 17.0,
+       "fiber": 0.5,
+       "nutrients": {
+        "satfat_g": 6.0,
+        "sodium_mg": 850,
+        "iron_mg": 3.6,
+        "zinc_mg": 7.0,
+        "vit_b12_mcg": 3.2,
+        "potassium_mg": 480,
+        "phosphorus_mg": 300,
+        "selenium_mcg": 35
+       }
+      },
+      {
+       "food": "Steamed white rice, ~1/2 cup cooked (across 3 wraps)",
+       "kcal": 105,
+       "protein": 2.0,
+       "carbs": 22.5,
+       "fat": 0.2,
+       "fiber": 0.3,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sodium_mg": 2,
+        "folate_mcg": 46,
+        "iron_mg": 0.9
+       }
+      },
+      {
+       "food": "Romaine lettuce leaves, 3 large (wraps)",
+       "kcal": 10,
+       "protein": 0.7,
+       "carbs": 2.0,
+       "fat": 0.2,
+       "fiber": 1.3,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sodium_mg": 5,
+        "folate_mcg": 80,
+        "vit_k_mcg": 60,
+        "potassium_mg": 150
+       }
+      },
+      {
+       "food": "Korean banchan sides (snap peas with pickled red onion, cucumber-pepper salad, carrot-daikon slaw, kimchi, yellow pickled radish)",
+       "kcal": 85,
+       "protein": 2.9,
+       "carbs": 15.0,
+       "fat": 1.7,
+       "fiber": 3.9,
+       "nutrients": {
+        "satfat_g": 0.2,
+        "sodium_mg": 700,
+        "vit_c_mg": 35,
+        "potassium_mg": 360,
+        "folate_mcg": 45
+       }
       }
      ]
     }

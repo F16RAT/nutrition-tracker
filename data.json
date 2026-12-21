@@ -15682,6 +15682,38 @@
         "potassium_mg": 360,
         "folate_mcg": 45
        }
+      },
+      {
+       "food": "Beef bulgogi (seconds), ~4 oz cooked",
+       "kcal": 262,
+       "protein": 27.6,
+       "carbs": 8.7,
+       "fat": 12.4,
+       "fiber": 0.4,
+       "nutrients": {
+        "satfat_g": 4.4,
+        "sodium_mg": 620,
+        "iron_mg": 2.6,
+        "zinc_mg": 5.1,
+        "vit_b12_mcg": 2.3,
+        "potassium_mg": 350,
+        "phosphorus_mg": 220,
+        "selenium_mcg": 25
+       }
+      },
+      {
+       "food": "Steamed white rice (seconds), ~1/2 cup cooked",
+       "kcal": 105,
+       "protein": 2.0,
+       "carbs": 22.5,
+       "fat": 0.2,
+       "fiber": 0.3,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sodium_mg": 2,
+        "folate_mcg": 46,
+        "iron_mg": 0.9
+       }
       }
      ]
     }

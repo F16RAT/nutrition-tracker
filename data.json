@@ -16531,6 +16531,49 @@
        }
       }
      ]
+    },
+    {
+     "time": "14:05",
+     "name": "Afternoon Treat (Ninja Creami)",
+     "items": [
+      {
+       "food": "Homemade Mint Chocolate Chip Ice Cream (Ninja Creami XL, 1/6 tub = 1/3 of 1/2 tub)",
+       "kcal": 297,
+       "protein": 3.9,
+       "carbs": 20.6,
+       "fat": 22.4,
+       "fiber": 1.2,
+       "nutrients": {
+        "satfat_g": 13.2,
+        "sugar_g": 18.5,
+        "cholesterol_mg": 65,
+        "sodium_mg": 58,
+        "calcium_mg": 92,
+        "potassium_mg": 158,
+        "phosphorus_mg": 97,
+        "magnesium_mg": 22,
+        "iron_mg": 0.6,
+        "zinc_mg": 0.5,
+        "copper_mg": 0.1,
+        "manganese_mg": 0.16,
+        "selenium_mcg": 3.1,
+        "vita_mcg": 206,
+        "vitD_mcg": 0.8,
+        "vite_mg": 0.4,
+        "vitk_mcg": 2.5,
+        "vitC_mg": 0.2,
+        "b1_mg": 0.04,
+        "b2_mg": 0.18,
+        "niacin_mg_ne": 0.12,
+        "b6_mg": 0.03,
+        "b12_mcg": 0.37,
+        "folate_mcg": 5,
+        "pantothenic_mg": 0.38,
+        "choline_mg": 20,
+        "omega3_g": 0.06
+       }
+      }
+     ]
     }
    ]
   }

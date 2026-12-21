@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-21T10:20:00-07:00",
+ "last_updated": "2026-12-21T10:34:00-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -16210,6 +16210,30 @@
         "b6_mg": 0.01,
         "folate_mcg": 0.4,
         "choline_mg": 0.5
+       }
+      },
+      {
+       "food": "ON Gold Standard 100% Whey, Vanilla Ice Cream (1 scoop, 31 g)",
+       "kcal": 120,
+       "protein": 24.0,
+       "carbs": 3.0,
+       "fat": 1.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 1.0,
+        "sodium_mg": 130,
+        "cholesterol_mg": 55,
+        "sugar_g": 1.0,
+        "calcium_mg": 130,
+        "potassium_mg": 150,
+        "magnesium_mg": 20,
+        "phosphorus_mg": 110,
+        "zinc_mg": 0.3,
+        "iron_mg": 0.2,
+        "b2_mg": 0.2,
+        "b12_mcg": 0.4,
+        "pantothenic_mg": 0.6,
+        "choline_mg": 25
        }
       }
      ]

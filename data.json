@@ -16815,14 +16815,14 @@
      "name": "Late snack",
      "items": [
       {
-       "food": "Popcorn, ~3 cups popped (estimated, light oil/butter)",
-       "kcal": 165,
+       "food": "Popcorn, ~3 cups popped with coconut oil (estimated)",
+       "kcal": 150,
        "protein": 3.0,
        "carbs": 19.0,
-       "fat": 9.0,
+       "fat": 7.0,
        "fiber": 3.5,
        "nutrients": {
-        "satfat_g": 2.5,
+        "satfat_g": 5.5,
         "sugar_g": 0.2,
         "sodium_mg": 250,
         "magnesium_mg": 36,
@@ -16841,9 +16841,9 @@
         "folate_mcg": 8,
         "pantothenic_mg": 0.13,
         "choline_mg": 6,
-        "vite_mg": 0.9,
-        "vitk_mcg": 3.0,
-        "vita_mcg": 20,
+        "vite_mg": 0.2,
+        "vitk_mcg": 0.3,
+        "vita_mcg": 0,
         "omega3_g": 0.05
        }
       }

@@ -17196,6 +17196,27 @@
        }
       }
      ]
+    },
+    {
+     "time": "12:31",
+     "name": "Pre-flight fiber",
+     "items": [
+      {
+       "food": "NOW Foods Psyllium Husk Powder, 1 level tbsp (9 g)",
+       "kcal": 30,
+       "protein": 0.0,
+       "carbs": 8.0,
+       "fat": 0.0,
+       "fiber": 7.0,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sodium_mg": 10,
+        "iron_mg": 1.5,
+        "potassium_mg": 87,
+        "calcium_mg": 18
+       }
+      }
+     ]
     }
    ]
   }

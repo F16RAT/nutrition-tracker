@@ -16853,8 +16853,49 @@
   },
   "2026-12-22": {
    "type": "lifting",
-   "notes": "Tue Dec 22 (reserve called out \u2014 SEQ 31343 PHX->HNL->LAX->PHX): Show 14:05 MST at PHX, AA 1862 PHX 15:05 -> HNL 18:58 local (6:53 block), 17:34 HNL layover; Wed Dec 23 AA 162 HNL 14:02 -> LAX 21:46 local (10:55 LAX layover); Thu Dec 24 DH AA 2239 LAX 09:41 -> PHX 12:15 local. Target 2,350 kcal if he lifts this morning before show, 2,100 kcal if rest day.",
-   "meals": []
+   "notes": "Tue Dec 22 (SEQ 31343 PHX->HNL->LAX->PHX): Confirmed lifting at EOS this morning (Day 2 upper + hinge, ~60-75 min) before 14:05 MST PHX show (AA 1862 PHX 15:05 -> HNL 18:58 local). Target confirmed 2,350 kcal. Morning med/supplement check (8:50 AM MST): magnesium glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; rosuvastatin 20 mg confirmed taken night of Dec 21. Wed Dec 23 HNL walk (2-5 mi) + lunch before 14:02 HNL->LAX; Thu Dec 24 DH LAX->PHX (arr 12:15) + afternoon EOS Day 3.",
+   "meals": [
+    {
+     "time": "08:50",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      }
+     ]
+    }
+   ]
   }
  }
 }

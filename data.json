@@ -16574,6 +16574,78 @@
        }
       }
      ]
+    },
+    {
+     "time": "16:26",
+     "name": "Supplements (afternoon)",
+     "items": [
+      {
+       "food": "NutraBio Creatine Monohydrate (10 g)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "creatine_g": 10,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Sports Research D3 + K2 (1 softgel; 125 mcg/5,000 IU D3, 100 mcg K2 as MK-7)",
+       "kcal": 5,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0.5,
+       "fiber": 0,
+       "nutrients": {
+        "vitD_mcg": 125,
+        "vitk_mcg": 100,
+        "satfat_g": 0.4
+       }
+      }
+     ]
+    },
+    {
+     "time": "17:29",
+     "name": "Pre-dinner snack",
+     "items": [
+      {
+       "food": "Pickled quail eggs (3 eggs, 31 g; from label)",
+       "kcal": 35,
+       "protein": 3,
+       "carbs": 0,
+       "fat": 2.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 1.0,
+        "sugar_g": 0,
+        "cholesterol_mg": 25,
+        "sodium_mg": 180,
+        "vitD_mcg": 2.0,
+        "iron_mg": 4.0,
+        "calcium_mg": 0,
+        "potassium_mg": 0,
+        "phosphorus_mg": 70,
+        "selenium_mcg": 9.9,
+        "zinc_mg": 0.46,
+        "magnesium_mg": 4,
+        "copper_mg": 0.02,
+        "manganese_mg": 0.01,
+        "vita_mcg": 48,
+        "vite_mg": 0.33,
+        "b1_mg": 0.04,
+        "b2_mg": 0.25,
+        "niacin_mg_ne": 0.05,
+        "b6_mg": 0.05,
+        "b12_mcg": 0.49,
+        "folate_mcg": 20,
+        "pantothenic_mg": 0.55,
+        "choline_mg": 82,
+        "omega3_g": 0.03
+       }
+      }
+     ]
     }
    ]
   }

@@ -17613,6 +17613,44 @@
        }
       }
      ]
+    },
+    {
+     "name": "Morning Snack",
+     "time": "09:32",
+     "items": [
+      {
+       "food": "Fairlife Core Power Strawberry Banana Protein Shake",
+       "qty": "1 bottle (414 mL)",
+       "kcal": 170,
+       "protein": 26,
+       "carbs": 7,
+       "fat": 4.5,
+       "fiber": 1,
+       "nutrients": {
+        "satfat_g": 3,
+        "sugar_g": 6,
+        "cholesterol_mg": 30,
+        "sodium_mg": 280,
+        "vitD_mcg": 5,
+        "calcium_mg": 670,
+        "potassium_mg": 790,
+        "vita_mcg": 240,
+        "iron_mg": 0,
+        "phosphorus_mg": 540,
+        "magnesium_mg": 55,
+        "zinc_mg": 2.2,
+        "selenium_mcg": 16,
+        "b12_mcg": 2.4,
+        "b2_mg": 0.9,
+        "b1_mg": 0.2,
+        "b6_mg": 0.2,
+        "niacin_mg_ne": 0.4,
+        "folate_mcg": 20,
+        "pantothenic_mg": 1.6,
+        "choline_mg": 65
+       }
+      }
+     ]
     }
    ]
   }

@@ -17651,6 +17651,50 @@
        }
       }
      ]
+    },
+    {
+     "name": "Lunch (The Little Fish Poke - HNL)",
+     "time": "13:21",
+     "items": [
+      {
+       "food": "Shoyu Ahi Poke Bowl (~6 oz ahi poke, ~1 cup steamed white rice, seaweed salad, cucumber namasu, pickled ginger, furikake)",
+       "qty": "1 bowl",
+       "kcal": 535,
+       "protein": 47,
+       "carbs": 62,
+       "fat": 9.5,
+       "fiber": 3.5,
+       "nutrients": {
+        "satfat_g": 1.6,
+        "sugar_g": 9,
+        "cholesterol_mg": 65,
+        "sodium_mg": 1480,
+        "potassium_mg": 935,
+        "calcium_mg": 96,
+        "iron_mg": 4.4,
+        "magnesium_mg": 124,
+        "zinc_mg": 2.0,
+        "phosphorus_mg": 540,
+        "selenium_mcg": 167,
+        "copper_mg": 0.29,
+        "manganese_mg": 1.1,
+        "vitD_mcg": 3.0,
+        "b12_mcg": 3.6,
+        "vitC_mg": 4,
+        "vita_mcg": 80,
+        "vite_mg": 0.8,
+        "vitk_mcg": 30,
+        "b1_mg": 0.46,
+        "b2_mg": 0.14,
+        "niacin_mg_ne": 33.3,
+        "b6_mg": 1.75,
+        "folate_mcg": 118,
+        "pantothenic_mg": 1.2,
+        "choline_mg": 113,
+        "omega3_g": 0.55
+       }
+      }
+     ]
     }
    ]
   }

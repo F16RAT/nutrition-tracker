@@ -17529,6 +17529,47 @@
        }
       }
      ]
+    },
+    {
+     "name": "Breakfast (Nalu Health Bar)",
+     "time": "08:11",
+     "items": [
+      {
+       "food": "Medium Nalu Bowl (16 oz: organic acai, banana, strawberry, blueberry, bee pollen, granola, local honey)",
+       "qty": "1 bowl (16 oz)",
+       "kcal": 560,
+       "protein": 8,
+       "carbs": 98,
+       "fat": 15,
+       "fiber": 12,
+       "nutrients": {
+        "satfat_g": 2.5,
+        "sugar_g": 56,
+        "sodium_mg": 90,
+        "potassium_mg": 540,
+        "calcium_mg": 65,
+        "iron_mg": 2.4,
+        "magnesium_mg": 65,
+        "zinc_mg": 1.2,
+        "phosphorus_mg": 120,
+        "selenium_mcg": 6,
+        "copper_mg": 0.35,
+        "manganese_mg": 1.8,
+        "vitC_mg": 42,
+        "vita_mcg": 35,
+        "vite_mg": 2.2,
+        "vitk_mcg": 14,
+        "b1_mg": 0.16,
+        "b2_mg": 0.14,
+        "niacin_mg_ne": 1.2,
+        "b6_mg": 0.3,
+        "folate_mcg": 38,
+        "pantothenic_mg": 0.55,
+        "choline_mg": 20,
+        "omega3_g": 0.25
+       }
+      }
+     ]
     }
    ]
   }

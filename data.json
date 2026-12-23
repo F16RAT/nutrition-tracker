@@ -17217,6 +17217,49 @@
        }
       }
      ]
+    },
+    {
+     "time": "16:01",
+     "name": "Flight snack (PHX -> HNL)",
+     "items": [
+      {
+       "food": "Muscle Milk Pro 42g High Protein Shake, Chocolate (1 bottle, 14 fl oz / 414 mL)",
+       "kcal": 250,
+       "protein": 42,
+       "carbs": 15,
+       "fat": 2.5,
+       "fiber": 2,
+       "nutrients": {
+        "satfat_g": 1.5,
+        "sugar_g": 4,
+        "cholesterol_mg": 40,
+        "sodium_mg": 310,
+        "potassium_mg": 530,
+        "calcium_mg": 1230,
+        "iron_mg": 0,
+        "phosphorus_mg": 450,
+        "magnesium_mg": 80,
+        "zinc_mg": 2.2,
+        "copper_mg": 0.2,
+        "selenium_mcg": 12.0,
+        "vitD_mcg": 6.0,
+        "vita_mcg": 135,
+        "vitC_mg": 13.0,
+        "vite_mg": 2.0,
+        "b1_mg": 0.25,
+        "b2_mg": 0.4,
+        "niacin_mg_ne": 3.5,
+        "b6_mg": 0.4,
+        "b12_mcg": 1.0,
+        "folate_mcg": 80,
+        "pantothenic_mg": 1.5,
+        "choline_mg": 45,
+        "added_sugar_g": 0,
+        "vitamin_d_mcg": 9,
+        "vitamin_a_mcg": 270
+       }
+      }
+     ]
     }
    ]
   }

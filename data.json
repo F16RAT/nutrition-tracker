@@ -17258,6 +17258,37 @@
         "vitamin_d_mcg": 9,
         "vitamin_a_mcg": 270
        }
+      },
+      {
+       "food": "Almonds, 1 handful (~1 oz / 28 g, est.)",
+       "kcal": 164,
+       "protein": 6.0,
+       "carbs": 6.1,
+       "fat": 14.2,
+       "fiber": 3.5,
+       "nutrients": {
+        "satfat_g": 1.1,
+        "sugar_g": 1.2,
+        "sodium_mg": 0,
+        "magnesium_mg": 76,
+        "calcium_mg": 76,
+        "potassium_mg": 208,
+        "phosphorus_mg": 136,
+        "iron_mg": 1.05,
+        "zinc_mg": 0.88,
+        "copper_mg": 0.29,
+        "manganese_mg": 0.62,
+        "selenium_mcg": 1.2,
+        "vite_mg": 7.3,
+        "b2_mg": 0.32,
+        "niacin_mg_ne": 1.0,
+        "b1_mg": 0.06,
+        "b6_mg": 0.04,
+        "folate_mcg": 12,
+        "pantothenic_mg": 0.13,
+        "biotin_mcg": 14.0,
+        "choline_mg": 15
+       }
       }
      ]
     }

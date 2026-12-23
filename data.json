@@ -17488,8 +17488,49 @@
   },
   "2026-12-23": {
    "type": "rest",
-   "notes": "Wed Dec 23 (SEQ 31343 HNL->LAX; AA 162 HNL 14:02 -> LAX 21:46 local, 10:55 LAX layover): Rest/light day (2,100 kcal target). Planned easy flat Zone 2 Honolulu walk (2-5 miles, ~40-90 min) + optional light mobility before afternoon flight; no gym today. No soreness/fatigue flags reported.",
-   "meals": []
+   "notes": "Wed Dec 23 (SEQ 31343 HNL->LAX; AA 162 HNL 14:02 -> LAX 21:46 local, 10:55 LAX layover): Rest/light day (2,100 kcal target). Planned easy flat Zone 2 Honolulu walk (2-5 miles, ~40-90 min) + optional light mobility before afternoon flight; no gym today. No soreness/fatigue flags reported. | Health Coach 07:16 HST: Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; rosuvastatin 20 mg taken Dec 22 night; budesonide neti pot used this morning.",
+   "meals": [
+    {
+     "time": "07:16",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      }
+     ]
+    }
+   ]
   }
  }
 }

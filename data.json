@@ -17485,6 +17485,11 @@
      ]
     }
    ]
+  },
+  "2026-12-23": {
+   "type": "rest",
+   "notes": "Wed Dec 23 (SEQ 31343 HNL->LAX; AA 162 HNL 14:02 -> LAX 21:46 local, 10:55 LAX layover): Rest/light day (2,100 kcal target). Planned easy flat Zone 2 Honolulu walk (2-5 miles, ~40-90 min) + optional light mobility before afternoon flight; no gym today. No soreness/fatigue flags reported.",
+   "meals": []
   }
  }
 }

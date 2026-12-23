@@ -17570,6 +17570,49 @@
        }
       }
      ]
+    },
+    {
+     "name": "Morning Coffee",
+     "time": "08:25",
+     "items": [
+      {
+       "food": "Small cappuccino (8 oz, whole milk, double espresso)",
+       "qty": "1 small (8 oz)",
+       "kcal": 110,
+       "protein": 6,
+       "carbs": 9,
+       "fat": 6,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 3.5,
+        "sugar_g": 9,
+        "sodium_mg": 80,
+        "potassium_mg": 290,
+        "calcium_mg": 220,
+        "iron_mg": 0.1,
+        "magnesium_mg": 25,
+        "zinc_mg": 0.7,
+        "phosphorus_mg": 175,
+        "selenium_mcg": 6.5,
+        "copper_mg": 0.04,
+        "manganese_mg": 0.02,
+        "vitD_mcg": 2.2,
+        "b12_mcg": 0.85,
+        "vita_mcg": 85,
+        "vite_mg": 0.1,
+        "vitk_mcg": 0.5,
+        "b1_mg": 0.08,
+        "b2_mg": 0.34,
+        "niacin_mg_ne": 0.5,
+        "b6_mg": 0.07,
+        "folate_mcg": 9,
+        "pantothenic_mg": 0.7,
+        "choline_mg": 27,
+        "cholesterol_mg": 20,
+        "caffeine_mg": 130
+       }
+      }
+     ]
     }
    ]
   }

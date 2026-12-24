@@ -17695,6 +17695,104 @@
        }
       }
      ]
+    },
+    {
+     "name": "In-Flight Snacks (HNL -> LAX)",
+     "time": "19:00",
+     "items": [
+      {
+       "food": "Think Jerky All-Natural Turkey Stick (Thanksgiving flavor, 0.5 oz)",
+       "qty": "1 stick (14 g)",
+       "kcal": 35,
+       "protein": 5,
+       "carbs": 2,
+       "fat": 1,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0,
+        "sugar_g": 1,
+        "cholesterol_mg": 15,
+        "sodium_mg": 190,
+        "potassium_mg": 95,
+        "iron_mg": 0.36,
+        "calcium_mg": 0,
+        "vitD_mcg": 0,
+        "selenium_mcg": 6,
+        "niacin_mg_ne": 1.8,
+        "b6_mg": 0.14,
+        "b12_mcg": 0.18,
+        "phosphorus_mg": 48,
+        "zinc_mg": 0.4,
+        "magnesium_mg": 6,
+        "choline_mg": 16
+       }
+      },
+      {
+       "food": "Ghirardelli mini chocolate square",
+       "qty": "1 mini",
+       "kcal": 30,
+       "protein": 0.3,
+       "carbs": 3.2,
+       "fat": 1.8,
+       "fiber": 0.2,
+       "nutrients": {
+        "satfat_g": 1.1,
+        "sugar_g": 2.8,
+        "sodium_mg": 5,
+        "calcium_mg": 6,
+        "iron_mg": 0.2,
+        "magnesium_mg": 4,
+        "potassium_mg": 20
+       }
+      },
+      {
+       "food": "Americano with 1 sugar packet and splash of milk",
+       "qty": "1 cup",
+       "kcal": 30,
+       "protein": 0.5,
+       "carbs": 5,
+       "fat": 0.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0.3,
+        "sugar_g": 4.8,
+        "sodium_mg": 10,
+        "caffeine_mg": 150,
+        "calcium_mg": 20,
+        "potassium_mg": 120,
+        "magnesium_mg": 8,
+        "niacin_mg_ne": 0.5
+       }
+      }
+     ]
+    },
+    {
+     "name": "Dinner Drink (Icon Studio 12 - LAX)",
+     "time": "22:17",
+     "items": [
+      {
+       "food": "IPA draft beer (~16 oz pint, ~6.5% ABV)",
+       "qty": "1 pint (16 oz)",
+       "kcal": 215,
+       "protein": 2,
+       "carbs": 18,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0,
+        "sodium_mg": 15,
+        "alcohol_g": 24,
+        "potassium_mg": 125,
+        "magnesium_mg": 25,
+        "phosphorus_mg": 65,
+        "folate_mcg": 25,
+        "b6_mg": 0.2,
+        "niacin_mg_ne": 2.2,
+        "b2_mg": 0.1,
+        "selenium_mcg": 3
+       }
+      }
+     ]
     }
    ]
   }

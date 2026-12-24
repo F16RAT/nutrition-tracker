@@ -17793,6 +17793,48 @@
        }
       }
      ]
+    },
+    {
+     "name": "Dinner (Icon Studio 12 - LAX)",
+     "time": "22:25",
+     "items": [
+      {
+       "food": "Asada Tacos (2 handmade corn tortillas, ~5 oz grilled flank steak, pico de gallo, green salsa, micro cilantro, lime)",
+       "qty": "2 tacos",
+       "kcal": 430,
+       "protein": 42,
+       "carbs": 29,
+       "fat": 16,
+       "fiber": 4.5,
+       "nutrients": {
+        "satfat_g": 5.5,
+        "sugar_g": 2.5,
+        "cholesterol_mg": 95,
+        "sodium_mg": 740,
+        "potassium_mg": 700,
+        "calcium_mg": 65,
+        "iron_mg": 4.1,
+        "magnesium_mg": 79,
+        "zinc_mg": 7.1,
+        "phosphorus_mg": 500,
+        "selenium_mcg": 40,
+        "copper_mg": 0.18,
+        "manganese_mg": 0.4,
+        "b12_mcg": 3.1,
+        "vitC_mg": 14,
+        "vita_mcg": 45,
+        "vite_mg": 0.6,
+        "vitk_mcg": 18,
+        "b1_mg": 0.14,
+        "b2_mg": 0.28,
+        "niacin_mg_ne": 9.8,
+        "b6_mg": 0.85,
+        "folate_mcg": 24,
+        "pantothenic_mg": 0.85,
+        "choline_mg": 118
+       }
+      }
+     ]
     }
    ]
   }

@@ -17835,13 +17835,73 @@
        }
       }
      ]
+    },
+    {
+     "name": "Supplements (afternoon)",
+     "time": "16:00",
+     "items": [
+      {
+       "food": "Sports Research D3 + K2 (1 softgel; 125 mcg/5,000 IU D3, 100 mcg K2 as MK-7)",
+       "kcal": 5,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0.5,
+       "fiber": 0,
+       "nutrients": {
+        "vitD_mcg": 125,
+        "vitk_mcg": 100,
+        "satfat_g": 0.4
+       }
+      }
+     ]
     }
    ]
   },
   "2026-12-24": {
    "type": "rest",
-   "meals": [],
-   "notes": "Rest / light walking day (AA 2239 deadhead LAX 09:41 PT -> PHX 12:15 MST; no EOS lift planned Dec 24-25 per Fitness Coach; lifting resumes Sat Dec 26)."
+   "meals": [
+    {
+     "time": "10:10",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Rest / light walking day (AA 2239 deadhead LAX 09:41 PT -> PHX 12:15 MST; no EOS lift planned Dec 24-25 per Fitness Coach; lifting resumes Sat Dec 26). | Health Coach 09:10 PT (10:10 MST): Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; mometasone nasal spray used this morning; rosuvastatin 20 mg missed Dec 23 night."
   }
  }
 }

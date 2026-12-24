@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-21T13:44:00-07:00",
+ "last_updated": "2026-12-24T12:31:01-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -12044,7 +12044,8 @@
       }
      ]
     }
-   ]
+   ],
+   "weight_lb": 188.6
   },
   "2026-12-10": {
    "day_type": "rest",
@@ -12956,7 +12957,8 @@
       }
      ]
     }
-   ]
+   ],
+   "weight_lb": 191.0
   },
   "2026-12-13": {
    "day_type": "rest",
@@ -13622,7 +13624,8 @@
       }
      ]
     }
-   ]
+   ],
+   "weight_lb": 190.4
   },
   "2026-12-15": {
    "day_type": "rest",
@@ -14239,7 +14242,8 @@
      ],
      "name": "Dessert"
     }
-   ]
+   ],
+   "weight_lb": 190.2
   },
   "2026-12-17": {
    "day_type": "rest",
@@ -15309,7 +15313,14 @@
       }
      ]
     }
-   ]
+   ],
+   "weight_lb": 188.8,
+   "tanita": {
+    "bf_pct": 29.0,
+    "visceral_rating": 14,
+    "muscle_lb": 127.4,
+    "water_pct": 48.7
+   }
   },
   "2026-12-20": {
    "day_type": "lifting",
@@ -16042,6 +16053,31 @@
        }
       }
      ]
+    }
+   ],
+   "weight_lb": 188.2,
+   "tanita": {
+    "bf_pct": 27.0,
+    "visceral_rating": 13,
+    "muscle_lb": 130.6,
+    "water_pct": 49.7
+   },
+   "workouts": [
+    {
+     "type": "strength",
+     "label": "EOS Lower Body (Squat Focus)",
+     "location": "EOS",
+     "durationMin": 52,
+     "activeCalories": 297,
+     "totalCalories": 394
+    },
+    {
+     "type": "walk",
+     "label": "Outdoor Walk",
+     "location": "Outdoor",
+     "durationMin": 20,
+     "distanceMi": 1.0,
+     "activeCalories": 100
     }
    ]
   },
@@ -16849,6 +16885,26 @@
       }
      ]
     }
+   ],
+   "weight_lb": 189.0,
+   "tanita": {
+    "bf_pct": 27.6,
+    "visceral_rating": 13,
+    "muscle_lb": 130.2,
+    "water_pct": 49.4
+   },
+   "zone2Minutes": 28,
+   "workouts": [
+    {
+     "type": "hiit",
+     "label": "HIIT A: Spin Bike + Zone 2",
+     "location": "EOS",
+     "durationMin": 49,
+     "activeCalories": 349,
+     "totalCalories": 441,
+     "zone2Min": 28,
+     "mobilityMin": 10
+    }
    ]
   },
   "2026-12-22": {
@@ -17484,6 +17540,62 @@
       }
      ]
     }
+   ],
+   "workouts": [
+    {
+     "type": "strength",
+     "label": "Day 2: Upper + Hinge + Core",
+     "location": "EOS",
+     "durationMin": 70,
+     "activeCalories": 414,
+     "totalCalories": 543,
+     "coreDone": true,
+     "lifts": [
+      {
+       "exercise": "Pull-ups",
+       "sets": [
+        {
+         "reps": 8,
+         "weight": 0
+        },
+        {
+         "reps": 8,
+         "weight": 0
+        }
+       ]
+      },
+      {
+       "exercise": "Deadlift",
+       "sets": [
+        {
+         "reps": 6,
+         "weight": 225
+        },
+        {
+         "reps": 6,
+         "weight": 225
+        },
+        {
+         "reps": 6,
+         "weight": 225
+        }
+       ]
+      },
+      {
+       "exercise": "DB Bench Press",
+       "sets": [],
+       "notes": "65 lb DBs"
+      },
+      {
+       "exercise": "Lat Pulldown",
+       "sets": []
+      },
+      {
+       "exercise": "Seated Cable Row",
+       "sets": []
+      }
+     ]
+    }
    ]
   },
   "2026-12-23": {
@@ -17855,6 +17967,21 @@
       }
      ]
     }
+   ],
+   "workouts": [
+    {
+     "type": "walk",
+     "label": "Honolulu Outdoor Walk",
+     "location": "Outdoor",
+     "durationMin": 121,
+     "distanceMi": 3.85,
+     "activeCalories": 349,
+     "totalCalories": 572,
+     "avgHr": 90,
+     "maxHr": 104,
+     "zone2Min": 0,
+     "notes": "Zone 1 easy walk"
+    }
    ]
   },
   "2026-12-24": {
@@ -17903,5 +18030,56 @@
    ],
    "notes": "Rest / light walking day (AA 2239 deadhead LAX 09:41 PT -> PHX 12:15 MST; no EOS lift planned Dec 24-25 per Fitness Coach; lifting resumes Sat Dec 26). | Health Coach 09:10 PT (10:10 MST): Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; mometasone nasal spray used this morning; rosuvastatin 20 mg missed Dec 23 night."
   }
+ },
+ "program": {
+  "phase": "fat_loss",
+  "goals": {
+   "dexa_bf_pct": [
+    18,
+    20
+   ],
+   "visceral_cm2_max": 100,
+   "waist_in_max": 35.5,
+   "target_weight_lb": [
+    175,
+    185
+   ],
+   "weekly_loss_lb": [
+    0.5,
+    1.0
+   ],
+   "maintenance_band_lb": 2.5
+  },
+  "activity_targets": {
+   "weeklyLiftsTarget": 3,
+   "weeklyHiitTarget": 2,
+   "weeklyZone2MinTarget": 150,
+   "dailyStepsTarget": [
+    8000,
+    10000
+   ]
+  },
+  "scans": [
+   {
+    "date": "2026-05-29",
+    "source": "Evolt",
+    "weight_lb": 194.9,
+    "bf_pct": 27.7,
+    "visceral_cm2": 153,
+    "visceral_rating": 14,
+    "waist_in": 39.1,
+    "notes": "Baseline Evolt 360 scan"
+   },
+   {
+    "date": "2026-12-21",
+    "source": "Tanita",
+    "weight_lb": 189.0,
+    "bf_pct": 27.6,
+    "lean_lb": 130.2,
+    "visceral_rating": 13,
+    "water_pct": 49.4,
+    "notes": "Home Tanita BC-533 morning weigh-in"
+   }
+  ]
  }
 }

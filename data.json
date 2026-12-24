@@ -17985,7 +17985,6 @@
    ]
   },
   "2026-12-24": {
-   "type": "rest",
    "meals": [
     {
      "time": "10:10",
@@ -18026,9 +18025,42 @@
        }
       }
      ]
+    },
+    {
+     "name": "Afternoon Snack",
+     "time": "13:55",
+     "items": [
+      {
+       "food": "Christmas cookies (2 medium sugar/butter cookies, estimated)",
+       "qty": "2 cookies",
+       "kcal": 240,
+       "protein": 2.5,
+       "carbs": 34,
+       "fat": 10.5,
+       "fiber": 0.8,
+       "nutrients": {
+        "satfat_g": 5.5,
+        "sugar_g": 18,
+        "cholesterol_mg": 30,
+        "sodium_mg": 160,
+        "calcium_mg": 18,
+        "iron_mg": 1.1,
+        "potassium_mg": 45,
+        "magnesium_mg": 8,
+        "phosphorus_mg": 35,
+        "vita_mcg": 75,
+        "folate_mcg": 32,
+        "b1_mg": 0.14,
+        "b2_mg": 0.11,
+        "niacin_mg_ne": 1.0,
+        "selenium_mcg": 7
+       }
+      }
+     ]
     }
    ],
-   "notes": "Rest / light walking day (AA 2239 deadhead LAX 09:41 PT -> PHX 12:15 MST; no EOS lift planned Dec 24-25 per Fitness Coach; lifting resumes Sat Dec 26). | Health Coach 09:10 PT (10:10 MST): Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; mometasone nasal spray used this morning; rosuvastatin 20 mg missed Dec 23 night."
+   "notes": "Rest / light walking day (AA 2239 deadhead LAX 09:41 PT -> PHX 12:15 MST; no EOS lift planned Dec 24-25 per Fitness Coach; lifting resumes Sat Dec 26). | Health Coach 09:10 PT (10:10 MST): Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; mometasone nasal spray used this morning; rosuvastatin 20 mg missed Dec 23 night.",
+   "day_type": "rest"
   }
  },
  "program": {

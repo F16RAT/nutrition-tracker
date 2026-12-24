@@ -18027,6 +18027,91 @@
      ]
     },
     {
+     "name": "Lunch (Chick-fil-A)",
+     "time": "12:32",
+     "items": [
+      {
+       "food": "Chick-fil-A 12-count Grilled Nuggets (no sauce)",
+       "qty": "12 nuggets",
+       "kcal": 200,
+       "protein": 38,
+       "carbs": 2,
+       "fat": 4.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 1,
+        "sugar_g": 1,
+        "cholesterol_mg": 130,
+        "sodium_mg": 660,
+        "potassium_mg": 420,
+        "calcium_mg": 20,
+        "iron_mg": 1.1,
+        "magnesium_mg": 44,
+        "zinc_mg": 1.4,
+        "phosphorus_mg": 340,
+        "selenium_mcg": 42,
+        "copper_mg": 0.08,
+        "manganese_mg": 0.03,
+        "b12_mcg": 0.5,
+        "b1_mg": 0.12,
+        "b2_mg": 0.22,
+        "niacin_mg_ne": 18,
+        "b6_mg": 0.95,
+        "folate_mcg": 6,
+        "pantothenic_mg": 1.5,
+        "choline_mg": 130
+       }
+      },
+      {
+       "food": "Chick-fil-A Kale Crunch Side",
+       "qty": "1 side",
+       "kcal": 170,
+       "protein": 4,
+       "carbs": 13,
+       "fat": 12,
+       "fiber": 4,
+       "nutrients": {
+        "satfat_g": 1.5,
+        "sugar_g": 7,
+        "sodium_mg": 150,
+        "potassium_mg": 230,
+        "calcium_mg": 85,
+        "iron_mg": 1.1,
+        "magnesium_mg": 38,
+        "zinc_mg": 0.5,
+        "phosphorus_mg": 70,
+        "manganese_mg": 0.45,
+        "vitC_mg": 28,
+        "vita_mcg": 160,
+        "vite_mg": 3.2,
+        "vitk_mcg": 140,
+        "folate_mcg": 45
+       }
+      },
+      {
+       "food": "Chick-fil-A Medium Fruit Cup",
+       "qty": "1 medium",
+       "kcal": 70,
+       "protein": 1,
+       "carbs": 18,
+       "fat": 0,
+       "fiber": 2,
+       "nutrients": {
+        "satfat_g": 0,
+        "sugar_g": 14,
+        "sodium_mg": 0,
+        "potassium_mg": 180,
+        "calcium_mg": 22,
+        "iron_mg": 0.3,
+        "magnesium_mg": 12,
+        "vitC_mg": 38,
+        "vita_mcg": 18,
+        "folate_mcg": 20
+       }
+      }
+     ]
+    },
+    {
      "name": "Afternoon Snack",
      "time": "13:55",
      "items": [
@@ -18054,6 +18139,103 @@
         "b2_mg": 0.11,
         "niacin_mg_ne": 1.0,
         "selenium_mcg": 7
+       }
+      }
+     ]
+    },
+    {
+     "name": "Afternoon Yogurt + Whey Bowl",
+     "time": "14:25",
+     "items": [
+      {
+       "food": "Fage 5% Greek Yogurt (~3/4 cup / 170 g)",
+       "qty": "3/4 cup (170 g)",
+       "kcal": 160,
+       "protein": 15,
+       "carbs": 5,
+       "fat": 8.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 5.5,
+        "sugar_g": 5,
+        "cholesterol_mg": 25,
+        "sodium_mg": 55,
+        "calcium_mg": 180,
+        "potassium_mg": 240,
+        "phosphorus_mg": 230,
+        "magnesium_mg": 18,
+        "zinc_mg": 1.0,
+        "selenium_mcg": 16,
+        "b12_mcg": 1.2,
+        "b2_mg": 0.45,
+        "vita_mcg": 70,
+        "choline_mg": 26
+       }
+      },
+      {
+       "food": "ON Gold Standard Whey Protein (2/3 scoop)",
+       "qty": "2/3 scoop",
+       "kcal": 80,
+       "protein": 16,
+       "carbs": 2,
+       "fat": 1,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0.3,
+        "sugar_g": 0.7,
+        "cholesterol_mg": 23,
+        "sodium_mg": 67,
+        "calcium_mg": 87,
+        "potassium_mg": 107,
+        "iron_mg": 0.3,
+        "phosphorus_mg": 80
+       }
+      },
+      {
+       "food": "Banana (1/2 medium) + blueberries (~1/4 cup) + raspberries (~1/4 cup)",
+       "qty": "1/2 banana + 1/2 cup berries",
+       "kcal": 90,
+       "protein": 1.2,
+       "carbs": 22.5,
+       "fat": 0.5,
+       "fiber": 4.4,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sugar_g": 12,
+        "sodium_mg": 1,
+        "potassium_mg": 286,
+        "calcium_mg": 14,
+        "iron_mg": 0.4,
+        "magnesium_mg": 25,
+        "manganese_mg": 0.49,
+        "vitC_mg": 17,
+        "vitk_mcg": 10,
+        "b6_mg": 0.24,
+        "folate_mcg": 21
+       }
+      },
+      {
+       "food": "NOW Real Food Raw Unsalted Pumpkin Seeds (~1 tbsp) + Organic Flax Seeds (~1 tbsp)",
+       "qty": "2 tbsp total",
+       "kcal": 112,
+       "protein": 4.9,
+       "carbs": 4.4,
+       "fat": 9.2,
+       "fiber": 3.4,
+       "nutrients": {
+        "satfat_g": 1.2,
+        "sugar_g": 0.3,
+        "sodium_mg": 5,
+        "omega3_g": 2.3,
+        "magnesium_mg": 95,
+        "phosphorus_mg": 185,
+        "potassium_mg": 162,
+        "calcium_mg": 31,
+        "iron_mg": 1.5,
+        "zinc_mg": 1.2,
+        "copper_mg": 0.25,
+        "manganese_mg": 0.7,
+        "b1_mg": 0.19
        }
       }
      ]

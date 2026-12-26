@@ -18609,9 +18609,49 @@
        }
       }
      ]
+    },
+    {
+     "time": "08:15",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      }
+     ]
     }
    ],
-   "notes": "Hard day (Day 3: Legs Power + Golf Speed at EOS, ~60-90 min per Fitness Coach; 2,450 kcal target)."
+   "notes": "Hard day (Day 3: Legs Power + Golf Speed at EOS, ~60-90 min per Fitness Coach; 2,450 kcal target). | Health Coach 08:15 MST: Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; mometasone AM; rosuvastatin 20 mg taken Dec 25 night. | Completed EOS Day 3 (Legs Power + Golf Speed + Core): 1:07:49, 400 active / 525 total kcal, avg HR 112 (73-151)."
   }
  },
  "program": {

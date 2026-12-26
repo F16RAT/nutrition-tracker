@@ -18799,6 +18799,38 @@
        }
       }
      ]
+    },
+    {
+     "name": "Afternoon Snack",
+     "time": "14:02",
+     "items": [
+      {
+       "food": "Monkey bread (cinnamon-sugar & butter pull-apart, ~1/4 plate / 4-5 pieces)",
+       "qty": "1/4 plate (~4-5 pieces)",
+       "kcal": 335,
+       "protein": 4.5,
+       "carbs": 50,
+       "fat": 13,
+       "fiber": 1.2,
+       "nutrients": {
+        "satfat_g": 6.5,
+        "sugar_g": 26,
+        "cholesterol_mg": 25,
+        "sodium_mg": 340,
+        "calcium_mg": 55,
+        "iron_mg": 1.7,
+        "potassium_mg": 95,
+        "magnesium_mg": 14,
+        "phosphorus_mg": 115,
+        "vita_mcg": 85,
+        "folate_mcg": 50,
+        "b1_mg": 0.2,
+        "b2_mg": 0.16,
+        "niacin_mg_ne": 1.6,
+        "selenium_mcg": 10
+       }
+      }
+     ]
     }
    ],
    "notes": "Hard day (Day 3: Legs Power + Golf Speed at EOS, ~60-90 min per Fitness Coach; 2,450 kcal target). | Health Coach 08:15 MST: Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; mometasone AM; rosuvastatin 20 mg taken Dec 25 night. | Completed EOS Day 3 (Legs Power + Golf Speed + Core): 1:07:49, 400 active / 525 total kcal, avg HR 112 (73-151).",

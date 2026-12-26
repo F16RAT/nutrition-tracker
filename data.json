@@ -18331,7 +18331,7 @@
      ]
     },
     {
-     "name": "Christmas Brunch + AG1 (estimate)",
+     "name": "First Meal: Greek Yogurt + Whey + AG1",
      "time": "11:00",
      "items": [
       {
@@ -18377,38 +18377,47 @@
        }
       },
       {
-       "food": "Christmas brunch estimate (eggs, fruit/berries, sourdough toast or pastry)",
-       "qty": "1 meal (est)",
-       "kcal": 450,
-       "protein": 20,
-       "carbs": 45,
-       "fat": 20,
-       "fiber": 5,
+       "food": "Fage 5% Greek Yogurt (~3/4 cup / 170 g)",
+       "qty": "3/4 cup (170 g)",
+       "kcal": 160,
+       "protein": 15,
+       "carbs": 5,
+       "fat": 8.5,
+       "fiber": 0,
        "nutrients": {
-        "satfat_g": 7,
-        "sugar_g": 14,
-        "cholesterol_mg": 380,
-        "sodium_mg": 450,
-        "potassium_mg": 380,
-        "calcium_mg": 110,
-        "iron_mg": 2.8,
-        "magnesium_mg": 45,
-        "zinc_mg": 1.8,
-        "phosphorus_mg": 260,
-        "selenium_mcg": 36,
-        "vitD_mcg": 2.0,
-        "b12_mcg": 1.1,
-        "vitC_mg": 20,
-        "vita_mcg": 180,
-        "vite_mg": 1.6,
-        "vitk_mcg": 12,
-        "b1_mg": 0.25,
-        "b2_mg": 0.55,
-        "niacin_mg_ne": 2.4,
-        "b6_mg": 0.22,
-        "folate_mcg": 85,
-        "pantothenic_mg": 1.6,
-        "choline_mg": 295
+        "satfat_g": 5.5,
+        "sugar_g": 5,
+        "cholesterol_mg": 25,
+        "sodium_mg": 55,
+        "calcium_mg": 180,
+        "potassium_mg": 240,
+        "phosphorus_mg": 230,
+        "magnesium_mg": 18,
+        "zinc_mg": 1.0,
+        "selenium_mcg": 16,
+        "b12_mcg": 1.2,
+        "b2_mg": 0.45,
+        "vita_mcg": 70,
+        "choline_mg": 26
+       }
+      },
+      {
+       "food": "ON Gold Standard Whey Protein (3/4 scoop)",
+       "qty": "3/4 scoop",
+       "kcal": 90,
+       "protein": 18,
+       "carbs": 2.3,
+       "fat": 1.1,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0.4,
+        "sugar_g": 0.8,
+        "cholesterol_mg": 26,
+        "sodium_mg": 75,
+        "calcium_mg": 98,
+        "potassium_mg": 120,
+        "iron_mg": 0.3,
+        "phosphorus_mg": 90
        }
       }
      ]

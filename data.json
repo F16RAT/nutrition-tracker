@@ -18548,7 +18548,7 @@
    "estimate": true
   },
   "2026-12-26": {
-   "day_type": "lifting",
+   "day_type": "hard",
    "meals": [
     {
      "name": "Pre-workout",
@@ -18611,7 +18611,7 @@
      ]
     }
    ],
-   "notes": "Lifting day (EOS return after holiday/travel rest days; 2,350 kcal target)."
+   "notes": "Hard day (Day 3: Legs Power + Golf Speed at EOS, ~60-90 min per Fitness Coach; 2,450 kcal target)."
   }
  },
  "program": {

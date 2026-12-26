@@ -18277,8 +18277,266 @@
   },
   "2026-12-25": {
    "day_type": "rest",
-   "meals": [],
-   "notes": "Christmas. Planned as rest / light walking day per Fitness Coach Dec 23 note; lifting resumes Sat Dec 26. Morning confirmation requested Dec 25."
+   "meals": [
+    {
+     "time": "08:28",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "NutraBio Creatine Monohydrate (5 g)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "creatine_g": 5,
+        "satfat_g": 0
+       }
+      }
+     ]
+    },
+    {
+     "name": "Christmas Brunch + AG1 (estimate)",
+     "time": "11:00",
+     "items": [
+      {
+       "food": "AG1 (1 level scoop, 13 g)",
+       "kcal": 40,
+       "protein": 2,
+       "carbs": 6,
+       "fat": 1,
+       "fiber": 2,
+       "nutrients": {
+        "vita_mcg": 550,
+        "vitC_mg": 500,
+        "vite_mg": 20,
+        "b12_mcg": 400,
+        "b6_mg": 5,
+        "folate_mcg": 680,
+        "choline_mg": 25,
+        "calcium_mg": 120,
+        "iron_mg": 1,
+        "magnesium_mg": 30,
+        "zinc_mg": 20,
+        "selenium_mcg": 22,
+        "manganese_mg": 0.4,
+        "sodium_mg": 40,
+        "potassium_mg": 250,
+        "vitk_mcg": 90,
+        "sugar_g": 0.5,
+        "b1_mg": 3,
+        "b2_mg": 2,
+        "niacin_mg_ne": 16,
+        "biotin_mcg": 330,
+        "pantothenic_mg": 4,
+        "phosphorus_mg": 130,
+        "copper_mg": 0.2,
+        "chromium_mcg": 25,
+        "molybdenum_mcg": 45,
+        "coq10_mg": 60,
+        "benfotiamine_mg": 25,
+        "myo_inositol_mg": 100,
+        "boron_mcg": 500,
+        "ala_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Christmas brunch estimate (eggs, fruit/berries, sourdough toast or pastry)",
+       "qty": "1 meal (est)",
+       "kcal": 450,
+       "protein": 20,
+       "carbs": 45,
+       "fat": 20,
+       "fiber": 5,
+       "nutrients": {
+        "satfat_g": 7,
+        "sugar_g": 14,
+        "cholesterol_mg": 380,
+        "sodium_mg": 450,
+        "potassium_mg": 380,
+        "calcium_mg": 110,
+        "iron_mg": 2.8,
+        "magnesium_mg": 45,
+        "zinc_mg": 1.8,
+        "phosphorus_mg": 260,
+        "selenium_mcg": 36,
+        "vitD_mcg": 2.0,
+        "b12_mcg": 1.1,
+        "vitC_mg": 20,
+        "vita_mcg": 180,
+        "vite_mg": 1.6,
+        "vitk_mcg": 12,
+        "b1_mg": 0.25,
+        "b2_mg": 0.55,
+        "niacin_mg_ne": 2.4,
+        "b6_mg": 0.22,
+        "folate_mcg": 85,
+        "pantothenic_mg": 1.6,
+        "choline_mg": 295
+       }
+      }
+     ]
+    },
+    {
+     "name": "Christmas Dinner - Prime Rib & Sides (estimate)",
+     "time": "17:30",
+     "items": [
+      {
+       "food": "Prime rib roast (~10 oz cooked, moderately marbled, estimate)",
+       "qty": "10 oz (est)",
+       "kcal": 780,
+       "protein": 68,
+       "carbs": 0,
+       "fat": 55,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 22,
+        "cholesterol_mg": 230,
+        "sodium_mg": 620,
+        "potassium_mg": 860,
+        "calcium_mg": 32,
+        "iron_mg": 6.8,
+        "magnesium_mg": 62,
+        "zinc_mg": 16.5,
+        "phosphorus_mg": 540,
+        "selenium_mcg": 78,
+        "copper_mg": 0.28,
+        "b12_mcg": 7.2,
+        "b1_mg": 0.16,
+        "b2_mg": 0.54,
+        "niacin_mg_ne": 13.5,
+        "b6_mg": 0.95,
+        "folate_mcg": 18,
+        "pantothenic_mg": 1.4,
+        "choline_mg": 220
+       }
+      },
+      {
+       "food": "Christmas dinner sides estimate (potatoes, roasted vegetables/salad, dinner roll with butter, au jus)",
+       "qty": "1 plate (est)",
+       "kcal": 580,
+       "protein": 12,
+       "carbs": 76,
+       "fat": 25,
+       "fiber": 8,
+       "nutrients": {
+        "satfat_g": 11,
+        "sugar_g": 10,
+        "cholesterol_mg": 45,
+        "sodium_mg": 850,
+        "potassium_mg": 980,
+        "calcium_mg": 140,
+        "iron_mg": 3.4,
+        "magnesium_mg": 78,
+        "zinc_mg": 1.6,
+        "phosphorus_mg": 210,
+        "vitC_mg": 36,
+        "vita_mcg": 260,
+        "vite_mg": 2.4,
+        "vitk_mcg": 65,
+        "b1_mg": 0.34,
+        "b2_mg": 0.26,
+        "niacin_mg_ne": 4.2,
+        "b6_mg": 0.58,
+        "folate_mcg": 95
+       }
+      },
+      {
+       "food": "Red wine (2 x 5 oz glasses)",
+       "qty": "2 glasses (10 oz)",
+       "kcal": 250,
+       "protein": 0.2,
+       "carbs": 7.6,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0,
+        "sugar_g": 1.8,
+        "sodium_mg": 12,
+        "alcohol_g": 30,
+        "potassium_mg": 375,
+        "magnesium_mg": 35,
+        "iron_mg": 1.4,
+        "manganese_mg": 0.4,
+        "phosphorus_mg": 68,
+        "calcium_mg": 24,
+        "b6_mg": 0.17,
+        "niacin_mg_ne": 0.66
+       }
+      }
+     ]
+    },
+    {
+     "name": "Christmas Cookies (estimate)",
+     "time": "19:30",
+     "items": [
+      {
+       "food": "Assorted Christmas cookies (~3-4 cookies, estimate)",
+       "qty": "3-4 cookies (est)",
+       "kcal": 420,
+       "protein": 4.5,
+       "carbs": 58,
+       "fat": 19,
+       "fiber": 1.5,
+       "nutrients": {
+        "satfat_g": 10,
+        "sugar_g": 32,
+        "cholesterol_mg": 50,
+        "sodium_mg": 280,
+        "calcium_mg": 30,
+        "iron_mg": 1.9,
+        "potassium_mg": 80,
+        "magnesium_mg": 14,
+        "phosphorus_mg": 60,
+        "vita_mcg": 130,
+        "folate_mcg": 55,
+        "b1_mg": 0.24,
+        "b2_mg": 0.19,
+        "niacin_mg_ne": 1.7,
+        "selenium_mcg": 12
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Christmas Day (estimate: prime rib, sides, cookies, 2 glasses wine; flagged estimate=true). Confirmed via Health Coach: Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg, NutraBio creatine 5 g, AG1 Next Gen (31 label nutrients); mometasone used AM; rosuvastatin 20 mg taken Dec 24 night.",
+   "estimate": true
   }
  },
  "program": {

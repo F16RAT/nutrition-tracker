@@ -18757,9 +18757,58 @@
        }
       }
      ]
+    },
+    {
+     "name": "Lunch",
+     "time": "12:48",
+     "items": [
+      {
+       "food": "Chorizo & Egg Burrito (10\" flour tortilla, ~3 oz cooked Mexican chorizo, 2 scrambled eggs, salsa & Cholula)",
+       "qty": "1 burrito",
+       "kcal": 649,
+       "protein": 34.5,
+       "carbs": 38.2,
+       "fat": 38.5,
+       "fiber": 2.6,
+       "nutrients": {
+        "satfat_g": 13.6,
+        "sugar_g": 2.5,
+        "cholesterol_mg": 437,
+        "sodium_mg": 1522,
+        "potassium_mg": 498,
+        "calcium_mg": 145,
+        "iron_mg": 5.35,
+        "magnesium_mg": 40,
+        "zinc_mg": 3.8,
+        "phosphorus_mg": 410,
+        "selenium_mcg": 58,
+        "copper_mg": 0.16,
+        "vitD_mcg": 2.0,
+        "b12_mcg": 2.3,
+        "vitC_mg": 4,
+        "vita_mcg": 175,
+        "vite_mg": 1.2,
+        "b1_mg": 0.78,
+        "b2_mg": 0.75,
+        "niacin_mg_ne": 6.6,
+        "b6_mg": 0.42,
+        "folate_mcg": 115,
+        "biotin_mcg": 20,
+        "pantothenic_mg": 1.9,
+        "choline_mg": 340
+       }
+      }
+     ]
     }
    ],
-   "notes": "Hard day (Day 3: Legs Power + Golf Speed at EOS, ~60-90 min per Fitness Coach; 2,450 kcal target). | Health Coach 08:15 MST: Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; mometasone AM; rosuvastatin 20 mg taken Dec 25 night. | Completed EOS Day 3 (Legs Power + Golf Speed + Core): 1:07:49, 400 active / 525 total kcal, avg HR 112 (73-151)."
+   "notes": "Hard day (Day 3: Legs Power + Golf Speed at EOS, ~60-90 min per Fitness Coach; 2,450 kcal target). | Health Coach 08:15 MST: Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; mometasone AM; rosuvastatin 20 mg taken Dec 25 night. | Completed EOS Day 3 (Legs Power + Golf Speed + Core): 1:07:49, 400 active / 525 total kcal, avg HR 112 (73-151).",
+   "weight_lb": 190.0,
+   "tanita": {
+    "bf_pct": 25.6,
+    "visceral_rating": 12,
+    "muscle_lb": 134.0,
+    "water_pct": 50.6
+   }
   }
  },
  "program": {

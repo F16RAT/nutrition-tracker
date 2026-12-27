@@ -18998,7 +18998,49 @@
   },
   "2026-12-27": {
    "day_type": "rest",
-   "meals": [],
+   "meals": [
+    {
+     "time": "08:24",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      }
+     ],
+     "note": "Reported via Health Coach morning check (8:24 AM MST). Also took mometasone nasal spray; Rosuvastatin 20 mg taken Dec 26 night."
+    }
+   ],
    "notes": "Rest day (firm per Fitness Coach; optional 15-20 min easy flat walk or light stretch; 2,100 kcal target)."
   }
  },

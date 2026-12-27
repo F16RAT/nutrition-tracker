@@ -19247,6 +19247,33 @@
        }
       }
      ]
+    },
+    {
+     "time": "16:53",
+     "name": "Pre-dinner protein shake",
+     "note": "1 scoop ON Extreme Milk Chocolate whey in water before Aunt Stacy's family dinner.",
+     "items": [
+      {
+       "food": "ON Gold Standard 100% Whey Protein - Extreme Milk Chocolate (1 scoop, in water)",
+       "qty": "1 scoop (32 g)",
+       "kcal": 120,
+       "protein": 24,
+       "carbs": 3,
+       "fat": 1.5,
+       "fiber": 1,
+       "nutrients": {
+        "satfat_g": 1,
+        "sugar_g": 1,
+        "cholesterol_mg": 35,
+        "sodium_mg": 150,
+        "calcium_mg": 130,
+        "potassium_mg": 220,
+        "iron_mg": 0.7,
+        "phosphorus_mg": 120,
+        "magnesium_mg": 25
+       }
+      }
+     ]
     }
    ],
    "notes": "Rest day (firm per Fitness Coach; optional 15-20 min easy flat walk or light stretch; 2,100 kcal target)."

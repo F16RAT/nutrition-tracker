@@ -19142,6 +19142,79 @@
        }
       }
      ]
+    },
+    {
+     "time": "15:00",
+     "name": "Movie Snacks \u2014 Harkins Theatres",
+     "note": "Reported via voice call at 4:37 PM MST. ~1/3 bag Harkins popcorn with butter (based on Harkins 85 oz bag + butter topping), full 3.1 oz theater box Sno-Caps, unsweetened black iced tea.",
+     "items": [
+      {
+       "food": "Harkins popcorn with butter (~1/3 of 85 oz bag)",
+       "kcal": 275,
+       "protein": 2.0,
+       "carbs": 13.5,
+       "fat": 24.0,
+       "fiber": 2.3,
+       "nutrients": {
+        "satfat_g": 3.7,
+        "sugar_g": 0.0,
+        "sodium_mg": 270,
+        "cholesterol_mg": 0,
+        "calcium_mg": 3,
+        "iron_mg": 0.9,
+        "magnesium_mg": 35,
+        "phosphorus_mg": 95,
+        "potassium_mg": 90,
+        "zinc_mg": 0.8,
+        "manganese_mg": 0.3,
+        "selenium_mcg": 2.5,
+        "vit_e_mg": 2.0,
+        "niacin_mg": 0.6,
+        "vit_b6_mg": 0.05,
+        "folate_mcg": 8
+       }
+      },
+      {
+       "food": "Sno-Caps semi-sweet chocolate nonpareils (1 theater box, 3.1 oz)",
+       "kcal": 430,
+       "protein": 3.0,
+       "carbs": 65.0,
+       "fat": 18.0,
+       "fiber": 4.0,
+       "nutrients": {
+        "satfat_g": 11.0,
+        "sugar_g": 53.0,
+        "sodium_mg": 15,
+        "cholesterol_mg": 10,
+        "calcium_mg": 20,
+        "iron_mg": 0.8,
+        "magnesium_mg": 45,
+        "phosphorus_mg": 65,
+        "potassium_mg": 230,
+        "zinc_mg": 0.6,
+        "copper_mg": 0.25,
+        "manganese_mg": 0.35
+       }
+      },
+      {
+       "food": "Unsweetened black iced tea (~24 oz, Harkins)",
+       "kcal": 0,
+       "protein": 0.0,
+       "carbs": 0.0,
+       "fat": 0.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sugar_g": 0.0,
+        "sodium_mg": 10,
+        "caffeine_mg": 50,
+        "magnesium_mg": 6,
+        "potassium_mg": 85,
+        "manganese_mg": 0.5,
+        "folate_mcg": 10
+       }
+      }
+     ]
     }
    ],
    "notes": "Rest day (firm per Fitness Coach; optional 15-20 min easy flat walk or light stretch; 2,100 kcal target)."

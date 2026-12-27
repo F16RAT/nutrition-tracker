@@ -18875,6 +18875,116 @@
        }
       }
      ]
+    },
+    {
+     "name": "Dinner (The Corral at White Tank Ranch)",
+     "time": "18:02",
+     "items": [
+      {
+       "food": "Smoked pulled pork (~6 oz cooked)",
+       "qty": "6 oz",
+       "kcal": 390,
+       "protein": 44,
+       "carbs": 1,
+       "fat": 23,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 8.0,
+        "cholesterol_mg": 135,
+        "sodium_mg": 580,
+        "potassium_mg": 570,
+        "calcium_mg": 26,
+        "iron_mg": 2.2,
+        "magnesium_mg": 36,
+        "zinc_mg": 5.4,
+        "phosphorus_mg": 360,
+        "selenium_mcg": 65,
+        "b12_mcg": 1.4,
+        "b1_mg": 0.95,
+        "b2_mg": 0.5,
+        "niacin_mg_ne": 11.5,
+        "b6_mg": 0.72,
+        "pantothenic_mg": 1.2,
+        "choline_mg": 140
+       }
+      },
+      {
+       "food": "2 small brioche slider buns",
+       "qty": "2 slider buns (~68 g)",
+       "kcal": 200,
+       "protein": 6,
+       "carbs": 35,
+       "fat": 4,
+       "fiber": 1.5,
+       "nutrients": {
+        "satfat_g": 1.5,
+        "sugar_g": 6,
+        "sodium_mg": 310,
+        "iron_mg": 2.0,
+        "calcium_mg": 60,
+        "folate_mcg": 70,
+        "b1_mg": 0.28,
+        "b2_mg": 0.2,
+        "niacin_mg_ne": 2.5
+       }
+      },
+      {
+       "food": "Creamy coleslaw (~3/4 cup)",
+       "qty": "3/4 cup (120 g)",
+       "kcal": 180,
+       "protein": 1.5,
+       "carbs": 14,
+       "fat": 13.5,
+       "fiber": 2.5,
+       "nutrients": {
+        "satfat_g": 2.2,
+        "sugar_g": 9,
+        "sodium_mg": 290,
+        "vitC_mg": 34,
+        "vitk_mcg": 68,
+        "vita_mcg": 65,
+        "potassium_mg": 190,
+        "calcium_mg": 42,
+        "folate_mcg": 35
+       }
+      },
+      {
+       "food": "BBQ sauce (~2 tbsp), dill pickles, and pickled red onions",
+       "qty": "2 tbsp sauce + pickles/onions",
+       "kcal": 65,
+       "protein": 0.3,
+       "carbs": 15,
+       "fat": 0,
+       "fiber": 0.6,
+       "nutrients": {
+        "satfat_g": 0,
+        "sugar_g": 12,
+        "sodium_mg": 520,
+        "potassium_mg": 85,
+        "vitC_mg": 2
+       }
+      },
+      {
+       "food": "Draft craft beer (16 oz pint)",
+       "qty": "1 pint (16 oz)",
+       "kcal": 195,
+       "protein": 1.8,
+       "carbs": 16,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0,
+        "sodium_mg": 15,
+        "alcohol_g": 20,
+        "potassium_mg": 120,
+        "magnesium_mg": 24,
+        "phosphorus_mg": 62,
+        "folate_mcg": 24,
+        "b6_mg": 0.19,
+        "niacin_mg_ne": 2.1
+       }
+      }
+     ]
     }
    ],
    "notes": "Hard day (Day 3: Legs Power + Golf Speed at EOS, ~60-90 min per Fitness Coach; 2,450 kcal target). | Health Coach 08:15 MST: Mg glycinate 1 cap, NR Pro Complete 3 caps, Allegra 180 mg; mometasone AM; rosuvastatin 20 mg taken Dec 25 night. | Completed EOS Day 3 (Legs Power + Golf Speed + Core): 1:07:49, 400 active / 525 total kcal, avg HR 112 (73-151).",

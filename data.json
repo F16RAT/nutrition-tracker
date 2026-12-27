@@ -19215,6 +19215,38 @@
        }
       }
      ]
+    },
+    {
+     "time": "16:50",
+     "name": "Supplements (afternoon)",
+     "note": "Reported via Health Coach check (Dec 27, 2026): NutraBio creatine 5 g and Sports Research D3 + K2 1 softgel.",
+     "items": [
+      {
+       "food": "NutraBio Creatine Monohydrate (5 g)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "creatine_g": 5,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Sports Research D3 + K2 (1 softgel; 125 mcg/5,000 IU D3, 100 mcg K2 as MK-7)",
+       "kcal": 5,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0.5,
+       "fiber": 0,
+       "nutrients": {
+        "vitD_mcg": 125,
+        "vitk_mcg": 100,
+        "satfat_g": 0.4
+       }
+      }
+     ]
     }
    ],
    "notes": "Rest day (firm per Fitness Coach; optional 15-20 min easy flat walk or light stretch; 2,100 kcal target)."

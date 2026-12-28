@@ -19577,6 +19577,149 @@
       }
      ],
      "note": "Reported via voice call: 1 scoop ON Extreme Milk Chocolate whey in water + 1 medium banana before gym."
+    },
+    {
+     "time": "11:13",
+     "name": "Post-workout breakfast \u2014 Greek yogurt bowl",
+     "note": "Photo logged: ~3/4 cup Fage 5% Greek yogurt + 2/3 scoop ON whey + ~1.5 tbsp pepitas + ~1 tbsp whole flaxseeds + ~1.5-2 tsp honey drizzle + small clamshell of berries (3 strawberries, 3 blueberries, 1 raspberry).",
+     "items": [
+      {
+       "food": "Fage Total 5% Greek yogurt (~3/4 cup / 170 g)",
+       "kcal": 160,
+       "protein": 15.0,
+       "carbs": 5.0,
+       "fat": 8.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 5.8,
+        "sugar_g": 5.0,
+        "sodium_mg": 60,
+        "cholesterol_mg": 25,
+        "calcium_mg": 190,
+        "iron_mg": 0.0,
+        "magnesium_mg": 19,
+        "phosphorus_mg": 230,
+        "potassium_mg": 240,
+        "zinc_mg": 0.9,
+        "selenium_mcg": 16,
+        "vit_a_mcg": 75,
+        "riboflavin_mg": 0.45,
+        "vit_b12_mcg": 1.2,
+        "pantothenic_acid_mg": 0.65,
+        "choline_mg": 26
+       }
+      },
+      {
+       "food": "Optimum Nutrition Gold Standard 100% Whey (2/3 scoop)",
+       "kcal": 80,
+       "protein": 16.0,
+       "carbs": 2.0,
+       "fat": 1.0,
+       "fiber": 0.7,
+       "nutrients": {
+        "satfat_g": 0.7,
+        "sugar_g": 0.7,
+        "sodium_mg": 100,
+        "cholesterol_mg": 23,
+        "calcium_mg": 87,
+        "iron_mg": 0.4,
+        "potassium_mg": 107,
+        "magnesium_mg": 15,
+        "phosphorus_mg": 65
+       }
+      },
+      {
+       "food": "Pumpkin seeds / pepitas (~1.5 tbsp / 14 g)",
+       "kcal": 80,
+       "protein": 4.2,
+       "carbs": 1.5,
+       "fat": 6.8,
+       "fiber": 0.9,
+       "nutrients": {
+        "satfat_g": 1.2,
+        "sugar_g": 0.2,
+        "sodium_mg": 2,
+        "calcium_mg": 6,
+        "iron_mg": 1.2,
+        "magnesium_mg": 83,
+        "phosphorus_mg": 172,
+        "potassium_mg": 113,
+        "zinc_mg": 1.1,
+        "copper_mg": 0.19,
+        "manganese_mg": 0.64,
+        "selenium_mcg": 1.3,
+        "vit_e_mg": 0.3,
+        "vit_k_mcg": 1.0,
+        "folate_mcg": 8,
+        "niacin_mg": 0.7,
+        "vit_b6_mg": 0.02
+       }
+      },
+      {
+       "food": "Whole flaxseeds (~1 tbsp / 10 g)",
+       "kcal": 55,
+       "protein": 1.9,
+       "carbs": 3.0,
+       "fat": 4.3,
+       "fiber": 2.8,
+       "nutrients": {
+        "satfat_g": 0.4,
+        "sugar_g": 0.2,
+        "sodium_mg": 3,
+        "omega3_g": 2.3,
+        "calcium_mg": 26,
+        "iron_mg": 0.6,
+        "magnesium_mg": 40,
+        "phosphorus_mg": 66,
+        "potassium_mg": 84,
+        "zinc_mg": 0.45,
+        "copper_mg": 0.12,
+        "manganese_mg": 0.25,
+        "selenium_mcg": 2.6,
+        "thiamin_mg": 0.17,
+        "vit_b6_mg": 0.05,
+        "folate_mcg": 9
+       }
+      },
+      {
+       "food": "Honey drizzle (~1.5-2 tsp / 12 g)",
+       "kcal": 36,
+       "protein": 0.0,
+       "carbs": 9.8,
+       "fat": 0.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sugar_g": 9.8,
+        "sodium_mg": 0,
+        "potassium_mg": 6,
+        "iron_mg": 0.05,
+        "manganese_mg": 0.01
+       }
+      },
+      {
+       "food": "Fresh berries (3 strawberries, 3 blueberries, 1 raspberry; ~65 g)",
+       "kcal": 22,
+       "protein": 0.5,
+       "carbs": 5.2,
+       "fat": 0.2,
+       "fiber": 1.4,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sugar_g": 3.3,
+        "sodium_mg": 1,
+        "calcium_mg": 10,
+        "iron_mg": 0.25,
+        "magnesium_mg": 8,
+        "phosphorus_mg": 15,
+        "potassium_mg": 95,
+        "manganese_mg": 0.25,
+        "vit_c_mg": 34,
+        "vit_k_mcg": 2.5,
+        "folate_mcg": 15
+       }
+      }
+     ]
     }
    ],
    "notes": "Completed Day 1 Legs (size) + 1 round core at EOS (1:08:43, 391 active / 518 total kcal; 2,450 kcal hard day target). SEQ 31564: report 2:49 PM MST for AA 1922 PHX->JFK (dep 3:49 PM MST, arr 10:29 PM EST, crew meal L)."

@@ -8,7 +8,7 @@ Static, single-page, mobile-first iPhone PWA for unified Nutrition, Progress, Bo
 - `index.html` – mobile-first PWA shell, bottom tab bar, auto light/dark styles
 - `app.js` – fetches `data.json?t=<timestamp>` and computes all totals, rolling averages, workout progress, and weekly insights client-side
 - `data.json` – single source of truth shared by **Nutrition Coach**, **Fitness Coach**, and **Health Coach**
-- `sw.js` – service worker (`nt-v3`): network-first with offline cache fallback and automatic old-cache cleanup
+- `sw.js` – service worker (`nt-v4`): network-first with offline cache fallback and automatic old-cache cleanup
 - `manifest.json`, `icon-180.png`, `icon-512.png` – Add to Home Screen
 - `add_meal.py` – helper to append a meal/items to a date (positional arguments preserved)
 
@@ -25,6 +25,8 @@ All new fields are optional with clean fallbacks in `app.js`. Format `data.json`
   - `phase`: `"fat_loss" | "maintenance"`
   - `goals`: `{ dexa_bf_pct: [18, 20], visceral_cm2_max: 100, waist_in_max: 35.5, target_weight_lb: [175, 185], weekly_loss_lb: [0.5, 1.0], maintenance_band_lb: 2.5 }`
   - `activity_targets`: `{ weeklyLiftsTarget: 3, weeklyHiitTarget: 2, weeklyZone2MinTarget: 150, dailyStepsTarget: [8000, 10000] }`
+  - `recovery_sessions`: array of `{ date: "YYYY-MM-DD", type: "sauna"|"red_light", duration_min, setting, location, workout_timing: "pre_workout"|"post_workout"|"rest_day"|"standalone", notes }`
+  - `body_measurements`: weekly tape protocol `{ frequency: "weekly", timing, units: "inches", baseline_notes, prior_baseline: { waist_navel: 39.1 }, sites: { site: instructions }, entries: [] }`. Each entry is `{ date: "YYYY-MM-DD", waist_navel, chest, shoulders, hips_glutes, arm_right, arm_left, thigh_right, thigh_left, calf_right, calf_left, notes? }`; omit unmeasured sites. Separate from daily weigh-ins and `days[YYYY-MM-DD].waist_in`. The first recorded value for each site is its weekly tape baseline.
   - `scans`: array of `{ date, source: "DEXA"|"Evolt"|"Tanita", weight_lb, bf_pct, fat_lb?, lean_lb?, visceral_cm2?, visceral_rating?, waist_in?, water_pct?, notes? }`
 - `days`: object keyed by `YYYY-MM-DD` (America/Phoenix)
 
@@ -63,4 +65,4 @@ echo '[{"food":"1 glass red wine","kcal":125,"protein":0.1,"carbs":4,"fat":0,"fi
 ```
 
 ## Run Locally
-`python3 -m http.server 8000` then open http://localhost:8000/ (supports `?d=YYYY-MM-DD` and `?tab=today|progress|body|workouts|learn`).
+`python3 -m http.server 8000` then open http://localhost:8000/ (supports `?d=YYYY-MM-DD` and `?tab=today|progress|body|recovery|measurements|workouts|learn`).

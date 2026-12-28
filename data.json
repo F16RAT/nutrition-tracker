@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-24T12:31:01-07:00",
+ "last_updated": "2026-12-28T10:51:50-07:00",
  "targets": {
   "kcal": 2250,
   "kcal_by_day_type": {
@@ -19631,6 +19631,48 @@
     "water_pct": 49.4,
     "notes": "Home Tanita BC-533 morning weigh-in"
    }
-  ]
+  ],
+  "recovery_sessions": [
+   {
+    "date": "2026-12-27",
+    "type": "red_light",
+    "duration_min": 20,
+    "setting": "deep skin (10 min front, 10 min back)",
+    "location": "Home (two-panel medical-grade red light setup)",
+    "workout_timing": "rest_day",
+    "notes": "Sunday rest day."
+   },
+   {
+    "date": "2026-12-28",
+    "type": "sauna",
+    "duration_min": 15,
+    "setting": "traditional hot sauna (~180-190 F)",
+    "location": "EOS gym",
+    "workout_timing": "post_workout",
+    "notes": "After Day 1 Legs workout."
+   }
+  ],
+  "body_measurements": {
+   "frequency": "weekly",
+   "timing": "Morning, before food/drink/workout, relaxed posture, tape snug without compressing",
+   "units": "inches",
+   "baseline_notes": "Prior navel waist baseline on file: 39.1 in. Full weekly tape series starts once new body tape measure arrives.",
+   "prior_baseline": {
+    "waist_navel": 39.1
+   },
+   "sites": {
+    "waist_navel": "Horizontal at the navel, end of a normal exhale",
+    "chest": "Horizontal across nipple line, arms relaxed at sides, end of normal exhale",
+    "shoulders": "Widest point around both deltoids, arms relaxed at sides",
+    "hips_glutes": "Widest point around the glutes, feet together",
+    "arm_right": "Midpoint between shoulder tip and elbow, arm relaxed (or consistently flexed\u2014pick one and stick to it)",
+    "arm_left": "Midpoint between shoulder tip and elbow, same state as right",
+    "thigh_right": "Midpoint between hip crease and top of kneecap, standing evenly on both feet",
+    "thigh_left": "Midpoint between hip crease and top of kneecap, standing evenly on both feet",
+    "calf_right": "Widest point of calf, standing evenly on both feet",
+    "calf_left": "Widest point of calf, standing evenly on both feet"
+   },
+   "entries": []
+  }
  }
 }

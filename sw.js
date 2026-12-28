@@ -1,5 +1,5 @@
 // Network-first for data.json and app shell; clears old caches on activate.
-const C = 'nt-v3';
+const C = 'nt-v4';
 const SHELL = ['./', 'index.html', 'app.js', 'manifest.json', 'icon-180.png'];
 
 self.addEventListener('install', e => {

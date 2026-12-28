@@ -121,6 +121,22 @@ summary::-webkit-details-marker{display:none}
 .learn-body{font-size:13.5px;color:var(--mu);margin-top:6px;line-height:1.5}
 .learn-body b{color:var(--tx)}
 
+/* Body subviews */
+.body-seg{display:flex;width:100%;margin:8px 0 10px}
+.body-seg button{flex:1;padding:10px 4px;line-height:1.2}
+.seg button:disabled{opacity:.4;cursor:default}
+.track-scroll{width:100%;overflow-x:auto}
+.track-tbl td{vertical-align:top;overflow-wrap:anywhere}
+.track-tbl .track-date{white-space:nowrap;width:1%;overflow-wrap:normal}
+.track-tbl .track-nowrap{white-space:nowrap}
+.track-detail{margin-top:5px;font-size:13px}
+.track-p{margin:0 0 10px}
+.track-note{margin:10px 0 0}
+.track-text{font-size:13.5px;margin:0 0 8px}
+.tape-history{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px;margin-top:7px;font-size:13px}
+.tape-history>div{display:flex;justify-content:space-between;gap:6px}
+@media(max-width:360px){.body-seg button{font-size:11px;padding:9px 2px}}
+
 /* Fixed Bottom Tab Bar */
 .tabbar{
   position:fixed;left:0;right:0;bottom:0;z-index:20;

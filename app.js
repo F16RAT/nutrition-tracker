@@ -24,7 +24,7 @@ const DEFAULT_PROGRAM = {
 const qs = new URLSearchParams(location.search);
 let DATA = null;
 let cur = qs.get('d') || todayStr();
-let activeTab = ['today', 'progress', 'body', 'workouts', 'learn'].includes(qs.get('tab')) ? qs.get('tab') : 'today';
+let activeTab = ['today', 'progress', 'body', 'recovery', 'measurements', 'workouts', 'learn'].includes(qs.get('tab')) ? qs.get('tab') : 'today';
 let displayMode = 'consumed'; // 'consumed' | 'remaining'
 let progressRange = 30; // 14 | 30 | 90
 let workoutWeekRef = null; // YYYY-MM-DD inside viewed week
@@ -198,7 +198,7 @@ function renderTopbar() {
     const jt = document.getElementById('jumpToday');
     if (jt) jt.onclick = e => { e.preventDefault(); cur = todayStr(); render(); };
   } else {
-    const titles = { progress: 'Progress', body: 'Body Composition', workouts: 'Workouts', learn: 'Learn & Insights' };
+    const titles = { progress: 'Progress', body: 'Body Composition', recovery: 'Sauna & Red Light', measurements: 'Tape Measurements', workouts: 'Workouts', learn: 'Learn & Insights' };
     tb.innerHTML =
       '<div class="hdr-row">' +
         '<span class="hdr-title">' + titles[activeTab] + '</span>' +
@@ -874,6 +874,259 @@ function renderLearn() {
     '</div>';
 }
 
+// ---------- BODY SUBVIEWS: RECOVERY & WEEKLY TAPE ----------
+const TAPE_SITES = {
+  waist_navel: ['Waist (navel)', 'Horizontal at the navel, at the end of a normal exhale'],
+  chest: ['Chest', 'Horizontal across the nipple line, arms relaxed at sides, at the end of a normal exhale'],
+  shoulders: ['Shoulders', 'Around the widest point of both deltoids, arms relaxed at sides'],
+  hips_glutes: ['Hips / glutes', 'Around the widest point of the glutes, feet together'],
+  arm_right: ['Right upper arm', 'Midpoint between shoulder tip and elbow; consistently relaxed or consistently flexed'],
+  arm_left: ['Left upper arm', 'Midpoint between shoulder tip and elbow, in the same position as the right arm'],
+  thigh_right: ['Right thigh', 'Midpoint between hip crease and top of kneecap, standing evenly on both feet'],
+  thigh_left: ['Left thigh', 'Midpoint between hip crease and top of kneecap, standing evenly on both feet'],
+  calf_right: ['Right calf', 'Around the widest point of the calf, standing evenly on both feet'],
+  calf_left: ['Left calf', 'Around the widest point of the calf, standing evenly on both feet']
+};
+const TAPE_PAIRS = [
+  ['Upper arms', 'arm_right', 'arm_left'],
+  ['Thighs', 'thigh_right', 'thigh_left'],
+  ['Calves', 'calf_right', 'calf_left']
+];
+let recoveryWeekRef = null;
+
+function bodyNav() {
+  const views = [
+    ['body', 'Overview'],
+    ['recovery', 'Sauna &amp; Red Light'],
+    ['measurements', 'Tape Measurements']
+  ];
+  return '<div class="seg body-seg" role="group" aria-label="Body views">' +
+    views.map(([id, label]) => '<button data-body-view="' + id + '" class="' +
+      (activeTab === id ? 'active' : '') + '" aria-pressed="' + (activeTab === id) + '">' +
+      label + '</button>').join('') + '</div>';
+}
+
+function validTrackDate(s) {
+  if (typeof s !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+  const d = new Date(s + 'T12:00:00Z');
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === s;
+}
+
+function trackNumber(v) {
+  if (typeof v !== 'number' && !(typeof v === 'string' && v.trim() !== '')) return null;
+  const n = Number(v);
+  return Number.isFinite(n) && n >= 0 ? n : null;
+}
+
+function trackFmt(n) {
+  return n == null ? '—' : String(Math.round(n * 100) / 100);
+}
+
+function trackDelta(n) {
+  if (n == null) return '—';
+  const v = Math.round(n * 100) / 100;
+  return (v > 0 ? '+' : '') + trackFmt(v);
+}
+
+function trackDate(s) {
+  return esc(fmtDate(s)) + '<div class="mu">' + esc(s.slice(0, 4)) + '</div>';
+}
+
+function renderRecovery() {
+  const raw = DATA.program?.recovery_sessions;
+  const sessions = (Array.isArray(raw) ? raw : [])
+    .filter(s => s && validTrackDate(s.date) && (s.type === 'sauna' || s.type === 'red_light'))
+    .slice().reverse().sort((a, b) => b.date.localeCompare(a.date));
+  const today = todayStr();
+  const currentWeek = mondayOf(today);
+  const wk = mondayOf(recoveryWeekRef || today);
+  const wkEnd = shift(wk, 6);
+  const start4 = shift(wk, -21);
+  const types = [['sauna', 'Sauna'], ['red_light', 'Red Light']];
+  const timings = {
+    pre_workout: 'Pre-workout',
+    post_workout: 'Post-workout',
+    rest_day: 'Rest day',
+    standalone: 'Standalone'
+  };
+  const summarize = (type, start, end) => {
+    const list = sessions.filter(s => s.type === type && s.date >= start && s.date <= end);
+    return {
+      count: list.length,
+      minutes: list.reduce((sum, s) => sum + (trackNumber(s.duration_min) || 0), 0)
+    };
+  };
+  const countLabel = n => n + (n === 1 ? ' session' : ' sessions');
+
+  let h = bodyNav();
+  h += '<div class="card"><div class="card-hdr"><h2>' +
+    (wk === currentWeek ? 'This Week' : 'Selected Week') + '</h2>' +
+    '<div class="seg">' +
+      '<button id="recPrev" aria-label="Previous recovery week">‹</button>' +
+      '<button id="recNow">Now</button>' +
+      '<button id="recNext" aria-label="Next recovery week"' + (wk >= currentWeek ? ' disabled' : '') + '>›</button>' +
+    '</div></div>' +
+    '<p class="mu track-p">' + esc(fmtShortDate(wk)) + ' – ' + esc(fmtShortDate(wkEnd)) +
+    ' · Monday–Sunday' + (wk === currentWeek ? ' · week in progress' : '') + '</p>' +
+    '<div class="kpi-grid">';
+  for (const [type, label] of types) {
+    const s = summarize(type, wk, wkEnd);
+    h += '<div class="kpi"><div class="k-lbl">' + label + '</div><div class="k-val">' +
+      countLabel(s.count) + '</div><div class="k-sub">' + trackFmt(s.minutes) + ' min total</div></div>';
+  }
+  h += '</div></div>';
+
+  h += '<div class="card"><h2>Four-Week Summary</h2>' +
+    '<p class="mu track-p">' + esc(fmtShortDate(start4)) + ' – ' + esc(fmtShortDate(wkEnd)) +
+    ' · selected week and the three weeks before it</p>' +
+    '<div class="track-scroll"><table class="tbl track-tbl"><thead><tr><th>Type</th>' +
+    '<th class="num">Total</th><th class="num">Weekly average</th></tr></thead><tbody>';
+  for (const [type, label] of types) {
+    const s = summarize(type, start4, wkEnd);
+    h += '<tr><td><b>' + label + '</b></td><td class="num">' + countLabel(s.count) +
+      '<div class="mu">' + trackFmt(s.minutes) + ' min</div></td><td class="num">' +
+      trackFmt(Math.round(s.count / 4 * 10) / 10) + ' sessions<div class="mu">' +
+      trackFmt(Math.round(s.minutes / 4 * 10) / 10) + ' min</div></td></tr>';
+  }
+  h += '</tbody></table></div><h3 style="margin-top:16px">Week by Week</h3>' +
+    '<div class="track-scroll"><table class="tbl track-tbl"><thead><tr><th>Week of</th>' +
+    '<th class="num">Sauna</th><th class="num">Red Light</th></tr></thead><tbody>';
+  for (let i = 0; i < 4; i++) {
+    const start = shift(wk, -7 * i);
+    h += '<tr><td>' + esc(fmtShortDate(start)) + (start === currentWeek ? ' <span class="mu">(now)</span>' : '') + '</td>';
+    for (const [type] of types) {
+      const s = summarize(type, start, shift(start, 6));
+      h += '<td class="num">' + countLabel(s.count) + '<div class="mu">' + trackFmt(s.minutes) + ' min</div></td>';
+    }
+    h += '</tr>';
+  }
+  h += '</tbody></table></div>' +
+    '<p class="mu track-note">Only logged sessions are counted. Averages divide by four weeks, including the current partial week and any weeks before tracking began.</p>' +
+    '<details style="margin-top:10px;border-top:1px solid var(--tr);padding:9px 0 0"><summary><b>How to interpret these numbers</b><span class="mu">Details</span></summary>' +
+    '<div class="learn-body">In the Finnish KIHD observational study, men using a sauna 4–7 times per week had lower cardiovascular mortality than those using one once per week; sessions typically lasted about 15–20 minutes. This is an association, not proof of cause or a personal target. ' +
+    'Red light dose depends on the device, wavelength, distance, and time, so follow the device instructions and compare the same settings over time. Review frequency alongside sleep, soreness, hydration, and how you feel before increasing or reducing either.</div></details>' +
+    '</div>';
+
+  h += '<div class="card"><div class="card-hdr"><h2>Session History</h2><span class="mu">' +
+    countLabel(sessions.length) + '</span></div>';
+  if (!sessions.length) {
+    h += '<p class="mu">No sauna or red light sessions logged yet.</p>';
+  } else {
+    h += '<div class="track-scroll"><table class="tbl track-tbl"><thead><tr><th>Date</th><th>Session</th><th class="num">Duration</th></tr></thead><tbody>';
+    h += sessions.map(s => '<tr><td class="track-date">' + trackDate(s.date) + '</td><td>' +
+      '<span class="pill ' + (s.type === 'sauna' ? 'pill-warn' : 'pill-bad') + '">' +
+      (s.type === 'sauna' ? 'Sauna' : 'Red Light') + '</span> ' +
+      '<span class="mu">' + esc(Object.prototype.hasOwnProperty.call(timings, s.workout_timing) ? timings[s.workout_timing] : (s.workout_timing || 'Timing not recorded')) + '</span>' +
+      '<div class="track-detail">' + esc(s.setting || 'Setting not recorded') + '</div>' +
+      '<div class="mu">' + esc(s.location || 'Location not recorded') + '</div>' +
+      (s.notes ? '<div class="mu">' + esc(s.notes) + '</div>' : '') +
+      '</td><td class="num track-nowrap">' +
+      (trackNumber(s.duration_min) == null ? '—' : trackFmt(trackNumber(s.duration_min)) + ' min') +
+      '</td></tr>').join('');
+    h += '</tbody></table></div>';
+  }
+  return h + '</div>';
+}
+
+function tapeValue(entry, key) {
+  if (!entry) return null;
+  const nested = entry.measurements && typeof entry.measurements === 'object' ? entry.measurements : null;
+  const v = nested && Object.prototype.hasOwnProperty.call(nested, key) ? nested[key] : entry[key];
+  const n = trackNumber(v);
+  return n != null && n > 0 ? n : null;
+}
+
+function renderMeasurements() {
+  const bm = DATA.program?.body_measurements || {};
+  const entries = (Array.isArray(bm.entries) ? bm.entries : [])
+    .filter(e => e && validTrackDate(e.date))
+    .slice().sort((a, b) => a.date.localeCompare(b.date));
+  const unit = bm.units === 'inches' || !bm.units ? 'in' : bm.units;
+  const prior = trackNumber(bm.prior_baseline?.waist_navel) ?? 39.1;
+  const measure = n => n == null ? '—' : trackFmt(n);
+  const series = key => entries.filter(e => tapeValue(e, key) != null);
+
+  let h = bodyNav();
+  h += '<div class="card"><div class="card-hdr"><h2>Weekly Body Tape Measurements</h2>' +
+    '<span class="pill pill-blu">' + esc(bm.frequency === 'weekly' || !bm.frequency ? 'Weekly' : bm.frequency) + '</span></div>' +
+    '<p class="track-text">' + esc(bm.timing || 'Morning, before food/drink/workout, relaxed posture, tape snug without compressing') + '.</p>' +
+    '<p class="mu track-p">All measurements in ' + esc(bm.units || 'inches') +
+    '. Tracked separately from daily scale weigh-ins; navel waist can also be logged with a weigh-in.</p>' +
+    '<div class="kpi"><div class="k-lbl">Prior Navel Waist Baseline</div><div class="k-val">' +
+    trackFmt(prior) + ' ' + esc(unit) + '</div>' +
+    (bm.baseline_notes ? '<div class="k-sub">' + esc(bm.baseline_notes) + '</div>' : '') + '</div>';
+  const waist = series('waist_navel');
+  if (waist.length) {
+    const latest = waist[waist.length - 1];
+    h += '<p class="track-text" style="margin:10px 0 0">Latest navel waist: <b>' +
+      measure(tapeValue(latest, 'waist_navel')) + ' ' + esc(unit) + '</b> (' + esc(fmtDate(latest.date)) +
+      ') · <b>' + trackDelta(tapeValue(latest, 'waist_navel') - prior) + ' ' + esc(unit) +
+      '</b> vs. prior waist baseline.</p>';
+  }
+  h += '</div>';
+
+  h += '<div class="card"><h2>Latest vs. Tape Baseline</h2>' +
+    '<p class="mu track-p">' + (entries.length
+      ? 'Baseline is the first recorded weekly tape measurement for each site. Latest shows the most recent value recorded for that site.'
+      : 'No weekly tape measurements logged yet. The first full session with the new tape measure will establish the baseline for each site.') +
+    '</p><div class="track-scroll"><table class="tbl track-tbl"><thead><tr><th>Site (' + esc(unit) +
+    ')</th><th class="num">Baseline</th><th class="num">Latest</th><th class="num">Change</th></tr></thead><tbody>';
+  for (const [key, [label]] of Object.entries(TAPE_SITES)) {
+    const list = series(key);
+    const first = list[0];
+    const last = list[list.length - 1];
+    const a = tapeValue(first, key);
+    const b = tapeValue(last, key);
+    h += '<tr><td>' + esc(label) + '</td><td class="num">' + measure(a) +
+      (first ? '<div class="mu">' + esc(fmtShortDate(first.date)) + '</div>' : '') +
+      '</td><td class="num"><b>' + measure(b) + '</b>' +
+      (last ? '<div class="mu">' + esc(fmtShortDate(last.date)) + '</div>' : '') +
+      '</td><td class="num">' + trackDelta(a != null && b != null ? b - a : null) + '</td></tr>';
+  }
+  h += '</tbody></table></div></div>';
+
+  h += '<div class="card"><h2>Right / Left Symmetry</h2>' +
+    '<p class="mu track-p">Compares both sides from the most recent session in which both were measured.</p>' +
+    '<div class="track-scroll"><table class="tbl track-tbl"><thead><tr><th>Site (' + esc(unit) +
+    ')</th><th class="num">Right</th><th class="num">Left</th><th class="num">Difference</th></tr></thead><tbody>';
+  for (const [label, right, left] of TAPE_PAIRS) {
+    const pair = entries.slice().reverse().find(e => tapeValue(e, right) != null && tapeValue(e, left) != null);
+    const rv = tapeValue(pair, right);
+    const lv = tapeValue(pair, left);
+    let diff = '—';
+    if (pair) {
+      const d = Math.round((rv - lv) * 100) / 100;
+      diff = d === 0 ? 'Equal' : (d > 0 ? 'Right' : 'Left') + ' +' + trackFmt(Math.abs(d));
+    }
+    h += '<tr><td>' + label + (pair ? '<div class="mu">' + esc(fmtShortDate(pair.date)) + '</div>' : '') +
+      '</td><td class="num">' + measure(rv) + '</td><td class="num">' + measure(lv) +
+      '</td><td class="num">' + diff + '</td></tr>';
+  }
+  h += '</tbody></table></div></div>';
+
+  h += '<div class="card"><h2>Weekly Measurement History</h2>';
+  if (!entries.length) {
+    h += '<p class="mu">Weekly entries will appear here once logged.</p>';
+  } else {
+    h += entries.slice().reverse().map(e => '<div class="w-card"><div class="w-top"><b>' +
+      esc(fmtDate(e.date)) + ', ' + esc(e.date.slice(0, 4)) + '</b><span class="mu">' +
+      esc(bm.units || 'inches') + '</span></div><div class="tape-history">' +
+      Object.entries(TAPE_SITES).map(([key, [label]]) => '<div><span class="mu">' + esc(label) +
+        '</span><b>' + measure(tapeValue(e, key)) + '</b></div>').join('') +
+      '</div>' + (e.notes ? '<div class="mu" style="margin-top:5px">' + esc(e.notes) + '</div>' : '') +
+      '</div>').join('');
+  }
+  h += '</div>';
+
+  h += '<div class="card"><h2>Measurement Guide</h2>' +
+    '<p class="mu track-p">Use the same tape and the same landmarks each week. Keep the tape level and snug without compressing the skin.</p>';
+  h += Object.entries(TAPE_SITES).map(([key, [label, guide]]) =>
+    '<div class="ins-item"><div><b>' + esc(label) + '</b><div class="mu">' +
+    esc(bm.sites && typeof bm.sites[key] === 'string' ? bm.sites[key] : guide) +
+    '</div></div></div>').join('');
+  return h + '</div>';
+}
+
 // ---------- RENDER & EVENTS ----------
 function render() {
   if (!DATA) return;
@@ -882,11 +1135,31 @@ function render() {
 
   if (activeTab === 'today') app.innerHTML = renderToday();
   else if (activeTab === 'progress') app.innerHTML = renderProgress();
-  else if (activeTab === 'body') app.innerHTML = renderBody();
+  else if (activeTab === 'body') app.innerHTML = bodyNav() + renderBody();
+  else if (activeTab === 'recovery') app.innerHTML = renderRecovery();
+  else if (activeTab === 'measurements') app.innerHTML = renderMeasurements();
   else if (activeTab === 'workouts') app.innerHTML = renderWorkouts();
   else if (activeTab === 'learn') app.innerHTML = renderLearn();
 
   // Wire tab-specific controls
+  app.querySelectorAll('[data-body-view]').forEach(btn => {
+    btn.onclick = () => {
+      activeTab = btn.dataset.bodyView;
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      render();
+    };
+  });
+  const recPrev = document.getElementById('recPrev');
+  const recNow = document.getElementById('recNow');
+  const recNext = document.getElementById('recNext');
+  if (recPrev) recPrev.onclick = () => { recoveryWeekRef = shift(mondayOf(recoveryWeekRef || todayStr()), -7); render(); };
+  if (recNow) recNow.onclick = () => { recoveryWeekRef = null; render(); };
+  if (recNext) recNext.onclick = () => {
+    const current = mondayOf(todayStr());
+    const next = shift(mondayOf(recoveryWeekRef || todayStr()), 7);
+    recoveryWeekRef = next >= current ? null : next;
+    render();
+  };
   app.querySelectorAll('[data-mode]').forEach(btn => {
     btn.onclick = () => { displayMode = btn.dataset.mode; render(); };
   });
@@ -902,7 +1175,8 @@ function render() {
 
   // Update bottom tab bar active state
   document.querySelectorAll('#tabbar button').forEach(b => {
-    b.classList.toggle('active', b.dataset.tab === activeTab);
+    const navTab = (activeTab === 'recovery' || activeTab === 'measurements') ? 'body' : activeTab;
+    b.classList.toggle('active', b.dataset.tab === navTab);
   });
 
   // Update URL cleanly (preserve ?d= compatibility)

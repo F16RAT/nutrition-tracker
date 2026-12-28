@@ -19406,6 +19406,57 @@
        }
       }
      ]
+    },
+    {
+     "time": "18:34",
+     "name": "Dessert \u2014 Aunt Stacy's (5 bites)",
+     "note": "Photo logged: ~5 bites total of berry/fruit puff pastry tart and Blue Bell Homemade Vanilla ice cream cup.",
+     "items": [
+      {
+       "food": "Berry puff pastry tart (~2-3 bites, ~40 g)",
+       "kcal": 135,
+       "protein": 1.7,
+       "carbs": 17.5,
+       "fat": 6.5,
+       "fiber": 1.0,
+       "nutrients": {
+        "satfat_g": 2.8,
+        "sugar_g": 8.5,
+        "sodium_mg": 95,
+        "cholesterol_mg": 10,
+        "calcium_mg": 10,
+        "iron_mg": 0.6,
+        "magnesium_mg": 8,
+        "phosphorus_mg": 25,
+        "potassium_mg": 45,
+        "vit_c_mg": 3,
+        "thiamin_mg": 0.08,
+        "riboflavin_mg": 0.06,
+        "niacin_mg": 0.7,
+        "folate_mcg": 18
+       }
+      },
+      {
+       "food": "Blue Bell Homemade Vanilla ice cream (~2-3 spoonfuls, ~35 g)",
+       "kcal": 65,
+       "protein": 1.3,
+       "carbs": 7.5,
+       "fat": 3.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 2.2,
+        "sugar_g": 6.0,
+        "sodium_mg": 25,
+        "cholesterol_mg": 15,
+        "calcium_mg": 45,
+        "phosphorus_mg": 38,
+        "potassium_mg": 65,
+        "vit_a_mcg": 40,
+        "riboflavin_mg": 0.08,
+        "vit_b12_mcg": 0.15
+       }
+      }
+     ]
     }
    ],
    "notes": "Rest day (firm per Fitness Coach; optional 15-20 min easy flat walk or light stretch; 2,100 kcal target)."

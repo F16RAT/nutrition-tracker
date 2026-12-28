@@ -19274,6 +19274,138 @@
        }
       }
      ]
+    },
+    {
+     "time": "18:10",
+     "name": "Dinner \u2014 Aunt Stacy's family dinner",
+     "note": "Photo logged: 5 large saut\u00e9ed shrimp, roasted acorn squash ring, kale salad with pomegranate/pecans/feta/slaw, savory sesame puff pastry bundle (estimated plain/lightly filled; update if meat-filled), Waterloo Cherry Limeade sparkling water.",
+     "items": [
+      {
+       "food": "Saut\u00e9ed large shrimp (5 pieces, ~3 oz cooked)",
+       "kcal": 105,
+       "protein": 19.5,
+       "carbs": 1.0,
+       "fat": 2.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 0.5,
+        "sugar_g": 0.0,
+        "sodium_mg": 360,
+        "cholesterol_mg": 160,
+        "omega3_g": 0.3,
+        "calcium_mg": 60,
+        "iron_mg": 0.4,
+        "magnesium_mg": 33,
+        "phosphorus_mg": 205,
+        "potassium_mg": 220,
+        "zinc_mg": 1.4,
+        "copper_mg": 0.33,
+        "selenium_mcg": 42,
+        "vit_a_mcg": 75,
+        "vit_e_mg": 2.0,
+        "niacin_mg": 2.2,
+        "vit_b6_mg": 0.2,
+        "vit_b12_mcg": 1.4,
+        "choline_mg": 115
+       }
+      },
+      {
+       "food": "Roasted acorn squash ring (~120 g flesh, light olive oil & herbs)",
+       "kcal": 100,
+       "protein": 1.5,
+       "carbs": 17.5,
+       "fat": 3.5,
+       "fiber": 5.0,
+       "nutrients": {
+        "satfat_g": 0.5,
+        "sugar_g": 4.0,
+        "sodium_mg": 60,
+        "calcium_mg": 53,
+        "iron_mg": 1.1,
+        "magnesium_mg": 52,
+        "phosphorus_mg": 54,
+        "potassium_mg": 525,
+        "copper_mg": 0.1,
+        "manganese_mg": 0.26,
+        "vit_a_mcg": 26,
+        "vit_c_mg": 13,
+        "vit_e_mg": 0.6,
+        "folate_mcg": 28,
+        "thiamin_mg": 0.2,
+        "vit_b6_mg": 0.23,
+        "pantothenic_acid_mg": 0.6
+       }
+      },
+      {
+       "food": "Kale salad (~1.5 cups, broccoli slaw, pomegranate, ~1 tbsp pecans, ~1 tbsp feta/goat cheese, light vinaigrette)",
+       "kcal": 175,
+       "protein": 4.0,
+       "carbs": 13.0,
+       "fat": 12.5,
+       "fiber": 4.0,
+       "nutrients": {
+        "satfat_g": 2.2,
+        "sugar_g": 6.0,
+        "sodium_mg": 170,
+        "cholesterol_mg": 6,
+        "omega3_g": 0.15,
+        "calcium_mg": 125,
+        "iron_mg": 1.4,
+        "magnesium_mg": 42,
+        "phosphorus_mg": 85,
+        "potassium_mg": 350,
+        "zinc_mg": 0.8,
+        "copper_mg": 0.2,
+        "manganese_mg": 0.85,
+        "vit_a_mcg": 240,
+        "vit_c_mg": 42,
+        "vit_e_mg": 2.4,
+        "vit_k_mcg": 290,
+        "folate_mcg": 50,
+        "thiamin_mg": 0.12,
+        "riboflavin_mg": 0.14,
+        "vit_b6_mg": 0.22
+       }
+      },
+      {
+       "food": "Savory sesame puff pastry bundle (~80 g, estimated)",
+       "kcal": 280,
+       "protein": 6.0,
+       "carbs": 26.0,
+       "fat": 17.0,
+       "fiber": 1.0,
+       "nutrients": {
+        "satfat_g": 6.5,
+        "sugar_g": 2.0,
+        "sodium_mg": 320,
+        "cholesterol_mg": 25,
+        "calcium_mg": 35,
+        "iron_mg": 1.5,
+        "magnesium_mg": 18,
+        "phosphorus_mg": 70,
+        "potassium_mg": 85,
+        "zinc_mg": 0.6,
+        "selenium_mcg": 12,
+        "thiamin_mg": 0.2,
+        "riboflavin_mg": 0.15,
+        "niacin_mg": 1.8,
+        "folate_mcg": 45
+       }
+      },
+      {
+       "food": "Waterloo Cherry Limeade sparkling water (12 oz can)",
+       "kcal": 0,
+       "protein": 0.0,
+       "carbs": 0.0,
+       "fat": 0.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sugar_g": 0.0,
+        "sodium_mg": 0
+       }
+      }
+     ]
     }
    ],
    "notes": "Rest day (firm per Fitness Coach; optional 15-20 min easy flat walk or light stretch; 2,100 kcal target)."

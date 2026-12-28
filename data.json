@@ -19465,6 +19465,59 @@
    "day_type": "hard",
    "meals": [
     {
+     "time": "08:30",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "NutraBio Creatine Monohydrate (5 g)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "creatine_g": 5,
+        "satfat_g": 0
+       }
+      }
+     ],
+     "note": "Reported via Health Coach Mon Dec 28 morning check. Also took mometasone nasal spray; Rosuvastatin 20 mg taken Sun Dec 27 night."
+    },
+    {
      "name": "Pre-workout \u2014 whey shake + banana",
      "time": "08:55",
      "items": [
@@ -19526,7 +19579,7 @@
      "note": "Reported via voice call: 1 scoop ON Extreme Milk Chocolate whey in water + 1 medium banana before gym."
     }
    ],
-   "notes": "Day 1 Legs (size) at EOS + 15-20 min Zone 2 finisher (~80-90 min total, per Fitness Coach; 2,450 kcal target). SEQ 31564: report 2:49 PM MST for AA 1922 PHX->JFK (dep 3:49 PM MST, arr 10:29 PM EST, crew meal L)."
+   "notes": "Completed Day 1 Legs (size) + 1 round core at EOS (1:08:43, 391 active / 518 total kcal; 2,450 kcal hard day target). SEQ 31564: report 2:49 PM MST for AA 1922 PHX->JFK (dep 3:49 PM MST, arr 10:29 PM EST, crew meal L)."
   }
  },
  "program": {

@@ -19856,6 +19856,28 @@
        }
       }
      ]
+    },
+    {
+     "time": "11:36",
+     "name": "Psyllium husk",
+     "note": "Reported at 11:36 AM MST.",
+     "items": [
+      {
+       "food": "NOW Foods Psyllium Husk Powder, 1 level tbsp (9 g)",
+       "kcal": 30,
+       "protein": 0.0,
+       "carbs": 8.0,
+       "fat": 0.0,
+       "fiber": 7.0,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sodium_mg": 10,
+        "iron_mg": 1.5,
+        "potassium_mg": 87,
+        "calcium_mg": 18
+       }
+      }
+     ]
     }
    ],
    "notes": "Completed Day 1 Legs (size) + 1 round core at EOS (1:08:43, 391 active / 518 total kcal; 2,450 kcal hard day target). SEQ 31564: report 2:49 PM MST for AA 1922 PHX->JFK (dep 3:49 PM MST, arr 10:29 PM EST, crew meal L)."

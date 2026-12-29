@@ -20291,6 +20291,49 @@
        }
       }
      ]
+    },
+    {
+     "time": "15:13",
+     "name": "Supplements (midday)",
+     "note": "Reported via Health Coach at 3:13 PM MST: creatine 5 g (day total so far), D3 + K2 1 softgel, zinc 50 mg. No AG1 or budesonide today.",
+     "items": [
+      {
+       "food": "NutraBio Creatine Monohydrate (5 g)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "creatine_g": 5,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Sports Research D3 + K2 (1 softgel; 125 mcg/5,000 IU D3, 100 mcg K2 as MK-7)",
+       "kcal": 5,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0.5,
+       "fiber": 0,
+       "nutrients": {
+        "vitD_mcg": 125,
+        "vitk_mcg": 100,
+        "satfat_g": 0.4
+       }
+      },
+      {
+       "food": "Zinc 50 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0.0,
+       "carbs": 0.0,
+       "fat": 0.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "zinc_mg": 50
+       }
+      }
+     ]
     }
    ],
    "notes": "Light/rest day per Fitness Coach (2,100 kcal): no hotel gym; ~3 mi walk with Charlotte at home this afternoon. Trip rerouted: Dec 28 PHX-SFO-DFW, overnight Hyatt DFW; deadhead AA 2482 DFW 11:48 CST -> PHX 1:22 PM MST."

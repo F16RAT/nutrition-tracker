@@ -20094,6 +20094,47 @@
    "day_type": "rest",
    "meals": [
     {
+     "time": "07:30",
+     "name": "Supplements (morning)",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      }
+     ],
+     "note": "Reported via Health Coach Tue Dec 29 morning check. Also took mometasone nasal spray; rosuvastatin 20 mg taken Mon Dec 28 night. No creatine yet."
+    },
+    {
      "time": "09:30",
      "name": "Breakfast \u2014 Starbucks (DFW)",
      "note": "Photo: ordered ~10:27 AM CST at DFW. Short hot cortado (blonde espresso) with 1/2 sugar packet, Egg White & Roasted Red Pepper Egg Bites, Spinach Feta Egg White Wrap. Starbucks published values used where known; cortado estimated with whole milk.",

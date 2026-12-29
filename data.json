@@ -20092,7 +20092,89 @@
   },
   "2026-12-29": {
    "day_type": "rest",
-   "meals": [],
+   "meals": [
+    {
+     "time": "09:30",
+     "name": "Breakfast \u2014 Starbucks (DFW)",
+     "note": "Photo: ordered ~10:27 AM CST at DFW. Short hot cortado (blonde espresso) with 1/2 sugar packet, Egg White & Roasted Red Pepper Egg Bites, Spinach Feta Egg White Wrap. Starbucks published values used where known; cortado estimated with whole milk.",
+     "items": [
+      {
+       "food": "Starbucks Short Hot Cortado, blonde espresso, whole milk (estimate)",
+       "kcal": 100,
+       "protein": 5.0,
+       "carbs": 7.5,
+       "fat": 5.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 3.0,
+        "sugar_g": 7.0,
+        "sodium_mg": 65,
+        "cholesterol_mg": 15,
+        "caffeine_mg": 170,
+        "calcium_mg": 170,
+        "potassium_mg": 250,
+        "magnesium_mg": 25,
+        "phosphorus_mg": 140,
+        "vit_a_mcg": 50,
+        "vit_d_mcg": 1.2,
+        "riboflavin_mg": 0.25,
+        "vit_b12_mcg": 0.5
+       }
+      },
+      {
+       "food": "Sugar (1/2 packet, ~2 g)",
+       "kcal": 8,
+       "protein": 0.0,
+       "carbs": 2.0,
+       "fat": 0.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sugar_g": 2.0,
+        "sodium_mg": 0
+       }
+      },
+      {
+       "food": "Starbucks Egg White & Roasted Red Pepper Egg Bites (2)",
+       "kcal": 170,
+       "protein": 12.0,
+       "carbs": 11.0,
+       "fat": 8.0,
+       "fiber": 0.5,
+       "nutrients": {
+        "satfat_g": 4.5,
+        "sugar_g": 3.0,
+        "sodium_mg": 470,
+        "cholesterol_mg": 25,
+        "calcium_mg": 250,
+        "iron_mg": 0.3,
+        "potassium_mg": 200,
+        "vit_a_mcg": 80,
+        "vit_c_mg": 10
+       }
+      },
+      {
+       "food": "Starbucks Spinach, Feta & Egg White Wrap",
+       "kcal": 290,
+       "protein": 20.0,
+       "carbs": 34.0,
+       "fat": 8.0,
+       "fiber": 3.0,
+       "nutrients": {
+        "satfat_g": 3.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 840,
+        "cholesterol_mg": 20,
+        "calcium_mg": 200,
+        "iron_mg": 3.0,
+        "potassium_mg": 320,
+        "vit_a_mcg": 150,
+        "vit_c_mg": 6
+       }
+      }
+     ]
+    }
+   ],
    "notes": "Light/rest day per Fitness Coach (2,100 kcal): no hotel gym; ~3 mi walk with Charlotte at home this afternoon. Trip rerouted: Dec 28 PHX-SFO-DFW, overnight Hyatt DFW; deadhead AA 2482 DFW 11:48 CST -> PHX 1:22 PM MST."
   }
  },

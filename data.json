@@ -19878,6 +19878,179 @@
        }
       }
      ]
+    },
+    {
+     "time": "15:00",
+     "name": "Afternoon snack (PHX)",
+     "note": "Reported Dec 29: 30 g protein shake (brand not given; estimated like Fairlife Nutrition Plan), almonds (~1 oz assumed), 1 Ghirardelli mini.",
+     "items": [
+      {
+       "food": "Protein shake, 30 g protein (brand not given; Fairlife Nutrition Plan-style estimate)",
+       "kcal": 150,
+       "protein": 30.0,
+       "carbs": 4.0,
+       "fat": 2.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 1.5,
+        "sugar_g": 2.0,
+        "sodium_mg": 230,
+        "cholesterol_mg": 20,
+        "calcium_mg": 650,
+        "potassium_mg": 400,
+        "magnesium_mg": 40,
+        "phosphorus_mg": 500,
+        "vit_d_mcg": 2.5,
+        "vit_a_mcg": 150
+       }
+      },
+      {
+       "food": "Almonds (~1 oz / 23 almonds, assumed)",
+       "kcal": 164,
+       "protein": 6.0,
+       "carbs": 6.1,
+       "fat": 14.2,
+       "fiber": 3.5,
+       "nutrients": {
+        "satfat_g": 1.1,
+        "sugar_g": 1.2,
+        "sodium_mg": 0,
+        "calcium_mg": 76,
+        "iron_mg": 1.0,
+        "magnesium_mg": 76,
+        "phosphorus_mg": 136,
+        "potassium_mg": 208,
+        "zinc_mg": 0.9,
+        "copper_mg": 0.29,
+        "manganese_mg": 0.62,
+        "vit_e_mg": 7.3,
+        "riboflavin_mg": 0.29,
+        "niacin_mg": 1.0,
+        "folate_mcg": 14
+       }
+      },
+      {
+       "food": "Ghirardelli mini chocolate square",
+       "qty": "1 mini",
+       "kcal": 30,
+       "protein": 0.3,
+       "carbs": 3.2,
+       "fat": 1.8,
+       "fiber": 0.2,
+       "nutrients": {
+        "satfat_g": 1.1,
+        "sugar_g": 2.8,
+        "sodium_mg": 5,
+        "calcium_mg": 6,
+        "iron_mg": 0.2,
+        "magnesium_mg": 4,
+        "potassium_mg": 20
+       }
+      }
+     ]
+    },
+    {
+     "time": "20:30",
+     "name": "Crew meal (SFO-DFW, AA 491)",
+     "note": "Photos before/after: quinoa-grain bowl with roasted butternut squash, cauliflower, toasted coconut, all eaten; spinach salad with feta, roasted red pepper, cucumber, all eaten (assumed olive oil packet used); about half the carrot dip with celery, carrot stick, and 1 of 3 flatbreads; about 1/3 of the roll. Cheese/butter cube left. Dessert not visible after; not logged pending confirmation.",
+     "items": [
+      {
+       "food": "Quinoa grain bowl, roasted butternut squash, cauliflower, toasted coconut (whole bowl, estimate)",
+       "kcal": 520,
+       "protein": 14.0,
+       "carbs": 70.0,
+       "fat": 20.0,
+       "fiber": 10.0,
+       "nutrients": {
+        "satfat_g": 7.0,
+        "sugar_g": 9.0,
+        "sodium_mg": 650,
+        "calcium_mg": 90,
+        "iron_mg": 4.0,
+        "magnesium_mg": 180,
+        "phosphorus_mg": 380,
+        "potassium_mg": 1000,
+        "zinc_mg": 2.6,
+        "copper_mg": 0.6,
+        "manganese_mg": 2.2,
+        "vit_a_mcg": 700,
+        "vit_c_mg": 45,
+        "vit_e_mg": 2.5,
+        "vit_k_mcg": 20,
+        "folate_mcg": 140,
+        "thiamin_mg": 0.35,
+        "riboflavin_mg": 0.25,
+        "niacin_mg": 2.5,
+        "vit_b6_mg": 0.6
+       }
+      },
+      {
+       "food": "Spinach salad with feta (~1 oz), roasted red pepper, cucumber, olive oil packet (estimate)",
+       "kcal": 200,
+       "protein": 5.0,
+       "carbs": 6.0,
+       "fat": 17.0,
+       "fiber": 2.0,
+       "nutrients": {
+        "satfat_g": 5.0,
+        "sugar_g": 3.0,
+        "sodium_mg": 400,
+        "cholesterol_mg": 25,
+        "calcium_mg": 170,
+        "iron_mg": 1.3,
+        "magnesium_mg": 40,
+        "phosphorus_mg": 110,
+        "potassium_mg": 350,
+        "zinc_mg": 0.9,
+        "vit_a_mcg": 250,
+        "vit_c_mg": 40,
+        "vit_e_mg": 2.5,
+        "vit_k_mcg": 160,
+        "folate_mcg": 80,
+        "riboflavin_mg": 0.3,
+        "vit_b12_mcg": 0.5
+       }
+      },
+      {
+       "food": "Carrot dip (~half, ~3 tbsp), celery, carrot stick, 1 small flatbread (estimate)",
+       "kcal": 150,
+       "protein": 3.5,
+       "carbs": 20.0,
+       "fat": 6.5,
+       "fiber": 3.0,
+       "nutrients": {
+        "satfat_g": 0.8,
+        "sugar_g": 5.0,
+        "sodium_mg": 300,
+        "calcium_mg": 40,
+        "iron_mg": 1.0,
+        "magnesium_mg": 20,
+        "potassium_mg": 300,
+        "vit_a_mcg": 450,
+        "vit_c_mg": 4,
+        "vit_k_mcg": 20,
+        "folate_mcg": 30,
+        "thiamin_mg": 0.1
+       }
+      },
+      {
+       "food": "Dinner roll (~1/3, ~20 g)",
+       "kcal": 55,
+       "protein": 2.0,
+       "carbs": 10.0,
+       "fat": 0.7,
+       "fiber": 0.5,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sugar_g": 0.8,
+        "sodium_mg": 100,
+        "calcium_mg": 20,
+        "iron_mg": 0.7,
+        "folate_mcg": 20,
+        "thiamin_mg": 0.1
+       }
+      }
+     ]
     }
    ],
    "notes": "Completed Day 1 Legs (size) + 1 round core at EOS (1:08:43, 391 active / 518 total kcal; 2,450 kcal hard day target). SEQ 31564: report 2:49 PM MST for AA 1922 PHX->JFK (dep 3:49 PM MST, arr 10:29 PM EST, crew meal L). Budesonide neti pot done (confirmed 3:45 PM MST via Health Coach). Trip rerouted: flew AA 2423 PHX-SFO and AA 491 SFO-DFW (arr 11:39 PM CST) instead of JFK."

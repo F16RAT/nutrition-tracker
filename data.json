@@ -20214,6 +20214,83 @@
        }
       }
      ]
+    },
+    {
+     "time": "15:09",
+     "name": "Lunch \u2014 blackened salmon with bowtie pasta (home)",
+     "note": "Photo estimate: ~5 oz cooked blackened salmon, ~1.25 cups cooked farfalle, ~1 tbsp oil/sauce plus seasoning. Adjust if the portion or sauce differed.",
+     "items": [
+      {
+       "food": "Blackened salmon (~5 oz cooked, Atlantic)",
+       "kcal": 290,
+       "protein": 31.0,
+       "carbs": 0.5,
+       "fat": 18.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 3.5,
+        "sodium_mg": 380,
+        "cholesterol_mg": 90,
+        "omega3_g": 2.5,
+        "calcium_mg": 20,
+        "iron_mg": 0.6,
+        "magnesium_mg": 42,
+        "phosphorus_mg": 360,
+        "potassium_mg": 540,
+        "zinc_mg": 0.6,
+        "selenium_mcg": 58,
+        "vit_a_mcg": 70,
+        "vit_d_mcg": 13,
+        "vit_e_mg": 1.5,
+        "thiamin_mg": 0.4,
+        "riboflavin_mg": 0.2,
+        "niacin_mg": 12,
+        "vit_b6_mg": 0.9,
+        "vit_b12_mcg": 4.0,
+        "folate_mcg": 38,
+        "pantothenic_acid_mg": 2.2,
+        "choline_mg": 125
+       }
+      },
+      {
+       "food": "Farfalle pasta, cooked (~1.25 cups)",
+       "kcal": 275,
+       "protein": 10.0,
+       "carbs": 54.0,
+       "fat": 1.6,
+       "fiber": 3.0,
+       "nutrients": {
+        "satfat_g": 0.3,
+        "sugar_g": 1.0,
+        "sodium_mg": 5,
+        "calcium_mg": 14,
+        "iron_mg": 2.3,
+        "magnesium_mg": 32,
+        "phosphorus_mg": 120,
+        "potassium_mg": 80,
+        "zinc_mg": 0.9,
+        "selenium_mcg": 46,
+        "folate_mcg": 150,
+        "thiamin_mg": 0.5,
+        "riboflavin_mg": 0.25,
+        "niacin_mg": 3.0
+       }
+      },
+      {
+       "food": "Olive oil/sauce and seasoning (~1 tbsp oil, estimate)",
+       "kcal": 130,
+       "protein": 0.0,
+       "carbs": 1.0,
+       "fat": 14.0,
+       "fiber": 0.3,
+       "nutrients": {
+        "satfat_g": 2.0,
+        "sodium_mg": 300,
+        "vit_e_mg": 1.9,
+        "vit_k_mcg": 8
+       }
+      }
+     ]
     }
    ],
    "notes": "Light/rest day per Fitness Coach (2,100 kcal): no hotel gym; ~3 mi walk with Charlotte at home this afternoon. Trip rerouted: Dec 28 PHX-SFO-DFW, overnight Hyatt DFW; deadhead AA 2482 DFW 11:48 CST -> PHX 1:22 PM MST."

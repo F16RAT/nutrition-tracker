@@ -20888,6 +20888,63 @@
        }
       }
      ]
+    },
+    {
+     "time": "14:48",
+     "name": "Afternoon snack",
+     "items": [
+      {
+       "food": "Orange, 1 medium (~131 g)",
+       "kcal": 62,
+       "protein": 1.2,
+       "carbs": 15.4,
+       "fat": 0.2,
+       "fiber": 3.1,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sugar_g": 12.2,
+        "sodium_mg": 0,
+        "potassium_mg": 237,
+        "calcium_mg": 52,
+        "iron_mg": 0.13,
+        "magnesium_mg": 13,
+        "phosphorus_mg": 18,
+        "zinc_mg": 0.09,
+        "copper_mg": 0.06,
+        "manganese_mg": 0.03,
+        "selenium_mcg": 0.7,
+        "vitC_mg": 69.7,
+        "vita_mcg": 14,
+        "vite_mg": 0.24,
+        "b1_mg": 0.11,
+        "b2_mg": 0.05,
+        "niacin_mg_ne": 0.37,
+        "b6_mg": 0.08,
+        "folate_mcg": 39,
+        "pantothenic_mg": 0.33,
+        "choline_mg": 11
+       }
+      },
+      {
+       "food": "See's Candies milk chocolate almond cluster, 1 piece (~17 g, est.)",
+       "kcal": 90,
+       "protein": 2.0,
+       "carbs": 8.0,
+       "fat": 6.0,
+       "fiber": 1.0,
+       "nutrients": {
+        "satfat_g": 2.5,
+        "sugar_g": 7.0,
+        "sodium_mg": 10,
+        "calcium_mg": 30,
+        "iron_mg": 0.4,
+        "magnesium_mg": 20,
+        "potassium_mg": 90,
+        "vite_mg": 1.0,
+        "caffeine_mg": 3
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach plan: Day 2 Upper + Hinge at EOS, likely late morning, 75-85 min. Probable, not firm, because of reserve and the head cold. If he has a fever, body aches, or fatigue, swap for a 20-30 min easy walk (rest day). Mometasone nasal spray AM (Dec 30). Update 8:30 AM via Chief: still sick (headache, congestion, small cough, fever last night, feels run down). Per Fitness Coach's rule, swap the lift for rest or an easy walk; rest-day target 2,100.",

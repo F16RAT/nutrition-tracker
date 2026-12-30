@@ -20704,7 +20704,7 @@
     {
      "time": "12:02",
      "name": "Yogurt bowl",
-     "note": "Photo: Fage, pepitas, flax, banana, raspberries, blueberries. No honey/whey logged (not visible/confirmed).",
+     "note": "Photo + Todd confirmed: Fage, 1 scoop whey, honey, pepitas, flax, 1/2 banana, raspberries, blueberries.",
      "items": [
       {
        "food": "Fage Total 5% Greek yogurt (~3/4 cup / 170 g)",
@@ -20786,39 +20786,6 @@
        }
       },
       {
-       "food": "Banana, ~3/4 medium sliced (~89 g)",
-       "kcal": 78.8,
-       "protein": 1.0,
-       "carbs": 20.2,
-       "fat": 0.3,
-       "fiber": 2.3,
-       "nutrients": {
-        "satfat_g": 0.075,
-        "sugar_g": 10.8,
-        "sodium_mg": 0.75,
-        "potassium_mg": 316.5,
-        "calcium_mg": 4.5,
-        "iron_mg": 0.225,
-        "magnesium_mg": 24.0,
-        "phosphorus_mg": 19.5,
-        "zinc_mg": 0.135,
-        "copper_mg": 0.068,
-        "manganese_mg": 0.24,
-        "selenium_mcg": 0.9,
-        "vitC_mg": 7.725,
-        "vita_mcg": 3.0,
-        "vite_mg": 0.09,
-        "vitk_mcg": 0.45,
-        "b1_mg": 0.03,
-        "b2_mg": 0.068,
-        "niacin_mg_ne": 0.585,
-        "b6_mg": 0.323,
-        "folate_mcg": 18.0,
-        "pantothenic_mg": 0.292,
-        "choline_mg": 8.7
-       }
-      },
-      {
        "food": "Fresh raspberries (~9) and blueberries (~12), ~60 g",
        "kcal": 38,
        "protein": 0.8,
@@ -20850,6 +20817,74 @@
         "pantothenic_mg": 0.15,
         "choline_mg": 5,
         "omega3_g": 0.05
+       }
+      },
+      {
+       "food": "Banana, 1/2 medium sliced (~59 g)",
+       "kcal": 52.5,
+       "protein": 0.7,
+       "carbs": 13.5,
+       "fat": 0.2,
+       "fiber": 1.6,
+       "nutrients": {
+        "satfat_g": 0.05,
+        "sugar_g": 7.2,
+        "sodium_mg": 0.5,
+        "potassium_mg": 211.0,
+        "calcium_mg": 3.0,
+        "iron_mg": 0.15,
+        "magnesium_mg": 16.0,
+        "phosphorus_mg": 13.0,
+        "zinc_mg": 0.09,
+        "copper_mg": 0.045,
+        "manganese_mg": 0.16,
+        "selenium_mcg": 0.6,
+        "vitC_mg": 5.15,
+        "vita_mcg": 2.0,
+        "vite_mg": 0.06,
+        "vitk_mcg": 0.3,
+        "b1_mg": 0.02,
+        "b2_mg": 0.045,
+        "niacin_mg_ne": 0.39,
+        "b6_mg": 0.215,
+        "folate_mcg": 12.0,
+        "pantothenic_mg": 0.195,
+        "choline_mg": 5.8
+       }
+      },
+      {
+       "food": "ON Gold Standard 100% Whey (1 scoop, mixed into yogurt)",
+       "kcal": 120,
+       "protein": 24,
+       "carbs": 3,
+       "fat": 1.5,
+       "fiber": 1,
+       "nutrients": {
+        "satfat_g": 1,
+        "sugar_g": 1,
+        "cholesterol_mg": 35,
+        "sodium_mg": 150,
+        "calcium_mg": 130,
+        "potassium_mg": 220,
+        "iron_mg": 0.7,
+        "phosphorus_mg": 120,
+        "magnesium_mg": 25
+       }
+      },
+      {
+       "food": "Honey drizzle (~1.5-2 tsp / 12 g)",
+       "kcal": 36,
+       "protein": 0.0,
+       "carbs": 9.8,
+       "fat": 0.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sugar_g": 9.8,
+        "sodium_mg": 0,
+        "potassium_mg": 6,
+        "iron_mg": 0.05,
+        "manganese_mg": 0.01
        }
       }
      ]

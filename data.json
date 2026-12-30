@@ -20295,7 +20295,7 @@
     {
      "time": "15:13",
      "name": "Supplements (midday)",
-     "note": "Reported via Health Coach at 3:13 PM MST: creatine 5 g (day total so far), D3 + K2 1 softgel, zinc 50 mg. No AG1 or budesonide today.",
+     "note": "Reported via Health Coach at 3:13 PM MST: creatine 5 g (day total so far), D3 + K2 1 softgel, zinc 50 mg. No AG1 or budesonide as of 3:13 PM.",
      "items": [
       {
        "food": "NutraBio Creatine Monohydrate (5 g)",
@@ -20474,6 +20474,22 @@
         "niacin_mg": 1.0,
         "vit_e_mg": 0.8
        }
+      }
+     ]
+    },
+    {
+     "time": "15:14",
+     "name": "Medication \u2014 Sudafed PE",
+     "note": "Reported via Health Coach: 1 dose ~3:14 PM MST for head cold (Todd and Charlotte both have colds).",
+     "items": [
+      {
+       "food": "Sudafed PE (phenylephrine 10 mg, 1 tablet)",
+       "kcal": 0,
+       "protein": 0.0,
+       "carbs": 0.0,
+       "fat": 0.0,
+       "fiber": 0.0,
+       "nutrients": {}
       }
      ]
     }

@@ -20945,6 +20945,52 @@
        }
       }
      ]
+    },
+    {
+     "time": "15:27",
+     "name": "Cappuccino",
+     "note": "Caffeine after 3 PM cutoff.",
+     "items": [
+      {
+       "food": "Cappuccino, ~12 oz with whole milk (est., 1 shot)",
+       "kcal": 140,
+       "protein": 7.5,
+       "carbs": 11,
+       "fat": 7.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 4.5,
+        "sugar_g": 10,
+        "sodium_mg": 105,
+        "potassium_mg": 340,
+        "calcium_mg": 250,
+        "magnesium_mg": 30,
+        "phosphorus_mg": 210,
+        "zinc_mg": 0.9,
+        "selenium_mcg": 5,
+        "vita_mcg": 75,
+        "vitD_mcg": 2.5,
+        "b2_mg": 0.4,
+        "b12_mcg": 1.0,
+        "niacin_mg_ne": 0.6,
+        "pantothenic_mg": 0.7,
+        "choline_mg": 30,
+        "caffeine_mg": 75
+       }
+      },
+      {
+       "food": "Sugar, 1 packet/tsp (4 g, est.)",
+       "kcal": 16,
+       "protein": 0,
+       "carbs": 4,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "sugar_g": 4,
+        "satfat_g": 0
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach plan: Day 2 Upper + Hinge at EOS, likely late morning, 75-85 min. Probable, not firm, because of reserve and the head cold. If he has a fever, body aches, or fatigue, swap for a 20-30 min easy walk (rest day). Mometasone nasal spray AM (Dec 30). Update 8:30 AM via Chief: still sick (headache, congestion, small cough, fever last night, feels run down). Per Fitness Coach's rule, swap the lift for rest or an easy walk; rest-day target 2,100.",

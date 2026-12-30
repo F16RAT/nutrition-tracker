@@ -20334,6 +20334,148 @@
        }
       }
      ]
+    },
+    {
+     "time": "18:31",
+     "name": "Dinner \u2014 pho (chicken & beef) + shrimp spring roll",
+     "note": "Photo estimate: takeout pho with ~4 oz chicken breast, ~1.5 oz sliced beef, ~1.5 cups rice noodles, ~2 cups broth drunk, herbs/sprouts; 1 shrimp spring roll with ~2 tbsp peanut sauce. Adjust if more broth or another roll was eaten.",
+     "items": [
+      {
+       "food": "Pho chicken breast (~4 oz cooked)",
+       "kcal": 185,
+       "protein": 35.0,
+       "carbs": 0.0,
+       "fat": 4.0,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 1.1,
+        "sodium_mg": 85,
+        "cholesterol_mg": 95,
+        "calcium_mg": 17,
+        "iron_mg": 1.2,
+        "magnesium_mg": 33,
+        "phosphorus_mg": 260,
+        "potassium_mg": 290,
+        "zinc_mg": 1.1,
+        "selenium_mcg": 31,
+        "niacin_mg": 15,
+        "vit_b6_mg": 0.7,
+        "vit_b12_mcg": 0.4,
+        "pantothenic_acid_mg": 1.1,
+        "choline_mg": 95
+       }
+      },
+      {
+       "food": "Pho sliced beef/brisket (~1.5 oz cooked)",
+       "kcal": 90,
+       "protein": 10.0,
+       "carbs": 0.0,
+       "fat": 5.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 2.1,
+        "sodium_mg": 30,
+        "cholesterol_mg": 35,
+        "iron_mg": 1.0,
+        "magnesium_mg": 9,
+        "phosphorus_mg": 85,
+        "potassium_mg": 130,
+        "zinc_mg": 2.4,
+        "selenium_mcg": 10,
+        "niacin_mg": 1.6,
+        "vit_b6_mg": 0.15,
+        "vit_b12_mcg": 1.0,
+        "choline_mg": 35
+       }
+      },
+      {
+       "food": "Rice noodles, cooked (~1.5 cups)",
+       "kcal": 285,
+       "protein": 4.8,
+       "carbs": 63.0,
+       "fat": 0.5,
+       "fiber": 1.5,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sodium_mg": 50,
+        "iron_mg": 0.4,
+        "magnesium_mg": 8,
+        "phosphorus_mg": 45,
+        "potassium_mg": 10,
+        "zinc_mg": 0.6,
+        "manganese_mg": 0.3,
+        "selenium_mcg": 12
+       }
+      },
+      {
+       "food": "Pho broth (~2 cups drunk)",
+       "kcal": 40,
+       "protein": 3.0,
+       "carbs": 3.0,
+       "fat": 1.5,
+       "fiber": 0.0,
+       "nutrients": {
+        "satfat_g": 0.5,
+        "sodium_mg": 1000,
+        "potassium_mg": 250,
+        "phosphorus_mg": 50
+       }
+      },
+      {
+       "food": "Pho herbs and bean sprouts (basil, cilantro, sprouts, lime)",
+       "kcal": 15,
+       "protein": 1.2,
+       "carbs": 3.0,
+       "fat": 0.1,
+       "fiber": 1.0,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sodium_mg": 5,
+        "vit_c_mg": 10,
+        "vit_k_mcg": 40,
+        "folate_mcg": 30,
+        "potassium_mg": 80
+       }
+      },
+      {
+       "food": "Shrimp spring roll (1 large, rice paper, lettuce, vermicelli)",
+       "kcal": 120,
+       "protein": 7.0,
+       "carbs": 18.0,
+       "fat": 1.5,
+       "fiber": 1.5,
+       "nutrients": {
+        "satfat_g": 0.3,
+        "sodium_mg": 250,
+        "cholesterol_mg": 50,
+        "calcium_mg": 30,
+        "iron_mg": 0.6,
+        "selenium_mcg": 12,
+        "vit_a_mcg": 100,
+        "vit_c_mg": 4,
+        "vit_k_mcg": 30,
+        "folate_mcg": 30,
+        "vit_b12_mcg": 0.4
+       }
+      },
+      {
+       "food": "Peanut dipping sauce (~2 tbsp)",
+       "kcal": 90,
+       "protein": 3.0,
+       "carbs": 9.0,
+       "fat": 5.0,
+       "fiber": 0.8,
+       "nutrients": {
+        "satfat_g": 1.0,
+        "sugar_g": 5.0,
+        "sodium_mg": 350,
+        "magnesium_mg": 15,
+        "potassium_mg": 80,
+        "niacin_mg": 1.0,
+        "vit_e_mg": 0.8
+       }
+      }
+     ]
     }
    ],
    "notes": "Light/rest day per Fitness Coach (2,100 kcal): no hotel gym; ~3 mi walk with Charlotte at home this afternoon. Trip rerouted: Dec 28 PHX-SFO-DFW, overnight Hyatt DFW; deadhead AA 2482 DFW 11:48 CST -> PHX 1:22 PM MST."

@@ -21619,6 +21619,31 @@
        }
       }
      ]
+    },
+    {
+     "time": "13:35",
+     "name": "Treat",
+     "items": [
+      {
+       "food": "Ghirardelli Peppermint Bark Square, 1 square (~11.7 g; label 3 sq = 200 kcal)",
+       "kcal": 67,
+       "protein": 0.7,
+       "carbs": 6.7,
+       "fat": 4.3,
+       "fiber": 0.3,
+       "nutrients": {
+        "satfat_g": 2.7,
+        "sugar_g": 6.3,
+        "added_sugar_g": 5.3,
+        "cholesterol_mg": 1,
+        "sodium_mg": 7,
+        "calcium_mg": 17,
+        "iron_mg": 0.07,
+        "potassium_mg": 33,
+        "vitD_mcg": 0
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach: rest day (sick). Bike HIIT canceled; at most an easy 20-30 min walk if fever-free for 24 hr. Lighter Day 2 likely Fri 1/1 or Sat 1/2. Mometasone nasal spray AM (Dec 31). Rosuvastatin 20 mg taken Wed Dec 30 night.",

@@ -21644,6 +21644,31 @@
        }
       }
      ]
+    },
+    {
+     "time": "14:36",
+     "name": "Treat",
+     "items": [
+      {
+       "food": "Southern Caramel, 1 piece (7 g; label 4 pcs = 130 kcal)",
+       "kcal": 32.5,
+       "protein": 0,
+       "carbs": 4.5,
+       "fat": 1.75,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 1.0,
+        "sugar_g": 4.5,
+        "added_sugar_g": 4.25,
+        "cholesterol_mg": 5,
+        "sodium_mg": 32.5,
+        "calcium_mg": 2.5,
+        "potassium_mg": 5,
+        "iron_mg": 0,
+        "vitD_mcg": 0.075
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach: rest day (sick). Bike HIIT canceled; at most an easy 20-30 min walk if fever-free for 24 hr. Lighter Day 2 likely Fri 1/1 or Sat 1/2. Mometasone nasal spray AM (Dec 31). Rosuvastatin 20 mg taken Wed Dec 30 night.",

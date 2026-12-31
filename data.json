@@ -21198,9 +21198,41 @@
        }
       }
      ]
+    },
+    {
+     "time": "20:55",
+     "name": "Supplements (evening)",
+     "note": "Reported via Health Coach. Creatine 5 g = full day total.",
+     "items": [
+      {
+       "food": "NutraBio Creatine Monohydrate (5 g)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "creatine_g": 5,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Sports Research D3 + K2 (1 softgel; 125 mcg/5,000 IU D3, 100 mcg K2 as MK-7)",
+       "kcal": 5,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0.5,
+       "fiber": 0,
+       "nutrients": {
+        "vitD_mcg": 125,
+        "vitk_mcg": 100,
+        "satfat_g": 0.4
+       }
+      }
+     ]
     }
    ],
-   "notes": "Fitness Coach plan: Day 2 Upper + Hinge at EOS, likely late morning, 75-85 min. Probable, not firm, because of reserve and the head cold. If he has a fever, body aches, or fatigue, swap for a 20-30 min easy walk (rest day). Mometasone nasal spray AM (Dec 30). Update 8:30 AM via Chief: still sick (headache, congestion, small cough, fever last night, feels run down). Per Fitness Coach's rule, swap the lift for rest or an easy walk; rest-day target 2,100.",
+   "notes": "Fitness Coach plan: Day 2 Upper + Hinge at EOS, likely late morning, 75-85 min. Probable, not firm, because of reserve and the head cold. If he has a fever, body aches, or fatigue, swap for a 20-30 min easy walk (rest day). Mometasone nasal spray AM (Dec 30). Update 8:30 AM via Chief: still sick (headache, congestion, small cough, fever last night, feels run down). Per Fitness Coach's rule, swap the lift for rest or an easy walk; rest-day target 2,100. Budesonide neti pot (evening, Dec 30). Rosuvastatin 20 mg taken Tue Dec 29 night.",
    "day_type": "rest"
   },
   "2026-12-31": {

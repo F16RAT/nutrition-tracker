@@ -20991,6 +20991,158 @@
        }
       }
      ]
+    },
+    {
+     "time": "17:36",
+     "name": "Dinner",
+     "note": "Photo: pot roast with potatoes, carrots, celery, crescent roll, 2% milk.",
+     "items": [
+      {
+       "food": "Pot roast, beef chuck braised, ~6 oz cooked (est.)",
+       "kcal": 400,
+       "protein": 50,
+       "carbs": 0,
+       "fat": 21,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 8.5,
+        "sugar_g": 0,
+        "sodium_mg": 330,
+        "cholesterol_mg": 170,
+        "potassium_mg": 450,
+        "calcium_mg": 24,
+        "iron_mg": 5.0,
+        "magnesium_mg": 36,
+        "phosphorus_mg": 380,
+        "zinc_mg": 15,
+        "copper_mg": 0.2,
+        "selenium_mcg": 48,
+        "b1_mg": 0.12,
+        "b2_mg": 0.4,
+        "niacin_mg_ne": 7,
+        "b6_mg": 0.5,
+        "b12_mcg": 5.0,
+        "folate_mcg": 15,
+        "pantothenic_mg": 0.6,
+        "choline_mg": 170,
+        "vite_mg": 0.3,
+        "vitk_mcg": 2.5
+       }
+      },
+      {
+       "food": "Red potatoes, boiled/braised, ~1 1/4 cups (~190 g)",
+       "kcal": 160,
+       "protein": 3.7,
+       "carbs": 36,
+       "fat": 0.2,
+       "fiber": 3.4,
+       "nutrients": {
+        "satfat_g": 0.05,
+        "sugar_g": 2.5,
+        "sodium_mg": 150,
+        "potassium_mg": 830,
+        "calcium_mg": 15,
+        "iron_mg": 1.3,
+        "magnesium_mg": 42,
+        "phosphorus_mg": 120,
+        "zinc_mg": 0.6,
+        "copper_mg": 0.2,
+        "manganese_mg": 0.3,
+        "selenium_mcg": 0.6,
+        "vitC_mg": 17,
+        "vitk_mcg": 3.5,
+        "b1_mg": 0.15,
+        "b2_mg": 0.06,
+        "niacin_mg_ne": 2.5,
+        "b6_mg": 0.5,
+        "folate_mcg": 20,
+        "pantothenic_mg": 0.9,
+        "choline_mg": 25
+       }
+      },
+      {
+       "food": "Carrots, celery, onion from roast, ~3/4 cup cooked",
+       "kcal": 40,
+       "protein": 0.8,
+       "carbs": 9,
+       "fat": 0.2,
+       "fiber": 2.7,
+       "nutrients": {
+        "satfat_g": 0.03,
+        "sugar_g": 4.5,
+        "sodium_mg": 80,
+        "potassium_mg": 270,
+        "calcium_mg": 35,
+        "iron_mg": 0.4,
+        "magnesium_mg": 12,
+        "phosphorus_mg": 30,
+        "zinc_mg": 0.2,
+        "manganese_mg": 0.15,
+        "vita_mcg": 700,
+        "vitC_mg": 4,
+        "vitk_mcg": 15,
+        "b6_mg": 0.15,
+        "folate_mcg": 15,
+        "choline_mg": 8
+       }
+      },
+      {
+       "food": "Pan juices/gravy, ~2 tbsp",
+       "kcal": 20,
+       "protein": 1,
+       "carbs": 1,
+       "fat": 1.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0.6,
+        "sodium_mg": 200
+       }
+      },
+      {
+       "food": "Pillsbury crescent roll, 1",
+       "kcal": 100,
+       "protein": 2,
+       "carbs": 11,
+       "fat": 5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 2.0,
+        "sugar_g": 2,
+        "sodium_mg": 220,
+        "iron_mg": 0.6,
+        "calcium_mg": 0
+       }
+      },
+      {
+       "food": "2% milk, ~8 oz",
+       "kcal": 122,
+       "protein": 8.1,
+       "carbs": 11.7,
+       "fat": 4.8,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 3.1,
+        "sugar_g": 12,
+        "sodium_mg": 115,
+        "cholesterol_mg": 20,
+        "potassium_mg": 390,
+        "calcium_mg": 310,
+        "magnesium_mg": 27,
+        "phosphorus_mg": 250,
+        "zinc_mg": 1.2,
+        "selenium_mcg": 6,
+        "vita_mcg": 135,
+        "vitD_mcg": 2.9,
+        "b2_mg": 0.45,
+        "b12_mcg": 1.3,
+        "pantothenic_mg": 0.9,
+        "choline_mg": 45,
+        "b1_mg": 0.1,
+        "b6_mg": 0.1,
+        "folate_mcg": 12
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach plan: Day 2 Upper + Hinge at EOS, likely late morning, 75-85 min. Probable, not firm, because of reserve and the head cold. If he has a fever, body aches, or fatigue, swap for a 20-30 min easy walk (rest day). Mometasone nasal spray AM (Dec 30). Update 8:30 AM via Chief: still sick (headache, congestion, small cough, fever last night, feels run down). Per Fitness Coach's rule, swap the lift for rest or an easy walk; rest-day target 2,100.",

@@ -21533,9 +21533,62 @@
        }
       }
      ]
+    },
+    {
+     "time": "08:00",
+     "name": "Supplements (morning)",
+     "note": "Reported via Health Coach morning check. Creatine 5 g = total so far today.",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "NutraBio Creatine Monohydrate (5 g)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "creatine_g": 5,
+        "satfat_g": 0
+       }
+      }
+     ]
     }
    ],
-   "notes": "Fitness Coach: rest day (sick). Bike HIIT canceled; at most an easy 20-30 min walk if fever-free for 24 hr. Lighter Day 2 likely Fri 1/1 or Sat 1/2.",
+   "notes": "Fitness Coach: rest day (sick). Bike HIIT canceled; at most an easy 20-30 min walk if fever-free for 24 hr. Lighter Day 2 likely Fri 1/1 or Sat 1/2. Mometasone nasal spray AM (Dec 31). Rosuvastatin 20 mg taken Wed Dec 30 night.",
    "day_type": "rest"
   }
  },

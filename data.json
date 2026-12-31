@@ -21383,7 +21383,7 @@
     {
      "time": "13:24",
      "name": "Yogurt bowl",
-     "note": "Photo: Fage 2% + honey, whey, flax, pepitas, raspberries/blueberries set out; usual portions assumed.",
+     "note": "Photo: Fage 2% + honey, 1 scoop vanilla whey, flax, pepitas, raspberries/blueberries, 1/2 banana; usual portions assumed.",
      "items": [
       {
        "food": "Fage Total 2% Greek yogurt (~3/4 cup / 170 g)",
@@ -21530,6 +21530,39 @@
         "pantothenic_mg": 0.15,
         "choline_mg": 5,
         "omega3_g": 0.05
+       }
+      },
+      {
+       "food": "Banana, 1/2 medium sliced (~59 g)",
+       "kcal": 52.5,
+       "protein": 0.7,
+       "carbs": 13.5,
+       "fat": 0.2,
+       "fiber": 1.6,
+       "nutrients": {
+        "satfat_g": 0.05,
+        "sugar_g": 7.2,
+        "sodium_mg": 0.5,
+        "potassium_mg": 211.0,
+        "calcium_mg": 3.0,
+        "iron_mg": 0.15,
+        "magnesium_mg": 16.0,
+        "phosphorus_mg": 13.0,
+        "zinc_mg": 0.09,
+        "copper_mg": 0.045,
+        "manganese_mg": 0.16,
+        "selenium_mcg": 0.6,
+        "vitC_mg": 5.15,
+        "vita_mcg": 2.0,
+        "vite_mg": 0.06,
+        "vitk_mcg": 0.3,
+        "b1_mg": 0.02,
+        "b2_mg": 0.045,
+        "niacin_mg_ne": 0.39,
+        "b6_mg": 0.215,
+        "folate_mcg": 12.0,
+        "pantothenic_mg": 0.195,
+        "choline_mg": 5.8
        }
       }
      ]

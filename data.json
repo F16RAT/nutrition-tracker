@@ -21689,10 +21689,53 @@
        }
       }
      ]
+    },
+    {
+     "time": "17:05",
+     "name": "Snack",
+     "items": [
+      {
+       "food": "Minneola tangelo (Honeybell), 1 large (~150 g edible, est.)",
+       "kcal": 70,
+       "protein": 1.2,
+       "carbs": 17.5,
+       "fat": 0.2,
+       "fiber": 3.5,
+       "nutrients": {
+        "satfat_g": 0.0,
+        "sugar_g": 14,
+        "sodium_mg": 0,
+        "potassium_mg": 270,
+        "calcium_mg": 60,
+        "iron_mg": 0.15,
+        "magnesium_mg": 15,
+        "phosphorus_mg": 21,
+        "zinc_mg": 0.1,
+        "copper_mg": 0.07,
+        "manganese_mg": 0.04,
+        "selenium_mcg": 0.8,
+        "vitC_mg": 80,
+        "vita_mcg": 17,
+        "vite_mg": 0.27,
+        "b1_mg": 0.13,
+        "b2_mg": 0.06,
+        "niacin_mg_ne": 0.43,
+        "b6_mg": 0.09,
+        "folate_mcg": 45,
+        "pantothenic_mg": 0.37,
+        "choline_mg": 13
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach: rest day (sick). Bike HIIT canceled; at most an easy 20-30 min walk if fever-free for 24 hr. Lighter Day 2 likely Fri 1/1 or Sat 1/2. Mometasone nasal spray AM (Dec 31). Rosuvastatin 20 mg taken Wed Dec 30 night. Easy recovery walk 2.29 mi, 52:26, avg HR 87 (per Fitness Coach). Still rest day; no calories added back.",
    "day_type": "rest"
+  },
+  "2027-01-01": {
+   "meals": [],
+   "notes": "Fitness Coach: fever gone as of 4 PM Dec 31. Light Day 2 at EOS (~45 min; DL 185, DB bench 55s, pulldown/row 130, 2 sets each, 1 core round). Moves to Sat 1/2 if still run down.",
+   "day_type": "lifting"
   }
  },
  "program": {

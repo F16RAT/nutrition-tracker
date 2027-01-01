@@ -22343,6 +22343,52 @@
        }
       }
      ]
+    },
+    {
+     "time": "15:33",
+     "name": "Cappuccino",
+     "note": "Caffeine after 3 PM cutoff.",
+     "items": [
+      {
+       "food": "Cappuccino, ~12 oz with whole milk (est., 1 shot)",
+       "kcal": 140,
+       "protein": 7.5,
+       "carbs": 11,
+       "fat": 7.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 4.5,
+        "sugar_g": 10,
+        "sodium_mg": 105,
+        "potassium_mg": 340,
+        "calcium_mg": 250,
+        "magnesium_mg": 30,
+        "phosphorus_mg": 210,
+        "zinc_mg": 0.9,
+        "selenium_mcg": 5,
+        "vita_mcg": 75,
+        "vitD_mcg": 2.5,
+        "b2_mg": 0.4,
+        "b12_mcg": 1.0,
+        "niacin_mg_ne": 0.6,
+        "pantothenic_mg": 0.7,
+        "choline_mg": 30,
+        "caffeine_mg": 75
+       }
+      },
+      {
+       "food": "Sugar, 1 packet/tsp (4 g, est.)",
+       "kcal": 16,
+       "protein": 0,
+       "carbs": 4,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "sugar_g": 4,
+        "satfat_g": 0
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach: fever gone as of 4 PM Dec 31. Light Day 2 at EOS (~45 min; DL 185, DB bench 55s, pulldown/row 130, 2 sets each, 1 core round). Moves to Sat 1/2 if still run down. Mometasone nasal spray AM (Jan 1). Rosuvastatin 20 mg taken Thu Dec 31 night. Weight 188.4 lb from Hume Pod baseline ~11:30 AM (fasted, dehydrated, recovering from cold); full scan in program.scans.",

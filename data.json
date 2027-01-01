@@ -21766,6 +21766,32 @@
        }
       }
      ]
+    },
+    {
+     "time": "17:12",
+     "name": "Whey shake",
+     "items": [
+      {
+       "food": "ON Gold Standard 100% Whey (1 scoop, in water)",
+       "qty": "1 scoop (32 g)",
+       "kcal": 120,
+       "protein": 24,
+       "carbs": 3,
+       "fat": 1.5,
+       "fiber": 1,
+       "nutrients": {
+        "satfat_g": 1,
+        "sugar_g": 1,
+        "cholesterol_mg": 35,
+        "sodium_mg": 150,
+        "calcium_mg": 130,
+        "potassium_mg": 220,
+        "iron_mg": 0.7,
+        "phosphorus_mg": 120,
+        "magnesium_mg": 25
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach: rest day (sick). Bike HIIT canceled; at most an easy 20-30 min walk if fever-free for 24 hr. Lighter Day 2 likely Fri 1/1 or Sat 1/2. Mometasone nasal spray AM (Dec 31). Rosuvastatin 20 mg taken Wed Dec 30 night. Easy recovery walk 2.29 mi, 52:26, avg HR 87 (per Fitness Coach). Still rest day; no calories added back.",

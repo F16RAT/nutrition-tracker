@@ -22048,7 +22048,7 @@
           "leg_right": 16.6,
           "leg_left": 15.9
         },
-        "notes": "Hume Pod baseline, ~11:30 AM after breakfast (not fasted), recovering from a cold. App height 5'10\". Goal weight in app 180. Hume uses a different algorithm than the Tanita/Evolt (BF 27.6-27.7%), so compare Hume only to Hume."
+        "notes": "Hume Pod baseline, ~11:30 AM, fasted (no breakfast yet) but dehydrated, recovering from a cold. Dehydration tends to push BIA body fat up and lean mass down, so this may slightly overstate fat. App height 5'10\". Goal weight in app 180. Hume uses a different algorithm than the Tanita/Evolt (BF 27.6-27.7%), so compare Hume only to Hume."
       }
     ],
     "recovery_sessions": [

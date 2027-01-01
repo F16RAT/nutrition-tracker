@@ -22408,6 +22408,32 @@
        }
       }
      ]
+    },
+    {
+     "time": "15:45",
+     "name": "Whey shake",
+     "items": [
+      {
+       "food": "ON Gold Standard 100% Whey (1 scoop, in water)",
+       "qty": "1 scoop (32 g)",
+       "kcal": 120,
+       "protein": 24,
+       "carbs": 3,
+       "fat": 1.5,
+       "fiber": 1,
+       "nutrients": {
+        "satfat_g": 1,
+        "sugar_g": 1,
+        "cholesterol_mg": 35,
+        "sodium_mg": 150,
+        "calcium_mg": 130,
+        "potassium_mg": 220,
+        "iron_mg": 0.7,
+        "phosphorus_mg": 120,
+        "magnesium_mg": 25
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach: fever gone as of 4 PM Dec 31. Light Day 2 at EOS (~45 min; DL 185, DB bench 55s, pulldown/row 130, 2 sets each, 1 core round). Moves to Sat 1/2 if still run down. Mometasone nasal spray AM (Jan 1). Rosuvastatin 20 mg taken Thu Dec 31 night. Weight 188.4 lb from Hume Pod baseline ~11:30 AM (fasted, dehydrated, recovering from cold); full scan in program.scans. 3:34 PM: Todd skipping lift today (maybe driving range); set to rest day 2,100.",

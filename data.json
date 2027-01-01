@@ -21792,6 +21792,120 @@
        }
       }
      ]
+    },
+    {
+     "time": "18:35",
+     "name": "Dinner",
+     "note": "Photo: 1 yellow bell pepper (2 halves) stuffed with ground beef and rice; beef leanness and cheese estimated.",
+     "items": [
+      {
+       "food": "Ground beef, 85% lean, cooked ~3 oz (est., in stuffed pepper)",
+       "kcal": 215,
+       "protein": 22,
+       "carbs": 0,
+       "fat": 13,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 5.0,
+        "cholesterol_mg": 75,
+        "sodium_mg": 70,
+        "potassium_mg": 300,
+        "calcium_mg": 15,
+        "iron_mg": 2.3,
+        "magnesium_mg": 19,
+        "phosphorus_mg": 180,
+        "zinc_mg": 5.3,
+        "copper_mg": 0.07,
+        "selenium_mcg": 18,
+        "b1_mg": 0.04,
+        "b2_mg": 0.15,
+        "niacin_mg_ne": 4.6,
+        "b6_mg": 0.3,
+        "b12_mcg": 2.2,
+        "folate_mcg": 8,
+        "pantothenic_mg": 0.5,
+        "choline_mg": 70,
+        "vite_mg": 0.4,
+        "vitk_mcg": 1.5
+       }
+      },
+      {
+       "food": "White rice, cooked ~3/4 cup (est., in stuffed pepper)",
+       "kcal": 155,
+       "protein": 3.2,
+       "carbs": 34,
+       "fat": 0.3,
+       "fiber": 0.5,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sodium_mg": 200,
+        "potassium_mg": 40,
+        "calcium_mg": 12,
+        "iron_mg": 1.4,
+        "magnesium_mg": 14,
+        "phosphorus_mg": 50,
+        "zinc_mg": 0.6,
+        "copper_mg": 0.08,
+        "manganese_mg": 0.55,
+        "selenium_mcg": 9,
+        "b1_mg": 0.19,
+        "niacin_mg_ne": 1.7,
+        "b6_mg": 0.1,
+        "folate_mcg": 68,
+        "pantothenic_mg": 0.5,
+        "choline_mg": 2.5
+       }
+      },
+      {
+       "food": "Yellow bell pepper, 1 large baked",
+       "kcal": 50,
+       "protein": 1.9,
+       "carbs": 12,
+       "fat": 0.4,
+       "fiber": 1.7,
+       "nutrients": {
+        "satfat_g": 0.1,
+        "sugar_g": 6,
+        "sodium_mg": 4,
+        "potassium_mg": 400,
+        "calcium_mg": 21,
+        "iron_mg": 0.9,
+        "magnesium_mg": 23,
+        "phosphorus_mg": 45,
+        "zinc_mg": 0.3,
+        "copper_mg": 0.2,
+        "manganese_mg": 0.23,
+        "vitC_mg": 300,
+        "vita_mcg": 19,
+        "vite_mg": 1.5,
+        "vitk_mcg": 6,
+        "b1_mg": 0.05,
+        "b2_mg": 0.05,
+        "niacin_mg_ne": 1.7,
+        "b6_mg": 0.3,
+        "folate_mcg": 48,
+        "choline_mg": 10
+       }
+      },
+      {
+       "food": "Melted cheese, ~1/2 oz (est.)",
+       "kcal": 45,
+       "protein": 3.0,
+       "carbs": 0.5,
+       "fat": 3.5,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 2.0,
+        "sodium_mg": 90,
+        "calcium_mg": 100,
+        "phosphorus_mg": 65,
+        "zinc_mg": 0.4,
+        "vita_mcg": 30,
+        "b12_mcg": 0.2,
+        "cholesterol_mg": 10
+       }
+      }
+     ]
     }
    ],
    "notes": "Fitness Coach: rest day (sick). Bike HIIT canceled; at most an easy 20-30 min walk if fever-free for 24 hr. Lighter Day 2 likely Fri 1/1 or Sat 1/2. Mometasone nasal spray AM (Dec 31). Rosuvastatin 20 mg taken Wed Dec 30 night. Easy recovery walk 2.29 mi, 52:26, avg HR 87 (per Fitness Coach). Still rest day; no calories added back.",

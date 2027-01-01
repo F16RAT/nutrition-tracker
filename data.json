@@ -21910,48 +21910,48 @@
     {
      "time": "21:00",
      "name": "New Year's Eve drinks & popcorn",
-     "note": "Reported Jan 1: popcorn and 3 gin and tonics. Amount of popcorn and tonic type estimated.",
+     "note": "Reported Jan 1: popcorn and 3 gin and tonics (tonic 25 kcal/drink). Popcorn amount estimated.",
      "items": [
       {
-       "food": "Gin and tonic (1.5 oz gin + ~4 oz regular tonic, est.)",
-       "kcal": 140,
+       "food": "Gin and tonic (1.5 oz gin + tonic, 25 kcal per drink)",
+       "kcal": 122,
        "protein": 0,
-       "carbs": 11,
+       "carbs": 6,
        "fat": 0,
        "fiber": 0,
        "nutrients": {
         "satfat_g": 0,
-        "sugar_g": 11,
+        "sugar_g": 6,
         "alcohol_g": 14,
         "sodium_mg": 15,
         "potassium_mg": 1
        }
       },
       {
-       "food": "Gin and tonic (1.5 oz gin + ~4 oz regular tonic, est.)",
-       "kcal": 140,
+       "food": "Gin and tonic (1.5 oz gin + tonic, 25 kcal per drink)",
+       "kcal": 122,
        "protein": 0,
-       "carbs": 11,
+       "carbs": 6,
        "fat": 0,
        "fiber": 0,
        "nutrients": {
         "satfat_g": 0,
-        "sugar_g": 11,
+        "sugar_g": 6,
         "alcohol_g": 14,
         "sodium_mg": 15,
         "potassium_mg": 1
        }
       },
       {
-       "food": "Gin and tonic (1.5 oz gin + ~4 oz regular tonic, est.)",
-       "kcal": 140,
+       "food": "Gin and tonic (1.5 oz gin + tonic, 25 kcal per drink)",
+       "kcal": 122,
        "protein": 0,
-       "carbs": 11,
+       "carbs": 6,
        "fat": 0,
        "fiber": 0,
        "nutrients": {
         "satfat_g": 0,
-        "sugar_g": 11,
+        "sugar_g": 6,
         "alcohol_g": 14,
         "sodium_mg": 15,
         "potassium_mg": 1

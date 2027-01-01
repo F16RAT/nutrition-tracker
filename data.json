@@ -22148,7 +22148,7 @@
     {
      "time": "12:31",
      "name": "New Year's dinner",
-     "note": "Photo: hoppin' John with ham, white rice, collards, beets, 2 cornbread with butter.",
+     "note": "Photo: hoppin' John with ham, white rice, collards, beets, 2 cornbread with butter. Added smoked sausage and Waterloo sparkling water (2nd photo).",
      "items": [
       {
        "food": "Hoppin' John: black-eyed peas with diced ham, peppers, celery, ~1 cup (est.)",
@@ -22301,6 +22301,45 @@
         "vita_mcg": 68,
         "vite_mg": 0.2,
         "vitk_mcg": 0.7
+       }
+      },
+      {
+       "food": "Smoked sausage, 5 slices (~2.5 oz / 70 g, est.)",
+       "kcal": 230,
+       "protein": 9,
+       "carbs": 2,
+       "fat": 20,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 7.0,
+        "cholesterol_mg": 50,
+        "sodium_mg": 650,
+        "potassium_mg": 170,
+        "calcium_mg": 8,
+        "iron_mg": 0.6,
+        "magnesium_mg": 10,
+        "phosphorus_mg": 100,
+        "zinc_mg": 1.2,
+        "selenium_mcg": 10,
+        "b1_mg": 0.15,
+        "b2_mg": 0.1,
+        "niacin_mg_ne": 2.5,
+        "b6_mg": 0.15,
+        "b12_mcg": 0.6,
+        "pantothenic_mg": 0.4,
+        "choline_mg": 40
+       }
+      },
+      {
+       "food": "Waterloo sparkling water, Blackberry Lemonade (12 oz)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0,
+        "sodium_mg": 0
        }
       }
      ]

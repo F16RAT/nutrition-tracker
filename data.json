@@ -21912,8 +21912,50 @@
    "day_type": "rest"
   },
   "2027-01-01": {
-   "meals": [],
-   "notes": "Fitness Coach: fever gone as of 4 PM Dec 31. Light Day 2 at EOS (~45 min; DL 185, DB bench 55s, pulldown/row 130, 2 sets each, 1 core round). Moves to Sat 1/2 if still run down.",
+   "meals": [
+    {
+     "time": "08:00",
+     "name": "Supplements (morning)",
+     "note": "Reported via Health Coach morning check. No creatine yet.",
+     "items": [
+      {
+       "food": "ProHealth Magnesium Glycinate (1 capsule; 100 mg Mg, 600 mg glycine)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "magnesium_mg": 100,
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "ProHealth NR Pro Complete (3 capsules, 1.5 servings; 750 mg nicotinamide riboside, 750 mg trans-resveratrol, 150 mg TMG)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      },
+      {
+       "food": "Allegra 180 mg (1 tablet)",
+       "kcal": 0,
+       "protein": 0,
+       "carbs": 0,
+       "fat": 0,
+       "fiber": 0,
+       "nutrients": {
+        "satfat_g": 0
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Fitness Coach: fever gone as of 4 PM Dec 31. Light Day 2 at EOS (~45 min; DL 185, DB bench 55s, pulldown/row 130, 2 sets each, 1 core round). Moves to Sat 1/2 if still run down. Mometasone nasal spray AM (Jan 1). Rosuvastatin 20 mg taken Thu Dec 31 night.",
    "day_type": "lifting"
   }
  },
